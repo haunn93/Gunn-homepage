@@ -5,7 +5,7 @@ import {
   IphoneMockup,
   MaintainClientForLife,
   WealthPro,
-} from "../../assets/images";
+} from "../../../assets/images";
 import "./gunn-advantage.scss";
 
 type GunnAdvantageProps = {

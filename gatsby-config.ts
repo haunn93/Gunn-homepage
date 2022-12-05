@@ -1,6 +1,6 @@
 import type { GatsbyConfig } from "gatsby";
 
-const path = require("path");
+import path from "path";
 // Get paths of Gatsby's required rules, which as of writing is located at:
 // https://github.com/gatsbyjs/gatsby/tree/fbfe3f63dec23d279a27b54b4057dd611dce74bb/packages/
 // gatsby/src/utils/eslint-rules
@@ -23,7 +23,7 @@ const config: GatsbyConfig = {
     {
       resolve: `gatsby-plugin-sass`,
       options: {
-        additionalData: `@import "${__dirname}/src/assets/scss/_colors.scss";@import "${__dirname}/src/assets/fonts/font.css";@import "open-props/style";`,
+        additionalData: `@import "${__dirname}/src/assets/scss/_colors.scss";@import "${__dirname}/src/assets/fonts/font.css";@import "open-props/style";@import "open-props/media";`,
       },
     },
     {
@@ -35,6 +35,7 @@ const config: GatsbyConfig = {
         exclude: ["node_modules", "bower_components", ".cache", "public"],
       },
     },
+    `gatsby-plugin-postcss`,
   ],
 };
 

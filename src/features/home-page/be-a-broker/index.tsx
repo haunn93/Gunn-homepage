@@ -8,9 +8,9 @@ import {
   PlayIcon,
   RealEstateAgent,
   TheBestBusinessCanGet,
-} from "../../assets/images";
-import CustomButton from "../../components/custom-button";
-import { LaunchDemoButtonOutline } from "../../components/launch-demo-button";
+} from "../../../assets/images";
+import CustomButton from "../../../components/custom-button";
+import { LaunchDemoButtonOutline } from "../../../components/launch-demo-button";
 import "./be-a-broker.scss";
 
 type KeyBenefitItemProps = {

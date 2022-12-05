@@ -13,6 +13,9 @@ export { default as GunnFeatureImage } from "./gunn-feature-image.jpg";
 export { default as AllDevices } from "./devices.svg";
 export { default as ClintPhoto } from "./clint.jpg";
 export { default as ClintOnAppDesktop } from "./Clint-On-App-Desktop.jpg";
+export { default as ZeroDollar } from "./zero-dollar.svg";
+export { default as BusinessModelImage } from "./business-model.svg";
+export { default as NewBackground } from "./new-background.svg";
 
 export { default as PlayIcon } from "./icon/play.svg";
 export { default as RocketIcon } from "./icon/rocket.svg";

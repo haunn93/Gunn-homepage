@@ -1,6 +1,6 @@
 import React from "react";
-import { AllDevices } from "../../assets/images";
-import LaunchDemoButton from "../../components/launch-demo-button";
+import { AllDevices } from "../../../assets/images";
+import LaunchDemoButton from "../../../components/launch-demo-button";
 import "./devices.scss";
 
 const Devices = () => (

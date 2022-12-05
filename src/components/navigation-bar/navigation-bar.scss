@@ -8,12 +8,19 @@
     display: flex;
     align-items: center;
     padding: var(--size-3) var(--size-11);
+    @media (--md-n-below) {
+      padding: var(--size-3) var(--size-8);
+    }
   }
   &__items {
     font: var(--font-size-3) proxima-nova;
     display: flex;
     align-items: center;
     gap: var(--size-9);
+
+    @media (--md-n-below) {
+      display: none;
+    }
   }
   &__icon {
     cursor: pointer;
