@@ -1,0 +1,81 @@
+.features {
+  margin-inline: var(--size-11);
+  margin-top: var(--size-7);
+  &__header {
+    margin-block: var(--size-8);
+    font-size: var(--font-size-5);
+    span {
+      color: $primary-color;
+    }
+  }
+  &__feature-content {
+    margin-block: var(--size-11);
+    display: flex;
+  }
+  &__feature-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--size-7);
+    .gunn-features-item {
+      user-select: none;
+      cursor: pointer;
+      width: 400px;
+      &__icon {
+        img {
+          width: 40px;
+          height: 40px;
+          margin-right: var(--size-6);
+        }
+      }
+      &__heading {
+        font-size: var(--font-size-3);
+      }
+      &__description {
+        font-size: var(--font-size-1);
+      }
+    }
+  }
+  &__small-content {
+    margin-top: var(--size-2);
+    text-align: right;
+    color: $primary-color;
+  }
+}
+
+.feature-content {
+  display: flex;
+  gap: var(--size-8);
+
+  &__icon {
+    width: 80px;
+    img {
+      width: 100%;
+    }
+  }
+  &__content-container {
+    flex: 1 1;
+  }
+  &__header {
+    position: relative;
+    font-size: var(--font-size-8);
+    margin-block: var(--size-7);
+    z-index: var(--layer-2);
+    img {
+      position: absolute;
+      bottom: 45%;
+      left: 0;
+      width: 18%;
+      z-index: -1;
+    }
+  }
+  &__content {
+    width: 70%;
+    font-size: calc(var(--font-size-00) + var(--font-size-1));
+  }
+  &__button-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-7);
+    justify-content: center;
+  }
+}

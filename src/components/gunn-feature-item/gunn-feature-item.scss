@@ -2,7 +2,10 @@
   width: 260px;
   display: flex;
   font-size: var(--font-size-1);
-  border: var(--border-size-2) solid $primary-color;
+  border: var(--border-size-2) solid var(--gray-3);
+  &.selected {
+    border-color: $primary-color;
+  }
   padding: var(--size-4);
   img {
     width: 30px;
