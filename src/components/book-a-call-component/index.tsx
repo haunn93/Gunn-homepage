@@ -1,4 +1,5 @@
 import React, { MouseEventHandler } from "react";
+import { useBackofficeURL } from "../../hooks/common.hooks";
 import "./book-a-call.scss";
 
 type Props = {
@@ -17,8 +18,10 @@ const CustomButton = ({ label, action }: CustomButtonProps) => (
 );
 
 const BookACall = ({ header }: Props) => {
+  const backOfficeURL = useBackofficeURL();
+
   const handleBookCallBack = () => {
-    console.log("clicked");
+    window.location.href = `${backOfficeURL}/signup`;
   };
   return (
     <div className="book-a-call">

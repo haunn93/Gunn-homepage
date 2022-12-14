@@ -3,21 +3,30 @@
   display: flex;
   font-size: var(--font-size-1);
   border: var(--border-size-2) solid var(--gray-3);
+  padding: var(--size-4);
+  height: 120px;
   &.selected {
     border-color: $primary-color;
   }
-  padding: var(--size-4);
+
   img {
     width: 30px;
     height: 30px;
     margin-right: var(--size-3);
   }
   &__heading {
-    font-weight: 600;
+    font-size: 19px;
+    font-weight: var(--font-extra-bold);
     margin-bottom: var(--size-2);
   }
   &__description {
-    color: var(--gray-6);
-    font: 200 var(--font-size-0) / var(--font-lineheight-3) proxima-nova;
+    color: var(--gray-5);
+    font-size: 14px;
+    font-weight: var(--font-medium);
+  }
+  &__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
   }
 }

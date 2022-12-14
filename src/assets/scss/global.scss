@@ -3,3 +3,27 @@
   -moz-box-sizing: border-box;
   box-sizing: border-box;
 }
+
+@mixin decoration-text($font, $top-value, $side, $side-value) {
+  font-size: $font;
+  font-weight: var(--font-extra-bold);
+  color: var(--stone-1);
+  position: absolute;
+  z-index: -1;
+  top: $top-value;
+  #{$side}: $side-value;
+}
+
+@mixin section-header($font) {
+  position: relative;
+  font-size: $font;
+  line-height: 90px;
+  font-weight: var(--font-extra-bold);
+  @media (--md-n-below) {
+    font-size: var(--font-size-6);
+    line-height: var(--font-size-6);
+  }
+  span {
+    color: $primary-color;
+  }
+}

@@ -10,17 +10,22 @@ type NavigationItemProps = {
 
 const NAVIGATION_LIST = [
   { title: "Home", href: "/" },
-  { title: "Our Story", href: "#" },
-  { title: "Features", href: "#" },
-  { title: "Login", href: "#" },
+  { title: "Features", href: "/features" },
+  { title: "Pricing", href: "/pricing" },
+  {
+    title: "Signup",
+    href: `${
+      process.env.GATSBY_BACKOFFICE_PAGE || "https://backoffice.gunn.com.au"
+    }/signup`,
+  },
 ];
 
 const CompanyContact = () => {
   const contactType = [
-    { type: "Call", data: "(02) 9133 4008" },
+    { type: "Call", data: "0416 338 438" },
     {
       type: "Email",
-      data: "support@gunn.com.au",
+      data: "clint@gunn.com.au",
     },
   ];
   return (

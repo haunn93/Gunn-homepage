@@ -1,20 +1,10 @@
 @mixin pricing-header() {
   display: inline-block;
-  font-size: var(--font-size-8);
+  font-size: 80px;
   position: relative;
-  font-weight: var(--font-weight-5);
+  font-weight: var(--font-extra-bold);
   span {
     color: $primary-color;
-  }
-  img {
-    position: absolute;
-    bottom: 40%;
-    left: 0;
-    z-index: -1;
-    width: 250px;
-    @media (--md-n-below) {
-      width: 150px;
-    }
   }
   @media (--md-n-below) {
     text-align: center;
@@ -35,23 +25,50 @@
   display: flex;
   justify-content: space-between;
   text-align: right;
-  margin-block: var(--size-10);
+  margin-block: var(--size-11);
   @media (--md-n-below) {
-    margin-top: var(--size-10);
+    margin-top: 0;
+    margin-bottom: var(--size-8);
     flex-direction: column;
     align-items: center;
   }
-  &__image {
-    width: 250px;
+  &__icon {
+    display: flex;
+    align-items: center;
     @media (--md-n-below) {
-      width: 150px;
+      margin-right: 1rem;
+    }
+  }
+  &__image {
+    display: flex;
+    width: 120px;
+    height: fit-content;
+    margin-right: 1.5rem;
+    margin-left: 3rem;
+    @media (--md-n-below) {
+      width: 30px;
+      margin-right: 0.25rem;
     }
     img {
       width: 100%;
       height: 100%;
     }
   }
-
+  &__value {
+    font-size: 200px;
+    line-height: 200px;
+    font-weight: var(--font-extra-bold);
+    @media (--md-n-below) {
+      font-size: 36px;
+      line-height: 36px;
+    }
+  }
+  &__decoration-text {
+    @include decoration-text(150px, -110%, right, 0);
+    @media (--md-n-below) {
+      @include decoration-text(70px, -110%, right, 0);
+    }
+  }
   &__free-pricing {
     margin-top: var(--size-6);
     @media (--md-n-below) {
@@ -60,9 +77,9 @@
   }
   &__free-pricing-header {
     @include pricing-header;
-    img {
-      left: auto;
-      right: 0;
+    display: flex;
+    @media (--md-n-below) {
+      margin-bottom: 2rem;
     }
   }
   &__free-pricing-content {
@@ -70,7 +87,9 @@
     margin-left: auto;
     color: var(--gray-5);
     @media (--md-n-below) {
-      width: 100%;
+      width: 80%;
+      margin-inline: auto;
+      color: black;
     }
   }
 }
@@ -78,13 +97,13 @@
 .pricing-business-modal {
   display: flex;
   @media (--md-n-below) {
-    flex-direction: column;
+    flex-direction: column-reverse;
+    text-align: center;
   }
   &__container {
     flex: 1;
   }
   &__wrapper {
-    width: 70%;
     display: flex;
     flex-direction: column;
     gap: var(--size-5);
@@ -105,14 +124,22 @@
   }
   &__image {
     flex: 1;
+    @media (--md-n-below) {
+      margin-bottom: var(--size-10);
+    }
     img {
-      width: 90%;
+      display: block;
+      margin-inline: auto;
+      width: 80%;
       height: auto;
       @media (--md-n-below) {
         margin-top: var(--size-7);
         width: 100%;
       }
     }
+  }
+  &__decoration-text {
+    @include decoration-text(150px, -110%, left, 0);
   }
 }
 
@@ -121,6 +148,18 @@
   margin-block: var(--size-12);
   @media (--md-n-below) {
     width: 100%;
-    margin-block: var(--size-10);
+    margin-block: var(--size-12);
+  }
+  &__slogan {
+    box-sizing: border-box;
+    text-align: right;
+    font-weight: bold;
+    div {
+      display: inline-block;
+      color: white;
+      background: $primary-color;
+      padding: var(--size-3) var(--size-7);
+      font-size: var(--font-size-3);
+    }
   }
 }

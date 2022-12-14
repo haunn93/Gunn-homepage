@@ -1,14 +1,34 @@
 import React from "react";
-import { RocketIcon, RocketWhiteIcon } from "../assets/images";
+import RocketIcon from "../assets/svg-components/rocket";
+import { useDemoPageURL } from "../hooks/common.hooks";
 import CustomButton from "./custom-button";
 
-const LaunchDemoButtonOutline = () => (
-  <CustomButton title="Launch Demo" icon={RocketIcon} outline />
-);
+const handleLaunchDemo = (url) => {
+  window.location.href = url;
+};
 
-const LaunchDemoButton = () => (
-  <CustomButton title="Launch Demo" icon={RocketWhiteIcon} />
-);
+const LaunchDemoButtonOutline = () => {
+  const demoPageURL = useDemoPageURL();
+  return (
+    <CustomButton
+      title="Launch Demo"
+      icon={<RocketIcon />}
+      outline
+      onClick={() => handleLaunchDemo(demoPageURL)}
+    />
+  );
+};
+
+const LaunchDemoButton = () => {
+  const demoPageURL = useDemoPageURL();
+  return (
+    <CustomButton
+      title="Launch Demo"
+      icon={<RocketIcon />}
+      onClick={() => handleLaunchDemo(demoPageURL)}
+    />
+  );
+};
 
 export default LaunchDemoButton;
 export { LaunchDemoButtonOutline };

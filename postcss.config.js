@@ -9,6 +9,7 @@ module.exports = () => ({
           importFrom: "open-props/media",
         },
       },
+      stage: 0,
     },
   },
 });

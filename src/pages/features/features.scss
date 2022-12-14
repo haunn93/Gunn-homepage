@@ -1,9 +1,14 @@
 .features {
-  margin-inline: var(--size-11);
   margin-top: var(--size-7);
   &__header {
-    margin-block: var(--size-8);
-    font-size: var(--font-size-5);
+    font-size: 34px;
+    font-weight: var(--font-extra-bold);
+    margin-bottom: var(--size-7);
+    margin-inline: var(--section-inline-spacing);
+    @media (--md-n-below) {
+      font-size: 36px;
+      text-align: center;
+    }
     span {
       color: $primary-color;
     }
@@ -11,27 +16,61 @@
   &__feature-content {
     margin-block: var(--size-11);
     display: flex;
+    margin-inline: var(--section-inline-spacing);
+    @media (--md-n-below) {
+      margin-block: var(--size-7);
+      flex-direction: column;
+    }
   }
   &__feature-list {
     display: flex;
     flex-wrap: wrap;
+    justify-content: space-between;
     gap: var(--size-7);
+    margin-inline: var(--section-inline-spacing);
+    @media (--md-n-below) {
+      gap: var(--size-4);
+      flex-wrap: nowrap;
+      overflow-x: scroll;
+      padding-inline: var(--section-inline-spacing);
+      margin-inline: 0;
+      padding-bottom: var(--size-3);
+    }
     .gunn-features-item {
       user-select: none;
       cursor: pointer;
       width: 400px;
+      max-width: 100%;
+      &__container {
+        display: flex;
+        width: auto;
+        @media (--md-n-below) {
+          width: 90%;
+        }
+      }
       &__icon {
         img {
           width: 40px;
           height: 40px;
           margin-right: var(--size-6);
+          @media (--md-n-below) {
+            width: 35px;
+            height: 35px;
+            margin-right: var(--size-3);
+          }
         }
       }
       &__heading {
         font-size: var(--font-size-3);
+        @media (--md-n-below) {
+          font-size: var(--font-size-2);
+        }
       }
       &__description {
         font-size: var(--font-size-1);
+        @media (--md-n-below) {
+          font-size: var(--font-size-0);
+        }
       }
     }
   }
@@ -39,27 +78,39 @@
     margin-top: var(--size-2);
     text-align: right;
     color: $primary-color;
+    margin-inline: var(--section-inline-spacing);
   }
 }
 
 .feature-content {
   display: flex;
   gap: var(--size-8);
-
+  @media (--md-n-below) {
+    align-items: center;
+    gap: 0;
+    flex-direction: column;
+  }
   &__icon {
     width: 80px;
+    @media (--md-n-below) {
+      width: 60px;
+    }
     img {
       width: 100%;
     }
   }
   &__content-container {
     flex: 1 1;
+    @media (--md-n-below) {
+      text-align: center;
+    }
   }
   &__header {
     position: relative;
-    font-size: var(--font-size-8);
+    font-size: 64px;
     margin-block: var(--size-7);
     z-index: var(--layer-2);
+    font-weight: var(--font-extra-bold);
     img {
       position: absolute;
       bottom: 45%;
@@ -67,15 +118,34 @@
       width: 18%;
       z-index: -1;
     }
+    @media (--md-n-below) {
+      margin-block: var(--size-5);
+      font-size: var(--font-size-5);
+    }
   }
   &__content {
-    width: 70%;
-    font-size: calc(var(--font-size-00) + var(--font-size-1));
+    width: 80%;
+    font-weight: normal;
+    line-height: var(--font-lineheight-3);
+    font-size: 28px;
+    @media (--md-n-below) {
+      width: 100%;
+      font-size: 14px;
+    }
+  }
+  &__decoration-text {
+    @include decoration-text(110px, -70px, left, 0);
+    @media (--md-n-below) {
+      @include decoration-text(70px, -50px, left, 0);
+    }
   }
   &__button-container {
     display: flex;
     flex-direction: column;
     gap: var(--size-7);
     justify-content: center;
+    @media (--md-n-below) {
+      margin-top: var(--size-7);
+    }
   }
 }

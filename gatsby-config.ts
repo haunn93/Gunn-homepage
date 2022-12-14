@@ -1,6 +1,12 @@
+/* eslint-disable @typescript-eslint/no-var-requires */
 import type { GatsbyConfig } from "gatsby";
 
 import path from "path";
+
+require("dotenv").config({
+  path: `.env`,
+});
+
 // Get paths of Gatsby's required rules, which as of writing is located at:
 // https://github.com/gatsbyjs/gatsby/tree/fbfe3f63dec23d279a27b54b4057dd611dce74bb/packages/
 // gatsby/src/utils/eslint-rules
@@ -23,7 +29,13 @@ const config: GatsbyConfig = {
     {
       resolve: `gatsby-plugin-sass`,
       options: {
-        additionalData: `@import "${__dirname}/src/assets/scss/_colors.scss";@import "${__dirname}/src/assets/fonts/font.css";@import "open-props/style";@import "open-props/media";`,
+        additionalData: `
+        @import "open-props/style";
+        @import "open-props/media";
+        @import "${__dirname}/src/assets/scss/_colors.scss";
+        @import "${__dirname}/src/assets/scss/global.scss";
+        @import "${__dirname}/src/assets/fonts/font.css";
+        `,
       },
     },
     {

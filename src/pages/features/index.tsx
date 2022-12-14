@@ -1,11 +1,12 @@
 import React, { useEffect, useState } from "react";
-import { GunnBackground } from "../../assets/images";
 
 import { GUNN_FEATURES } from "../../commons/enum";
 import { GunnFeature } from "../../commons/types";
-import CustomButton from "../../components/custom-button";
+import BookACall from "../../components/book-a-call-component";
 import GunnFeatureItem from "../../components/gunn-feature-item";
 import LaunchDemoButton from "../../components/launch-demo-button";
+import { SignupButtonOutline } from "../../components/signup-button";
+import { useIsMobile } from "../../hooks/common.hooks";
 import "./features.scss";
 
 const Features = () => {
@@ -25,11 +26,16 @@ const Features = () => {
   const handleSetSelectedFeature = (value: GunnFeature) => {
     setSelectedFeature(value);
   };
+  const isMobile = useIsMobile();
   const renderGunnFeatureItem = () =>
     GUNN_FEATURES.map((feature) => {
       const { icon, title, content } = feature;
       return (
-        <div key={title} onClick={() => handleSetSelectedFeature(feature)}>
+        <div
+          className="gunn-features-item__container"
+          key={title}
+          onClick={() => handleSetSelectedFeature(feature)}
+        >
           <GunnFeatureItem
             icon={icon}
             title={title}
@@ -46,27 +52,47 @@ const Features = () => {
         Features that will blow your mind<span>.</span>
       </div>
       <div className="features__feature-list">{renderGunnFeatureItem()}</div>
-      <div className="features__small-content">Many more features coming.</div>
+      {!isMobile && (
+        <div className="features__small-content">
+          Many more features coming.
+        </div>
+      )}
       <div className="features__feature-content">
         <div className="feature-content">
-          <div className="feature-content__icon">
-            <img src={selectedFeature.icon} alt="" />
-          </div>
+          {!isMobile && (
+            <div className="feature-content__icon">
+              <img src={selectedFeature.icon} alt="" />
+            </div>
+          )}
           <div className="feature-content__content-container">
             <div className="feature-content__header">
               {selectedFeature.title}
-              <img src={GunnBackground} alt="" />
+              {!isMobile && (
+                <div className="feature-content__decoration-text">Gunn</div>
+              )}
             </div>
             <div className="feature-content__content">
               {selectedFeature.featureContent}
             </div>
           </div>
         </div>
-        <div className="feature-content__button-container">
-          <CustomButton title="Signup" outline />
-          <LaunchDemoButton />
-        </div>
+        {!isMobile && (
+          <div className="feature-content__button-container">
+            <SignupButtonOutline />
+            <LaunchDemoButton />
+          </div>
+        )}
       </div>
+      {isMobile && (
+        <div className="pricing-book-a-call">
+          <BookACall header="Get In Touch" />
+          {!isMobile && (
+            <div className="pricing-book-a-call__slogan">
+              <div>We do what others can&apos;t.</div>
+            </div>
+          )}
+        </div>
+      )}
     </div>
   );
 };

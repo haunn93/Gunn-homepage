@@ -1,13 +1,15 @@
+import type { PageProps } from "gatsby";
 import React from "react";
-import type { HeadFC, PageProps } from "gatsby";
+import { Helmet } from "react-helmet";
 import BeABroker from "../features/home-page/be-a-broker";
-import GunnAdvantage from "../features/home-page/gunn-advangate";
-import GunnFeatures from "../features/home-page/gunn-features";
 import Devices from "../features/home-page/devices";
+import GunnAdvantage from "../features/home-page/gunn-advangate";
 import GunnContact from "../features/home-page/gunn-contact";
+import GunnFeatures from "../features/home-page/gunn-features";
 
 const IndexPage: React.FC<PageProps> = () => (
   <>
+    <Helmet defaultTitle="Gunn" />
     <BeABroker />
     <GunnAdvantage />
     <GunnFeatures />
@@ -17,5 +19,3 @@ const IndexPage: React.FC<PageProps> = () => (
 );
 
 export default IndexPage;
-
-export const Head: HeadFC = () => <title>Gunn</title>;

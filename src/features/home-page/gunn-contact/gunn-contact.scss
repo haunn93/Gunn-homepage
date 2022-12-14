@@ -1,26 +1,48 @@
 .gunn-contact {
-  padding-block: var(--size-12);
+  margin-top: calc(var(--size-14) + var(--size-8));
+  margin-bottom: var(--size-13);
   padding-inline: var(--size-8);
   display: flex;
+  @media (--md-n-below) {
+    flex-direction: column-reverse;
+    margin-block: var(--size-11);
+    padding-inline: 0;
+  }
 }
 .gunn-contact-slogan {
   flex: 1 1;
-  background-color: var(--gray-2);
-  margin-left: -4rem;
+  background-color: #f9f9fa;
+  margin-left: -7rem;
+  @media (--md-n-below) {
+    margin-left: 0;
+  }
   &__container {
     margin-left: var(--size-9);
+    @media (--md-n-below) {
+      margin-inline: var(--size-3);
+    }
   }
   &__title {
-    margin-block: var(--size-7);
-    font-size: var(--font-size-7);
+    margin-top: 62px;
+    margin-bottom: var(--size-7);
+    font-size: calc(var(--font-size-7) + var(--size-1) + var(--size-2));
     text-align: center;
+    font-weight: var(--font-extra-bold);
+    @media (--md-n-below) {
+      font-size: var(--size-7);
+    }
   }
   &__image {
-    width: 650px;
-    aspect-ratio: var(--ratio-golden);
-    margin-top: var(--size-8);
-    margin-bottom: var(--size-10);
+    box-shadow: var(--shadow-1);
+    width: 616px;
+    max-width: 100%;
+    aspect-ratio: var(--ratio-widescreen);
+    margin-top: 70px;
+    margin-bottom: 115px;
     margin-inline: auto;
+    @media (--md-n-below) {
+      margin-block: 4rem;
+    }
     img {
       display: block;
       width: 100%;
@@ -32,12 +54,21 @@
   &__slogan {
     box-sizing: border-box;
     text-align: right;
+    font-weight: bold;
     div {
-      display: inline-block;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
       color: white;
       background: $primary-color;
-      padding: var(--size-3) var(--size-7);
+      width: 304px;
+      height: 73px;
       font-size: var(--font-size-3);
+      @media (--md-n-below) {
+        width: 150px;
+        height: 28px;
+        font-size: 10px;
+      }
     }
   }
 }

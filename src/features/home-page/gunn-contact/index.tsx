@@ -9,7 +9,7 @@ const GunnContact = () => (
     <div className="gunn-contact-slogan">
       <div className="gunn-contact-slogan__container">
         <div className="gunn-contact-slogan__title">
-          Ready when you are<span>.</span>
+          Ready When You Are<span>.</span>
         </div>
         <div className="gunn-contact-slogan__image">
           <img src={ClintPhoto} alt="" />

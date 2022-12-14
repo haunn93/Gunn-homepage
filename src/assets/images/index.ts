@@ -1,5 +1,5 @@
 export { default as IconLight } from "./G-white.svg";
-export { default as IconDark } from "./G-dark.svg";
+export { default as IconDark } from "./icon-dark.svg";
 export { default as LogoDark } from "./logo-dark.svg";
 export { default as LogoLight } from "./logo-light.svg";
 export { default as TheBestBusinessCanGet } from "./the-best-business-can-get.svg";
@@ -14,6 +14,8 @@ export { default as AllDevices } from "./devices.svg";
 export { default as ClintPhoto } from "./clint.jpg";
 export { default as ClintOnAppDesktop } from "./Clint-On-App-Desktop.jpg";
 export { default as ZeroDollar } from "./zero-dollar.svg";
+export { default as DollarSign } from "./dollar-sign.png";
+export { default as DollarSignSmall } from "./small-dollar-sign.png";
 export { default as BusinessModelImage } from "./business-model.svg";
 export { default as NewBackground } from "./new-background.svg";
 

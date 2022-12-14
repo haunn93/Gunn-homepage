@@ -1,12 +1,20 @@
 .be-a-broker {
-  height: calc(100vh - 75px);
+  min-height: var(--section-height);
   display: flex;
+  @media (--md-n-below) {
+    min-height: auto;
+    margin-top: var(--size-6);
+    flex-direction: column;
+  }
   &__content {
     flex-direction: column;
     flex: 1 1;
     display: flex;
     position: relative;
     justify-content: flex-end;
+    @media (--md-n-below) {
+      justify-content: flex-start;
+    }
   }
   &__gradient-line {
     width: 2px;
@@ -20,72 +28,139 @@
   }
   &__broker-image {
     display: flex;
-    width: 600px;
+    width: 698px;
     position: absolute;
-    right: var(--size-8);
+    right: 54px;
     bottom: 0;
+
     img {
       width: 100%;
+      filter: drop-shadow(rgba(0, 0, 0, 0.35) 0px 5px 15px);
       height: auto;
     }
-  }
-  &__number-one-image {
-    position: absolute;
-    z-index: -1;
-    top: 185px;
-    left: 500px;
+    @media (--md-n-below) {
+      position: relative;
+      width: 100%;
+      right: 0;
+      justify-content: center;
+      img {
+        width: 50%;
+        height: auto;
+      }
+    }
   }
 }
 
 .be-a-broker-content {
   &__container {
     width: var(--size-md);
-    padding-left: var(--size-10);
+    max-width: 100%;
+    padding-left: var(--section-inline-spacing);
+    @media (--md-n-below) {
+      padding-inline: var(--section-inline-spacing);
+    }
   }
   &__header {
-    position: relative;
-    font: 500 120px/90px proxima-nova;
+    @include section-header(120px);
+    #unn {
+      font-size: 100px;
+      color: black;
+    }
     span {
       color: $primary-color;
     }
     &:after {
       background-color: $primary-color;
-      bottom: -16px;
+      bottom: -27px;
       content: "";
       height: 4px;
-      left: 0;
+      left: 4px;
       margin-right: auto;
       position: absolute;
       right: 0;
       transition: all 0.2s ease;
-      width: var(--size-12);
+      width: 190px;
+    }
+    @media (--md-n-below) {
+      display: flex;
+      font-size: 36px;
+      #unn {
+        font-size: 28px;
+        color: black;
+      }
+      &:after {
+        display: none;
+      }
+    }
+    @media (--xs-only) {
+      font-size: 34px;
+    }
+  }
+  &__decoration-text {
+    @include decoration-text(300px, 60px, right, -60px);
+    @media (--md-n-below) {
+      @include decoration-text(70px, -16px, right, 0);
     }
   }
   &__context {
     margin-top: var(--size-8);
-    font: 34px/40px proxima-nova;
+    font-size: var(--font-size-5-5);
+    line-height: 51px;
+    @media (--md-n-below) {
+      font-size: var(--font-size-1);
+      line-height: var(--font-size-4);
+      font-weight: var(--font-weight-3);
+      text-align: center;
+    }
   }
   &__free-to-use {
-    margin-block: var(--size-11);
+    margin-top: 105px;
+    margin-bottom: var(--size-11);
     position: relative;
-    font: bold 44px proxima-nova;
+    font-size: 44px;
+    font-weight: bold;
     &:after {
       background-color: $primary-color;
-      bottom: -2px;
+      bottom: -8px;
       content: "";
       height: 4px;
-      left: 0;
+      left: 4px;
       margin-right: auto;
       position: absolute;
       right: 0;
       transition: all 0.2s ease;
-      width: var(--size-12);
+      width: 190px;
+    }
+    @media (--md-n-below) {
+      font-size: var(--font-size-4);
+      margin-block: var(--size-8);
+      text-align: center;
+      &:after {
+        bottom: -4px;
+        margin-inline: auto;
+      }
+    }
+  }
+  &__signup-button {
+    margin-bottom: var(--size-8);
+    text-align: center;
+    width: 40%;
+    margin-inline: auto;
+    .custom-button {
+      width: 100%;
     }
   }
 }
 
 .be-a-broker-content-footer {
   display: flex;
+  height: 110px;
+
+  @media (--md-n-below) {
+    height: 140px;
+    flex-direction: column;
+    display: none;
+  }
   div {
     box-shadow: var(--shadow-4);
   }
@@ -93,35 +168,58 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 300px;
+    width: 350px;
     font: normal var(--font-size-4) "proxima-nova";
     background-color: $primary-color;
     color: white;
     padding: var(--size-2) var(--size-5);
     img {
-      width: var(--size-4);
-      padding-right: var(--size-3);
+      width: 25px;
+      margin-right: var(--size-4);
+    }
+    @media (--md-n-below) {
+      width: 100%;
+      padding-inline: var(--size-3);
+      padding-block: var(--size-4);
+      img {
+        width: 15px;
+        margin-right: var(--size-2);
+      }
     }
   }
   &__the-best-business {
-    width: 500px;
+    display: flex;
+    width: 700px;
+    max-width: 100%;
     padding: var(--size-2) var(--size-8);
     background-color: var(--gray-11);
     img {
-      width: var(--size-14);
+      width: 60%;
+    }
+    @media (--md-n-below) {
+      flex: 1 1;
+
+      padding: var(--size-2) var(--size-5);
+      img {
+        width: 100%;
+      }
     }
   }
 }
 
 .be-a-broker-key-benefit {
   margin-top: auto;
-  width: 360px;
+  width: 342px;
+  @media (--md-n-below) {
+    margin-top: var(--size-9);
+    width: 100%;
+    display: none;
+  }
   &__title {
-    margin-inline: auto;
+    margin-left: 68px;
     display: inline-flex;
     position: relative;
-    margin-bottom: var(--size-3);
-    font: 500 var(--size-5) proxima-nova;
+    font: var(--font-extra-bold) var(--font-size-3-5) proxima-nova;
     &:after {
       background-color: $primary-color;
       bottom: -2px;
@@ -141,26 +239,30 @@
   &__item {
     display: flex;
     img {
-      width: 40px;
-      height: 40px;
-      margin-right: var(--size-6);
+      width: 35px;
+      height: 35px;
+      margin-right: 34px;
     }
     div {
-      line-height: var(--font-lineheight-4);
+      line-height: 30px;
       margin-top: var(--size-000);
     }
   }
   &__wrapper {
     display: flex;
     flex-direction: column;
-    gap: var(--size-7);
-    padding-inline: var(--size-3);
-    padding-bottom: var(--size-4);
+    gap: 38px;
+    padding-bottom: 36px;
+    padding-left: 8px;
   }
   &__button-container {
     display: flex;
     flex-direction: column;
-    gap: var(--size-6);
-    margin-block: var(--size-11);
+    gap: 36px;
+    margin-top: 120px;
+    margin-bottom: 100px;
+    @media (--md-n-below) {
+      margin-block: var(--size-9);
+    }
   }
 }

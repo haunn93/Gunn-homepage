@@ -1,25 +1,69 @@
 .devices-section {
-  margin-top: var(--size-12);
+  margin-top: calc(var(--size-13) + var(--size-5));
+  @media (--md-n-below) {
+    margin-top: var(--size-8);
+  }
   &__image {
-    margin-left: var(--size-7);
+    margin-left: var(--size-9);
     display: flex;
-    width: 50%;
+    width: 53%;
+    @media (--md-n-below) {
+      margin-inline: auto;
+      width: 85%;
+    }
   }
   &__device-list {
+    display: flex;
+    align-items: center;
+    height: calc(var(--size-10) + var(--size-2) + var(--size-1));
     background-color: $primary-color;
-    font-size: var(--font-size-8);
-    padding: var(--size-1) var(--size-9);
+    font-size: calc(var(--font-size-7) + var(--font-size-0));
+    font-weight: var(--font-extra-bold);
+    padding: var(--size-2) var(--size-11);
     span {
       color: white;
+      padding-right: var(--size-3);
+      &.and-symbol {
+        padding-left: var(--size-3);
+      }
+    }
+    @media (--md-n-below) {
+      display: block;
+      text-align: center;
+      padding: var(--size-2) var(--size-3);
+      font-size: 34px;
+      span {
+        padding-right: var(--size-2);
+        &.and-symbol {
+          padding-left: var(--size-2);
+        }
+      }
     }
   }
   &__slogan {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     background-color: $secondary-color;
-    font-size: var(--font-size-5);
+    font-size: calc(var(--font-size-5) + var(--font-size-0));
+    line-height: var(--font-size-8);
     color: white;
-    padding: var(--size-8) var(--size-9);
+    padding: var(--size-9) var(--size-11);
+    font-weight: var(--font-semi-bold);
+
+    @media (--md-n-below) {
+      br {
+        display: none;
+      }
+      text-align: center;
+      flex-direction: column;
+      padding: var(--size-4) var(--size-7);
+      font-size: var(--font-size-2);
+      line-height: var(--font-size-6);
+      .custom-button {
+        margin-top: 2rem;
+      }
+    }
     span {
       color: $primary-color;
     }

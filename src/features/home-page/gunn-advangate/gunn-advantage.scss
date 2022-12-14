@@ -1,6 +1,9 @@
 .gunn-advantage {
-  height: 1200px;
+  min-height: 100vh;
   display: flex;
+  @media (--md-n-below) {
+    flex-direction: column-reverse;
+  }
 }
 .gunn-advantage-application {
   flex: 1 1;
@@ -9,7 +12,11 @@
   justify-content: center;
   background-color: $primary-color;
   color: white;
+  @media (--md-n-below) {
+    padding-block: var(--size-7);
+  }
   &__container {
+    margin-top: 50px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -17,51 +24,111 @@
   &__header {
     font-size: var(--font-size-4);
   }
+  &__image {
+    margin-block: var(--size-7);
+    width: 378px;
+    max-width: 90%;
+    @media (--md-n-below) {
+      width: 60%;
+    }
+    img {
+      display: block;
+      filter: drop-shadow(rgba(0, 0, 0, 0.35) 0px 5px 15px);
+      width: 100%;
+    }
+  }
 }
 
 .gunn-advantage-content {
   position: relative;
   flex: 1 1;
   display: flex;
-  align-items: center;
+  padding-top: 248px;
   text-align: right;
-  padding-inline: var(--size-9);
+  padding-right: 77px;
+  padding-left: 58px;
+  @media (--md-n-below) {
+    padding-inline: 0;
+    padding-top: var(--size-10);
+    padding-bottom: var(--size-7);
+  }
   &__wrapper {
     display: flex;
     flex-direction: column;
-    gap: var(--size-6);
-  }
-  &__title {
-    padding-inline: var(--size-9);
-    font-size: var(--size-10);
-    margin-bottom: var(--size-4);
-    span {
-      color: $primary-color;
+    gap: 44px;
+    @media (--md-n-below) {
+      text-align: center;
+      gap: 20px;
+      font-size: 14px;
     }
+  }
+  &__header {
+    @include section-header(80px);
+    margin-bottom: 3px;
+    margin-right: 78px;
+    line-height: 100px;
+    @media (--md-n-below) {
+      font-size: 26px;
+      margin-right: 0;
+      line-height: var(--font-size-8);
+      position: relative;
+      &::after {
+        background-color: #33ff99;
+        bottom: 8px;
+        content: "";
+        height: 4px;
+
+        margin-right: auto;
+        position: absolute;
+        right: 20px;
+        transition: all 0.2s ease;
+        width: 105px;
+      }
+    }
+  }
+  &__description {
+    width: 80%;
+    margin-inline: auto;
   }
   &__item {
     display: flex;
     justify-content: flex-end;
-    font-size: var(--font-size-4);
+    font-weight: var(--font-weight-4);
+    font-size: var(--font-size-5-5);
     img {
       width: 30px;
       height: 30px;
       margin-left: var(--size-8);
     }
+    @media (--md-n-below) {
+      font-size: var(--font-size-1);
+      img {
+        width: 20px;
+        height: 20px;
+        margin-left: var(--size-4);
+      }
+    }
   }
-  &__gunn-icon {
-    position: absolute;
-    top: 20%;
-    right: 10%;
-    z-index: -1;
+  &__decoration-text {
+    @include decoration-text(150px, -20%, right, 0);
+    @media (--md-n-below) {
+      @include decoration-text(70px, -20%, right, 0);
+    }
   }
 }
 
 .gunn-advantage-footer {
+  height: 74px;
   text-align: right;
   background-color: $secondary-color;
+
   img {
-    height: 60px;
-    margin-right: var(--size-10);
+    max-width: 100%;
+    width: 740px;
+    margin-right: 100px;
+    @media (--md-n-below) {
+      padding: var(--size-3);
+      margin-right: 0;
+    }
   }
 }
