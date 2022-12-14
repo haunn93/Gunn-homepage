@@ -1,6 +1,7 @@
 name: Deploy
 
-env: GATSBY_BACKOFFICE_PAGE: https://backoffice.gunn.com.au
+env:
+  GATSBY_BACKOFFICE_PAGE: https://backoffice.gunn.com.au
   GATSBY_DEMO_PAGE: https:/demo.app.gunn.com.au
 
 on:
@@ -10,7 +11,7 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    
+
     steps:
       - name: Checkout
         uses: actions/checkout@v3
