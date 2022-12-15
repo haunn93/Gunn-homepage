@@ -7,6 +7,9 @@
     margin-left: var(--size-9);
     display: flex;
     width: 53%;
+    img {
+      width: 100%;
+    }
     @media (--md-n-below) {
       margin-inline: auto;
       width: 85%;

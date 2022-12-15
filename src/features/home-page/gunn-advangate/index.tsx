@@ -39,7 +39,7 @@ const GunnAdvantage = () => {
             <div className="gunn-advantage-application__image">
               <img src={IphoneMockup} alt="" />
             </div>
-            <div>
+            <div className="gunn-advantage-application__app-name">
               <img src={WealthPro} alt="" />
             </div>
           </div>
