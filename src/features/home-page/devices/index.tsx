@@ -1,5 +1,5 @@
 import React from "react";
-import { AllDevices } from "../../../assets/images";
+import { AllDevices, AllDevicesImage } from "../../../assets/images";
 import LaunchDemoButton from "../../../components/launch-demo-button";
 import { useIsMobile } from "../../../hooks/common.hooks";
 import "./devices.scss";
@@ -9,7 +9,7 @@ const Devices = () => {
   return (
     <div className="devices-section">
       <div className="devices-section__image">
-        <img src={AllDevices} alt="" />
+        <img src={AllDevicesImage} alt="" />
       </div>
       <div className="devices-section__device-list">
         Desktop<span>,</span>iPad<span>,</span> Native IOS

@@ -11,6 +11,7 @@ export { default as IphoneMockup } from "./iphone-mockup.svg";
 export { default as WealthPro } from "./wealth-pro.svg";
 export { default as GunnFeatureImage } from "./gunn-feature-image.jpg";
 export { default as AllDevices } from "./devices.svg";
+export { default as AllDevicesImage } from "./devices.png";
 export { default as ClintPhoto } from "./clint.jpg";
 export { default as ClintOnAppDesktop } from "./Clint-On-App-Desktop.jpg";
 export { default as ZeroDollar } from "./zero-dollar.svg";

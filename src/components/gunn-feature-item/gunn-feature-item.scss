@@ -5,6 +5,7 @@
   border: var(--border-size-2) solid var(--gray-3);
   padding: var(--size-4);
   height: 120px;
+  gap: var(--size-4);
   &.selected {
     border-color: $primary-color;
   }
@@ -12,21 +13,20 @@
   img {
     width: 30px;
     height: 30px;
-    margin-right: var(--size-3);
   }
   &__heading {
     font-size: 19px;
     font-weight: var(--font-extra-bold);
-    margin-bottom: var(--size-2);
   }
   &__description {
     color: var(--gray-5);
     font-size: 14px;
-    font-weight: var(--font-medium);
+    font-weight: normal;
   }
   &__content {
     display: flex;
     flex-direction: column;
+    gap: var(--size-2);
     justify-content: space-around;
   }
 }

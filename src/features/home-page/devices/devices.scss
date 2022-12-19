@@ -7,12 +7,16 @@
     margin-left: var(--size-9);
     display: flex;
     width: 53%;
+    margin-bottom: -235px;
+
     img {
       width: 100%;
+      z-index: -1;
     }
     @media (--md-n-below) {
       margin-inline: auto;
       width: 85%;
+      margin-bottom: -65px;
     }
   }
   &__device-list {

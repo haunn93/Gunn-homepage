@@ -19,16 +19,19 @@ const GunnFeatures = () => {
             Jamm Packed With Features<span>.</span>
             <div className="gunn-features-content__decoration-text">Gunn</div>
           </div>
-          <div className="gunn-features-content__features">
-            {GUNN_FEATURES.map((item) => (
-              <GunnFeatureItem
-                key={item.title}
-                title={item.title}
-                icon={item.icon}
-                content={item.content}
-              />
-            ))}
+          <div className="funn-features-content__features-container">
+            <div className="gunn-features-content__features">
+              {GUNN_FEATURES.map((item) => (
+                <GunnFeatureItem
+                  key={item.title}
+                  title={item.title}
+                  icon={item.icon}
+                  content={item.content}
+                />
+              ))}
+            </div>
           </div>
+
           <div className="gunn-features-content__button-container">
             <SignupButtonOutline />
             {!isMobile ? (

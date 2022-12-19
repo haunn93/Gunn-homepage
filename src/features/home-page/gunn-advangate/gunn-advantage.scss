@@ -10,7 +10,11 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: $primary-color;
+  animation-name: backgroundColorPalette;
+  animation-duration: 30s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+  animation-timing-function: linear;
   color: white;
   @media (--md-n-below) {
     padding-block: var(--size-7);
@@ -139,5 +143,29 @@
       padding: var(--size-3);
       margin-right: 0;
     }
+  }
+}
+
+@keyframes backgroundColorPalette {
+  0% {
+    background: #ff5a5a;
+  }
+  16% {
+    background: #52f1a2;
+  }
+  33% {
+    background: #5affec;
+  }
+  49% {
+    background: #5a67ff;
+  }
+  66% {
+    background: #c65aff;
+  }
+  82% {
+    background: #ff5ab9;
+  }
+  100% {
+    background: #ff935a;
   }
 }

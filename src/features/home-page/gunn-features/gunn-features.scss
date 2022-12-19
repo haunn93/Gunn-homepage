@@ -41,11 +41,14 @@
       text-align: center;
     }
   }
+  &__features-container {
+    display: flex;
+  }
   &__features {
+    max-width: 900px;
     display: flex;
     flex-wrap: wrap;
     gap: var(--size-8) var(--size-10);
-    width: 80%;
     @media (--md-n-below) {
       row-gap: 30px;
       margin-top: var(--size-7);
@@ -53,12 +56,23 @@
       width: 100%;
     }
     .gunn-features-item {
-      height: 90px;
+      width: 300px;
+      height: 97px;
+      padding: 0.75rem var(--size-5) var(--size-4);
+      gap: var(--size-4);
+      @media (--md-n-below) {
+        width: 265px;
+        height: 90px;
+      }
+      &__content {
+        margin-top: var(--size-2);
+      }
       &__heading {
-        font-size: 14px;
+        font-size: 15px;
       }
       &__description {
-        font-size: 10px;
+        font-size: 12px;
+        line-height: 17px;
       }
     }
   }
@@ -78,8 +92,8 @@
     }
     .custom-button {
       border-width: 2px;
-      width: 260px;
-      height: 80px;
+      width: 300px;
+      height: 97px;
       @media (--md-n-below) {
         width: 200px;
         height: 64px;

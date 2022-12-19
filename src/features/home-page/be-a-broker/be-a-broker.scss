@@ -32,8 +32,9 @@
     position: absolute;
     right: 54px;
     bottom: 0;
-
+    max-height: var(--section-height);
     img {
+      object-fit: contain;
       width: 100%;
       filter: drop-shadow(rgba(0, 0, 0, 0.35) 0px 5px 15px);
       height: auto;

@@ -58,7 +58,7 @@ export const GUNN_FEATURES: GunnFeature[] = [
   {
     icon: PropertyIcon,
     title: "Property Tracking",
-    content: "Track your property performance and it’s cashflow position.",
+    content: "Track clients property performance and cashflow position.",
     featureContent:
       "Giving your clients sound advice on what they can borrow and what options are available in the market can often be a clunky process with slow turn around times. Now you can run scenarios on the fly, with real time, banking, property and borrower capacity calculations instantly and on the fly.",
   },
@@ -66,7 +66,7 @@ export const GUNN_FEATURES: GunnFeature[] = [
     icon: WealthView,
     title: "Whole Wealth View",
     content:
-      "Track your shares and super and keep track of payments and trades.",
+      "Have a complete view of your clients wealth including shares and super",
     featureContent:
       "Giving your clients sound advice on what they can borrow and what options are available in the market can often be a clunky process with slow turn around times. Now you can run scenarios on the fly, with real time, banking, property and borrower capacity calculations instantly and on the fly.",
   },
