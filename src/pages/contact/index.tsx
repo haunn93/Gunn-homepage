@@ -19,7 +19,7 @@ const StartLiveChatButton = () => (
 );
 
 const CONTACT_INFO = [
-  { icon: HandPhoneIcon, title: "(02) 89 732 732" },
+  { icon: HandPhoneIcon, title: "0416 338 438" },
   { icon: CalendarIcon, title: "Book call back" },
   { icon: MailIcon, title: "clint@gunn.com.au" },
   { icon: LiveChatIcon, title: <StartLiveChatButton /> },
