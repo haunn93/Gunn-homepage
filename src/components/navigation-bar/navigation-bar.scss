@@ -50,6 +50,7 @@
     border: var(--border-size-2) solid $primary-color;
     background-color: transparent;
     border-radius: var(--radius-2);
+    color: black;
     &:is(:hover, :focus) {
       cursor: pointer;
       color: var(--blue-0);
