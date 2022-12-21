@@ -61,7 +61,10 @@
   padding-right: 77px;
   padding-left: 58px;
   @media (--xl-n-below) {
-    padding-top: 200px;
+    padding-block: 150px;
+  }
+  @media (--lg-n-below) {
+    padding-inline: var(--section-inline-spacing);
   }
   @media (--md-n-below) {
     padding-inline: 0;
@@ -72,8 +75,12 @@
     display: flex;
     flex-direction: column;
     gap: 44px;
-    @media (--md-n-below) {
+    @media (--lg-n-below) {
       text-align: center;
+      font-size: 14px;
+      align-items: center;
+    }
+    @media (--md-n-below) {
       gap: 20px;
       font-size: 14px;
     }
@@ -83,9 +90,12 @@
     margin-bottom: 3px;
     margin-right: 78px;
     line-height: 100px;
+    @media (--lg-n-below) {
+      margin-right: 0;
+    }
     @media (--md-n-below) {
       font-size: 26px;
-      margin-right: 0;
+
       line-height: var(--font-size-8);
       position: relative;
       &::after {
@@ -125,6 +135,11 @@
         width: 25px;
         height: 25px;
       }
+      @media (--lg-n-below) {
+        display: none;
+        width: 25px;
+        height: 25px;
+      }
       @media (--md-n-below) {
         width: 20px;
         height: 20px;
@@ -144,14 +159,15 @@
   height: 74px;
   text-align: right;
   background-color: $secondary-color;
-
+  @media (--lg-n-below) {
+    text-align: center;
+  }
   img {
-    max-width: 100%;
+    max-width: 90%;
     width: 740px;
     margin-right: 100px;
-    @media (--md-n-below) {
-      padding: var(--size-3);
-      margin-right: 0;
+    @media (--lg-n-below) {
+      margin-inline: auto;
     }
   }
 }

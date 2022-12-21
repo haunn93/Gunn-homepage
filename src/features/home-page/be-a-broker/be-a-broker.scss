@@ -1,10 +1,9 @@
 .be-a-broker {
   min-height: var(--section-height);
   display: flex;
-  @media (--md-n-below) {
+  @media (--lg-n-below) {
     min-height: auto;
     margin-top: var(--size-6);
-    flex-direction: column;
   }
   &__content {
     flex-direction: column;

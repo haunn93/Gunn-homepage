@@ -6,21 +6,21 @@
     background-color: $secondary-color;
     display: flex;
     padding-block: var(--size-9);
-    padding-inline: var(--size-12);
+    padding-inline: var(--section-inline-spacing);
     @media (--lg-n-below) {
       padding-inline: var(--size-8);
     }
     @media (--md-n-below) {
       align-items: center;
       height: auto;
-      padding-inline: var(--size-8);
+      padding-inline: var(--size-1);
       flex-direction: column;
     }
   }
   &__secondary-footer {
     background-color: #051315;
     font-size: var(--font-size-0);
-    padding-inline: var(--size-12);
+    padding-inline: var(--section-inline-spacing);
     height: 84px;
     display: flex;
     align-items: center;

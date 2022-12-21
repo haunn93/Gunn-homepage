@@ -35,7 +35,8 @@ const NavigationBar = () => {
   const backOfficeURL = useBackofficeURL();
   const signupPage = `${backOfficeURL}/signup`;
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const isMobile = useIsTablet();
+  const isMobile = useIsMobile();
+  const isTablet = useIsTablet();
   const wrapperRef = useRef<HTMLInputElement>(null);
   useEffect(() => {
     /**
@@ -76,7 +77,7 @@ const NavigationBar = () => {
         >
           <NavigationLogo src={isMobile ? IconDark : LogoDark} />
         </div>
-        {!isMobile ? (
+        {!isTablet ? (
           <div className="navigation-bar__items">
             {navigationItem.map(({ title, href }) => (
               <div

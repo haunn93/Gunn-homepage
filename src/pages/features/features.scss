@@ -17,7 +17,7 @@
     margin-block: var(--size-11);
     display: flex;
     margin-inline: var(--section-inline-spacing);
-    @media (--md-n-below) {
+    @media (--lg-n-below) {
       margin-block: var(--size-7);
       flex-direction: column;
     }
@@ -31,7 +31,7 @@
     @media (--xxl-n-below) {
       justify-content: flex-start;
     }
-    @media (--md-n-below) {
+    @media (--lg-n-below) {
       gap: var(--size-4);
       flex-wrap: nowrap;
       overflow-x: scroll;
@@ -150,6 +150,13 @@
     flex-direction: column;
     gap: var(--size-7);
     justify-content: center;
+    @media (--lg-n-below) {
+      margin-block: var(--size-7);
+      align-items: center;
+      .custom-button {
+        width: 350px;
+      }
+    }
     @media (--md-n-below) {
       margin-top: var(--size-7);
     }

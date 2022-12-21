@@ -1,12 +1,12 @@
 import React from "react";
 import { DollarSign, DollarSignSmall } from "../../assets/images";
-import { useIsMobile } from "../../hooks/common.hooks";
+import { useIsTablet } from "../../hooks/common.hooks";
 
 const FreePricing = () => {
-  const isMobile = useIsMobile();
+  const isTablet = useIsTablet();
   return (
     <div className="pricing-heading">
-      {!isMobile && (
+      {!isTablet && (
         <div className="pricing-heading__icon">
           <div className="pricing-heading__image">
             <img src={DollarSign} alt="" />
@@ -17,7 +17,7 @@ const FreePricing = () => {
 
       <div className="pricing-heading__free-pricing">
         <div className="pricing-heading__free-pricing-header">
-          {isMobile && (
+          {isTablet && (
             <div className="pricing-heading__icon">
               <div className="pricing-heading__image">
                 <img src={DollarSignSmall} alt="" />

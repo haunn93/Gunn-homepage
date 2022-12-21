@@ -17,10 +17,10 @@ export const useMediaQuery = (query: string) => {
 };
 
 export const useIsMobile = () => useMediaQuery("(max-width: 767px)");
-export const useIsTablet = () => useMediaQuery("(max-width: 1024px)");
+export const useIsTablet = () => useMediaQuery("(max-width: 1023px)");
 
 export const useBackofficeURL = () =>
   process.env.GATSBY_BACKOFFICE_PAGE || "https://backoffice.gunn.com.au";
 
 export const useDemoPageURL = () =>
-  process.env.GATSBY_DEMO_PAGE || "https:/demo.app.gunn.com.au";
+  process.env.GATSBY_DEMO_PAGE || "https://demo.app.gunn.com.au";

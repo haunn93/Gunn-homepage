@@ -31,8 +31,13 @@
       top: -3rem;
       right: -2rem;
       box-shadow: var(--shadow-3);
+      @media (--lg-n-below) {
+        width: 92%;
+        top: -1rem;
+        right: 1.5%;
+      }
       @media (--md-n-below) {
-        width: 89%;
+        width: 92%;
         top: -1rem;
         right: 1.5%;
         border-width: var(--border-size-3);

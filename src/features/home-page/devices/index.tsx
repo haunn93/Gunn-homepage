@@ -1,11 +1,11 @@
 import React from "react";
-import { AllDevices, AllDevicesImage } from "../../../assets/images";
+import { AllDevicesImage } from "../../../assets/images";
 import LaunchDemoButton from "../../../components/launch-demo-button";
-import { useIsMobile } from "../../../hooks/common.hooks";
+import { useIsTablet } from "../../../hooks/common.hooks";
 import "./devices.scss";
 
 const Devices = () => {
-  const isMobile = useIsMobile();
+  const isTablet = useIsTablet();
   return (
     <div className="devices-section">
       <div className="devices-section__image">
@@ -22,7 +22,7 @@ const Devices = () => {
           Make your clients a Gunn<span>.</span> with their money <br />
           and service them like never before!
         </div>
-        {!isMobile && <LaunchDemoButton />}
+        {!isTablet && <LaunchDemoButton />}
       </div>
     </div>
   );

@@ -1,16 +1,16 @@
 import React from "react";
 import { BusinessModelImage } from "../../assets/images";
-import { useIsMobile } from "../../hooks/common.hooks";
+import { useIsTablet } from "../../hooks/common.hooks";
 
 const BusinessModel = () => {
-  const isMobile = useIsMobile();
+  const isTablet = useIsTablet();
   return (
     <div className="pricing-business-modal">
       <div className="pricing-business-modal__container">
         <div className="pricing-business-modal__wrapper">
           <div className="pricing-business-modal__header">
             Our Business Model<span>.</span>
-            {!isMobile && (
+            {!isTablet && (
               <div className="pricing-business-modal__decoration-text">New</div>
             )}
           </div>

@@ -6,6 +6,9 @@
   span {
     color: $primary-color;
   }
+  @media (--lg-n-below) {
+    font-size: 60px;
+  }
   @media (--md-n-below) {
     text-align: center;
     font-size: var(--font-size-5);
@@ -14,10 +17,9 @@
 
 .pricing-container {
   margin-block: var(--size-10);
-  margin-inline: var(--size-11);
+  margin-inline: var(--section-inline-spacing);
   @media (--md-n-below) {
     margin-block: var(--size-6);
-    margin-inline: var(--size-6);
   }
 }
 
@@ -26,7 +28,7 @@
   justify-content: space-between;
   text-align: right;
   margin-block: var(--size-11);
-  @media (--md-n-below) {
+  @media (--lg-n-below) {
     margin-top: 0;
     margin-bottom: var(--size-8);
     flex-direction: column;
@@ -35,16 +37,23 @@
   &__icon {
     display: flex;
     align-items: center;
+    @media (--lg-n-below) {
+      margin-right: 1rem;
+    }
     @media (--md-n-below) {
       margin-right: 1rem;
     }
   }
   &__image {
     display: flex;
-    width: 120px;
+    width: 100px;
     height: fit-content;
     margin-right: 1.5rem;
     margin-left: 3rem;
+    @media (--lg-n-below) {
+      width: 50px;
+      margin-right: 0.25rem;
+    }
     @media (--md-n-below) {
       width: 30px;
       margin-right: 0.25rem;
@@ -56,15 +65,21 @@
   }
   &__value {
     font-size: 200px;
-    line-height: 200px;
+    line-height: var(--font-lineheight-1);
     font-weight: var(--font-extra-bold);
+    @media (--lg-n-below) {
+      font-size: 60px;
+      line-height: var(--font-lineheight-0);
+    }
     @media (--md-n-below) {
       font-size: 36px;
-      line-height: 36px;
     }
   }
   &__decoration-text {
     @include decoration-text(150px, -110%, right, 0);
+    @media (--lg-n-below) {
+      @include decoration-text(70px, -70%, right, 0);
+    }
     @media (--md-n-below) {
       @include decoration-text(70px, -110%, right, 0);
     }
@@ -78,7 +93,7 @@
   &__free-pricing-header {
     @include pricing-header;
     display: flex;
-    @media (--md-n-below) {
+    @media (--lg-n-below) {
       margin-bottom: 2rem;
     }
   }
@@ -86,7 +101,9 @@
     width: 70%;
     margin-left: auto;
     color: var(--gray-5);
-    @media (--md-n-below) {
+
+    @media (--lg-n-below) {
+      text-align: center;
       width: 80%;
       margin-inline: auto;
       color: black;
@@ -96,7 +113,7 @@
 
 .pricing-business-modal {
   display: flex;
-  @media (--md-n-below) {
+  @media (--lg-n-below) {
     flex-direction: column-reverse;
     text-align: center;
   }
@@ -124,7 +141,7 @@
   }
   &__image {
     flex: 1;
-    @media (--md-n-below) {
+    @media (--lg-n-below) {
       margin-bottom: var(--size-10);
     }
     img {
@@ -132,7 +149,7 @@
       margin-inline: auto;
       width: 80%;
       height: auto;
-      @media (--md-n-below) {
+      @media (--lg-n-below) {
         margin-top: var(--size-7);
         width: 100%;
       }
@@ -146,9 +163,18 @@
 .pricing-book-a-call {
   width: 50%;
   margin-block: var(--size-12);
-  @media (--md-n-below) {
+  margin-inline: var(--section-inline-spacing);
+  @media (--lg-n-below) {
     width: 100%;
-    margin-block: var(--size-12);
+    margin-left: 0;
+    padding: 1rem;
+    margin-block: var(--size-7);
+  }
+  .book-a-call {
+    padding: 0;
+    &__container {
+      width: 100%;
+    }
   }
   &__slogan {
     box-sizing: border-box;

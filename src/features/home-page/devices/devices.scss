@@ -8,15 +8,17 @@
     display: flex;
     width: 53%;
     margin-bottom: -235px;
-
+    @media (--lg-n-below) {
+      margin-inline: auto;
+      width: 85%;
+      margin-bottom: -150px;
+    }
+    @media (--md-n-below) {
+      margin-bottom: -65px;
+    }
     img {
       width: 100%;
       z-index: -1;
-    }
-    @media (--md-n-below) {
-      margin-inline: auto;
-      width: 85%;
-      margin-bottom: -65px;
     }
   }
   &__device-list {
@@ -39,6 +41,7 @@
       font-size: var(--font-size-7);
     }
     @media (--lg-n-below) {
+      height: auto;
       display: block;
       text-align: center;
       padding: var(--size-2) var(--size-3);
@@ -65,11 +68,14 @@
       padding-inline: var(--section-inline-spacing);
       font-size: var(--font-size-5);
     }
+    @media (--lg-n-below) {
+      text-align: center;
+      justify-content: center;
+    }
     @media (--md-n-below) {
       br {
         display: none;
       }
-      text-align: center;
       flex-direction: column;
       padding: var(--size-4) var(--size-7);
       font-size: var(--font-size-2);

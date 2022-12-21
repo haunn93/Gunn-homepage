@@ -3,7 +3,6 @@ import {
   CalendarIcon,
   ClintOnAppDesktop,
   HandPhoneIcon,
-  LiveChatIcon,
   MailIcon,
 } from "../../assets/images";
 import { useIsMobile } from "../../hooks/common.hooks";
@@ -14,15 +13,10 @@ type ContactInfoProps = {
   title: string | ReactNode;
 };
 
-const StartLiveChatButton = () => (
-  <div className="contact-info__button">Start Live Chat</div>
-);
-
 const CONTACT_INFO = [
   { icon: HandPhoneIcon, title: "0416 338 438" },
   { icon: CalendarIcon, title: "Book call back" },
   { icon: MailIcon, title: "clint@gunn.com.au" },
-  { icon: LiveChatIcon, title: <StartLiveChatButton /> },
 ];
 const ContactInfoItem = ({ title, icon }: ContactInfoProps) => (
   <div className="contact-info__item">
