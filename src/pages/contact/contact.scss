@@ -14,6 +14,9 @@
   &__container {
     margin-left: var(--size-11);
     margin-right: var(--size-8);
+    @media (--xl-n-below) {
+      margin-left: var(--section-inline-spacing);
+    }
     @media (--lg-n-below) {
       margin-inline: var(--size-8);
       margin-bottom: 3rem;
