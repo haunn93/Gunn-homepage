@@ -4,7 +4,7 @@
   top: 0;
   z-index: var(--layer-important);
   width: 100%;
-  @media (--md-n-below) {
+  @media (--lg-n-below) {
     box-shadow: var(--shadow-1);
   }
   &__container {
@@ -14,7 +14,7 @@
     background-color: white;
     padding-inline: var(--size-11);
     height: 100%;
-    @media (--md-n-below) {
+    @media (--lg-n-below) {
       padding-inline: var(--size-6);
     }
   }
@@ -24,7 +24,7 @@
     align-items: center;
     gap: var(--size-9);
 
-    @media (--md-n-below) {
+    @media (--lg-n-below) {
       display: none;
     }
   }
@@ -36,7 +36,7 @@
       height: auto;
       display: block;
     }
-    @media (--md-n-below) {
+    @media (--lg-n-below) {
       width: 50px;
     }
   }
@@ -115,10 +115,7 @@
 }
 
 .hamburger-button {
-  display: none;
-  @media (--md-n-below) {
-    display: block;
-  }
+  display: block;
 }
 
 #nav-icon2 {

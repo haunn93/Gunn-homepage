@@ -13,7 +13,14 @@
     align-items: center;
     height: 485px;
     width: 981px;
-    max-width: 100%;
+    @media (--xxl-n-below) {
+      width: 100%;
+    }
+    @media (--md-n-below) {
+      max-width: 100%;
+      text-align: center;
+      height: 240px;
+    }
     &::after {
       content: "";
       width: 98%;
@@ -30,10 +37,6 @@
         right: 1.5%;
         border-width: var(--border-size-3);
       }
-    }
-    @media (--md-n-below) {
-      text-align: center;
-      height: 240px;
     }
   }
   &__wrapper {
@@ -63,6 +66,9 @@
     span {
       font-weight: var(--font-medium);
       margin-left: var(--size-2);
+    }
+    @media (--xl-n-below) {
+      font-size: var(--font-size-5);
     }
     @media (--md-n-below) {
       font-size: 18px;
@@ -94,6 +100,10 @@
   &:is(:hover, :focus) {
     background-color: white;
     color: $secondary-color;
+  }
+  @media (--xl-n-below) {
+    min-width: 200px;
+    font-size: var(--size-4);
   }
   @media (--md-n-below) {
     font-size: var(--font-size-0);

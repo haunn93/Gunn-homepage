@@ -3,7 +3,7 @@
   margin-bottom: var(--size-13);
   padding-inline: var(--size-8);
   display: flex;
-  @media (--md-n-below) {
+  @media (--lg-n-below) {
     flex-direction: column-reverse;
     margin-block: var(--size-11);
     padding-inline: 0;
@@ -16,18 +16,25 @@
   @media (--md-n-below) {
     margin-left: 0;
   }
-  &__container {
-    margin-left: var(--size-9);
+  &__wrapper {
+    padding-left: var(--size-9);
+    @media (--xxl-n-below) {
+      padding-left: 150px;
+    }
     @media (--md-n-below) {
-      margin-inline: var(--size-3);
+      padding-inline: var(--size-3);
     }
   }
+
   &__title {
     margin-top: 62px;
     margin-bottom: var(--size-7);
     font-size: calc(var(--font-size-7) + var(--size-1) + var(--size-2));
     text-align: center;
     font-weight: var(--font-extra-bold);
+    @media (--xxl-n-below) {
+      font-size: calc(var(--font-size-7) + var(--size-1));
+    }
     @media (--md-n-below) {
       font-size: var(--size-7);
     }
@@ -40,6 +47,9 @@
     margin-top: 70px;
     margin-bottom: 115px;
     margin-inline: auto;
+    @media (--xxl-n-below) {
+      width: 90%;
+    }
     @media (--md-n-below) {
       margin-block: 4rem;
     }

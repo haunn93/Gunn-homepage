@@ -28,6 +28,9 @@
     justify-content: space-between;
     gap: var(--size-7);
     margin-inline: var(--section-inline-spacing);
+    @media (--xxl-n-below) {
+      justify-content: flex-start;
+    }
     @media (--md-n-below) {
       gap: var(--size-4);
       flex-wrap: nowrap;
@@ -128,6 +131,9 @@
     font-weight: normal;
     line-height: var(--font-lineheight-3);
     font-size: 28px;
+    @media (--xl-n-below) {
+      font-size: 24px;
+    }
     @media (--md-n-below) {
       width: 100%;
       font-size: 14px;

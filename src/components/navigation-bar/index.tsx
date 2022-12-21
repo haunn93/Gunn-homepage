@@ -2,7 +2,11 @@ import classNames from "classnames";
 import { navigate } from "gatsby";
 import React, { useEffect, useRef, useState } from "react";
 import { IconDark, LogoDark } from "../../assets/images";
-import { useBackofficeURL, useIsMobile } from "../../hooks/common.hooks";
+import {
+  useBackofficeURL,
+  useIsMobile,
+  useIsTablet,
+} from "../../hooks/common.hooks";
 import "./navigation-bar.scss";
 
 type navigationLogoProps = { src: string };
@@ -31,7 +35,7 @@ const NavigationBar = () => {
   const backOfficeURL = useBackofficeURL();
   const signupPage = `${backOfficeURL}/signup`;
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const isMobile = useIsMobile();
+  const isMobile = useIsTablet();
   const wrapperRef = useRef<HTMLInputElement>(null);
   useEffect(() => {
     /**
@@ -72,36 +76,39 @@ const NavigationBar = () => {
         >
           <NavigationLogo src={isMobile ? IconDark : LogoDark} />
         </div>
-        <div className="navigation-bar__items">
-          {navigationItem.map(({ title, href }) => (
-            <div
-              key={title}
-              className="navigation-bar-items__item"
-              onClick={() => {
-                handleClickMenuItem(href);
-              }}
+        {!isMobile ? (
+          <div className="navigation-bar__items">
+            {navigationItem.map(({ title, href }) => (
+              <div
+                key={title}
+                className="navigation-bar-items__item"
+                onClick={() => {
+                  handleClickMenuItem(href);
+                }}
+              >
+                {title}
+              </div>
+            ))}
+            <button
+              type="button"
+              className="navigation-bar__button"
+              onClick={() => handleNavigateSignupPage(signupPage)}
             >
-              {title}
-            </div>
-          ))}
-          <button
-            type="button"
-            className="navigation-bar__button"
-            onClick={() => handleNavigateSignupPage(signupPage)}
-          >
-            Sign-up
-          </button>
-        </div>
-        <div className="hamburger-button" onClick={handleOpenMenu}>
-          <div className={isMenuOpen ? "open" : ""} id="nav-icon2">
-            <span />
-            <span />
-            <span />
-            <span />
-            <span />
-            <span />
+              Sign-up
+            </button>
           </div>
-        </div>
+        ) : (
+          <div className="hamburger-button" onClick={handleOpenMenu}>
+            <div className={isMenuOpen ? "open" : ""} id="nav-icon2">
+              <span />
+              <span />
+              <span />
+              <span />
+              <span />
+              <span />
+            </div>
+          </div>
+        )}
       </div>
       <div
         ref={wrapperRef}

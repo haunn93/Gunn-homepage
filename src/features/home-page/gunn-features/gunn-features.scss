@@ -1,7 +1,7 @@
 .gunn-features {
   display: flex;
   margin-bottom: var(--size-10);
-  @media (--md-n-below) {
+  @media (--lg-n-below) {
     flex-direction: column-reverse;
   }
 }
@@ -49,6 +49,9 @@
     display: flex;
     flex-wrap: wrap;
     gap: var(--size-8) var(--size-10);
+    @media (--xl-n-below) {
+      gap: var(--size-6) var(--size-8);
+    }
     @media (--md-n-below) {
       row-gap: 30px;
       margin-top: var(--size-7);
@@ -86,6 +89,9 @@
     margin-top: 65px;
     display: flex;
     gap: var(--size-8) var(--size-10);
+    @media (--xl-n-below) {
+      gap: var(--size-6) var(--size-8);
+    }
     @media (--md-n-below) {
       align-items: center;
       flex-direction: column;

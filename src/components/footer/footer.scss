@@ -6,8 +6,10 @@
     background-color: $secondary-color;
     display: flex;
     padding-block: var(--size-9);
-    padding-left: var(--size-12);
-    padding-right: var(--size-12);
+    padding-inline: var(--size-12);
+    @media (--lg-n-below) {
+      padding-inline: var(--size-8);
+    }
     @media (--md-n-below) {
       align-items: center;
       height: auto;
@@ -22,6 +24,9 @@
     height: 84px;
     display: flex;
     align-items: center;
+    @media (--lg-n-below) {
+      padding-inline: var(--size-8);
+    }
     @media (--md-n-below) {
       justify-content: center;
       margin-inline: auto;

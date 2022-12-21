@@ -2,6 +2,7 @@
 @import "open-props/media";
 
 @custom-media --md-n-below (width <=767px);
+@custom-media --xl-n-below (width <=1440px);
 
 html{
     --font-size-1-5: 0.625rem;
@@ -19,6 +20,12 @@ html{
 }
 
 
+
+@media (--xl-n-below) {
+    html{
+        --section-inline-spacing: 70px;
+        }
+}
 
 @media (--md-n-below) {
     html{

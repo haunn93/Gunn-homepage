@@ -15,6 +15,7 @@ const Layout = ({ children }: Props) => (
     <Helmet
       defaultTitle="Gunn"
       link={[{ rel: "shortcut icon", type: "image/png", href: `${IconDark}` }]}
+      meta={[{ name: "format-detection", content: "telephone=no" }]}
     />
     <NavigationBar />
     {children}
