@@ -1,0 +1,7 @@
+.privacy-container{
+    margin-block: var(--size-10);
+    margin-inline: var(--section-inline-spacing);
+    @media (--md-n-below) {
+      margin-block: var(--size-6);
+    }
+}

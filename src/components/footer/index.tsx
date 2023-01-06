@@ -86,7 +86,12 @@ const PrimaryFooter = () => (
   </div>
 );
 const SecondaryFooter = () => (
-  <div className="footer__secondary-footer">GUNN FINTECH | ACN 640 789 813</div>
+  <div className="footer__secondary-footer">
+    <div>GUNN FINTECH | ACN 640 789 813</div>
+    <div className="privacy-button" onClick={() => navigate("/privacy")}>
+      PRIVACY & POLICY
+    </div>
+  </div>
 );
 
 const Footer = () => (

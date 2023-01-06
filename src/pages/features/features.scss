@@ -1,11 +1,15 @@
 .features {
-  margin-top: var(--size-7);
+  margin-top: var(--size-10);
+  @media (--md-n-below) {
+    margin-top: var(--size-7);
+  }
   &__header {
     font-size: 34px;
     font-weight: var(--font-extra-bold);
     margin-bottom: var(--size-7);
     margin-inline: var(--section-inline-spacing);
     @media (--md-n-below) {
+      margin-top: var(--size-7);
       font-size: 36px;
       text-align: center;
     }

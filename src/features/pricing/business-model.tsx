@@ -15,16 +15,17 @@ const BusinessModel = () => {
             )}
           </div>
           <p className="pricing-business-modal__content">
-            We took the approach to fund the product with a home loan product
-            rather than charging you like a traditional SAAS provider. We act
-            like a partner that helps you service your clients and have a vested
-            internets in being you succeed.
+            We took a bold new approach to fund our technology with a home loan
+            product rather than charging you like a traditional SAAS provider.
           </p>
           <p className="pricing-business-modal__content">
-            We have the tech, you have the clients and we work together to
-            service them in their best interest. Our home loan products are
-            never sent directly to your clients, you keep the relationship and
-            we act like your helper to offer compelling offers.
+            We are a partner, helping you succeed in your business and our home
+            loan products are never sent directly to your clients, you keep the
+            relationship and we act like your helper to offer compelling offers.
+          </p>
+          <p className="pricing-business-modal__content">
+            The outcome is you can industry leading technology for free, with
+            added support to help you succeed.
           </p>
         </div>
       </div>

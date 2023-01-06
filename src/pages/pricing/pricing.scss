@@ -113,9 +113,11 @@
 
 .pricing-business-modal {
   display: flex;
+  margin-left: var(--size-10);
   @media (--lg-n-below) {
     flex-direction: column-reverse;
     text-align: center;
+    margin-left: 0;
   }
   &__container {
     flex: 1;
@@ -171,7 +173,11 @@
     margin-block: var(--size-7);
   }
   .book-a-call {
+    margin-left: var(--size-10);
     padding: 0;
+    @media (--lg-n-below) {
+      margin-left: 0;
+    }
     &__container {
       width: 100%;
     }
