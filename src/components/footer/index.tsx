@@ -33,7 +33,17 @@ const CompanyContact = () => {
       {contactType.map((type) => (
         <div className="primary-footer-get-in-touch__contact" key={type.type}>
           <div>{type.type}:</div>
-          <span>{type.data}</span>
+          <span>
+            <a
+              href={
+                type.type === "Call"
+                  ? `tel:${type.data}`
+                  : `mailto:${type.data}`
+              }
+            >
+              {type.data}
+            </a>
+          </span>
         </div>
       ))}
     </div>
