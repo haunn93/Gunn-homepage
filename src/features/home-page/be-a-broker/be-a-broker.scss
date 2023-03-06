@@ -43,7 +43,6 @@
       width: 46%;
       right: 0;
       justify-content: center;
-      bottom: 74px;
     }
     @media (--md-n-below) {
       position: relative;
@@ -187,7 +186,9 @@
   height: 110px;
   @media (--xl-n-below) {
     height: 74px;
-    z-index: 1;
+  }
+  @media (--xl-only) {
+    height: 74px;
   }
   @media (--md-n-below) {
     height: 140px;
@@ -229,12 +230,22 @@
     padding: var(--size-2) var(--size-8);
     background-color: var(--gray-11);
     img {
+      max-width: 364px;
       width: 60%;
-      @media (--md-n-below) {
-        width: 100%;
+      @media (--xxl-n-below) {
+        width: 50%;
+      }
+      @media (--xl-n-below) {
+        display: none;
+      }
+      @media (--xl-only) {
+        display: none;
       }
     }
     @media (--xxl-n-below) {
+      width: 50%;
+    }
+    @media (--lg-n-below) {
       width: 100%;
     }
     @media (--md-n-below) {
