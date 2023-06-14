@@ -20,7 +20,7 @@ const GunnAdvantageItem = ({ text }: GunnAdvantageProps) => (
 );
 
 const gunnAdvantages = [
-  "$0 Startup Cost and Free To Use",
+  "$0 Startup Cost",
   "Instant Custom Branded Experience",
   "Advanced Client Management",
   "Desktop, iPad, IOS & Android",
@@ -49,11 +49,6 @@ const GunnAdvantage = () => {
             <div className="gunn-advantage-content__wrapper">
               <div className="gunn-advantage-content__header">
                 There Ain&apos;t Nothing Like This<span>.</span>
-                {!isMobile && (
-                  <div className="gunn-advantage-content__decoration-text">
-                    Gunn
-                  </div>
-                )}
               </div>
               {isMobile ? (
                 <div className="gunn-advantage-content__description">

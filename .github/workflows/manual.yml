@@ -1,8 +1,8 @@
 name: Deploy
 
 env:
-  GATSBY_BACKOFFICE_PAGE: https://backoffice.gunn.com.au
-  GATSBY_DEMO_PAGE: https://demo.app.gunn.com.au
+  GATSBY_BACKOFFICE_PAGE: https://backoffice.wealthx.au
+  GATSBY_DEMO_PAGE: https://demo.app.wealthx.au
 
 on:
   push:

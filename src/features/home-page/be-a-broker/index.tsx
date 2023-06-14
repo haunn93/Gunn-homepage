@@ -1,5 +1,4 @@
 import React from "react";
-import { TypeAnimation } from "react-type-animation";
 import {
   ClockIcon,
   HeartIcon,
@@ -39,25 +38,21 @@ const BeABroker = () => {
         <div className="be-a-broker-content__container">
           <div className="be-a-broker-content__header">
             <div className="be-a-broker-content__header-top">
-              Be a G<span id="unn">unn</span>
-              <span>.</span>
+              Be The Pro
+              <span className="dot-char">.</span>
             </div>
-            <TypeAnimation
-              // Same String at the start will only be typed once, initially
-              sequence={["Broker", 3000, "Advisor", 3000]}
-              speed={10} // Custom Speed from 1-99 - Default Speed: 40
-              style={{ fontSize: "1em" }}
-              wrapper="div" // Animation will be rendered as a <span>
-              repeat={Infinity} // Repeat this Animation Sequence infinitely
-            />
+            <div className="be-a-broker-content__header-top">
+              Your Clients <span className="highlight-content">Need</span>
+            </div>
             <div className="be-a-broker-content__decoration-text">#1</div>
           </div>
           <div className="be-a-broker-content__context">
             Gain a 360 view of your clients wealth and give them the best
             experience in the market.
           </div>
-          <div className="be-a-broker-content__free-to-use">
-            100% Free to Use
+          <div className="be-a-broker-content__how-it-work">
+            <span>How it work</span>
+            <img src={PlayIcon} alt="" />
           </div>
         </div>
         {isMobile && (
@@ -65,11 +60,8 @@ const BeABroker = () => {
             <SignupButton />
           </div>
         )}
+
         <div className="be-a-broker-content-footer">
-          <div className="be-a-broker-content-footer__how-it-work">
-            <img src={PlayIcon} alt="" />
-            <span>How it work</span>
-          </div>
           <div className="be-a-broker-content-footer__the-best-business">
             <img src={TheBestBusinessCanGet} alt="" />
           </div>

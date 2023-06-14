@@ -6,17 +6,26 @@ type CustomButtonProps = {
   title: string;
   icon?: string | React.ReactNode;
   outline?: boolean;
-  onClick?: MouseEventHandler<HTMLDivElement>;
+  onClick?: MouseEventHandler<HTMLButtonElement>;
+  disabled?: boolean;
 };
 
-const CustomButton = ({ title, icon, outline, onClick }: CustomButtonProps) => (
-  <div
+const CustomButton = ({
+  title,
+  icon,
+  outline,
+  onClick,
+  disabled,
+}: CustomButtonProps) => (
+  <button
+    type="button"
     className={classNames("custom-button", { outline: Boolean(outline) })}
     onClick={onClick}
+    disabled={disabled}
   >
     {title}
     {icon && typeof icon === "string" ? <img src={icon} alt="" /> : icon}
-  </div>
+  </button>
 );
 
 export default CustomButton;

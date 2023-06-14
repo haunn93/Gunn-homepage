@@ -14,9 +14,7 @@ const NAVIGATION_LIST = [
   { title: "Pricing", href: "/pricing" },
   {
     title: "Signup",
-    href: `${
-      process.env.GATSBY_BACKOFFICE_PAGE || "https://backoffice.gunn.com.au"
-    }/signup`,
+    href: `${process.env.GATSBY_BACKOFFICE_PAGE}/signup`,
   },
 ];
 

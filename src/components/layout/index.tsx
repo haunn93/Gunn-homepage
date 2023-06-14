@@ -13,7 +13,7 @@ type Props = {
 const Layout = ({ children }: Props) => (
   <>
     <Helmet
-      defaultTitle="Gunn"
+      defaultTitle="WealthX"
       link={[{ rel: "shortcut icon", type: "image/png", href: `${FavIcon}` }]}
       meta={[{ name: "format-detection", content: "telephone=no" }]}
     />

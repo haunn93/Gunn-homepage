@@ -1,197 +1,131 @@
-@mixin pricing-header() {
-  display: inline-block;
-  font-size: 80px;
-  position: relative;
-  font-weight: var(--font-extra-bold);
-  span {
-    color: $primary-color;
-  }
-  @media (--lg-n-below) {
-    font-size: 60px;
-  }
-  @media (--md-n-below) {
-    text-align: center;
-    font-size: var(--font-size-5);
-  }
-}
-
 .pricing-container {
   margin-block: var(--size-10);
   margin-inline: var(--section-inline-spacing);
+  display: flex;
+  justify-content: center;
+  gap: 128px;
   @media (--md-n-below) {
     margin-block: var(--size-6);
+    flex-direction: column;
+    gap: 64px;
   }
 }
 
-.pricing-heading {
+.pricing-feature-container {
   display: flex;
+  flex-direction: column;
   justify-content: space-between;
-  text-align: right;
-  margin-block: var(--size-11);
-  @media (--lg-n-below) {
-    margin-top: 0;
-    margin-bottom: var(--size-8);
-    flex-direction: column;
-    align-items: center;
-  }
-  &__icon {
-    display: flex;
-    align-items: center;
-    @media (--lg-n-below) {
-      margin-right: 1rem;
-    }
-    @media (--md-n-below) {
-      margin-right: 1rem;
-    }
-  }
-  &__image {
-    display: flex;
-    width: 100px;
-    height: fit-content;
-    margin-right: 1.5rem;
-    margin-left: 3rem;
-    @media (--lg-n-below) {
-      width: 50px;
-      margin-right: 0.25rem;
-    }
-    @media (--md-n-below) {
-      width: 30px;
-      margin-right: 0.25rem;
-    }
-    img {
-      width: 100%;
-      height: 100%;
-    }
-  }
-  &__value {
-    font-size: 200px;
-    line-height: var(--font-lineheight-1);
-    font-weight: var(--font-extra-bold);
-    @media (--lg-n-below) {
-      font-size: 60px;
-      line-height: var(--font-lineheight-0);
-    }
-    @media (--md-n-below) {
-      font-size: 36px;
-    }
-  }
-  &__decoration-text {
-    @include decoration-text(150px, -110%, right, 0);
-    @media (--lg-n-below) {
-      @include decoration-text(70px, -70%, right, 0);
-    }
-    @media (--md-n-below) {
-      @include decoration-text(70px, -110%, right, 0);
-    }
-  }
-  &__free-pricing {
-    margin-top: var(--size-6);
-    @media (--md-n-below) {
-      text-align: center;
-    }
-  }
-  &__free-pricing-header {
-    @include pricing-header;
-    display: flex;
-    @media (--lg-n-below) {
-      margin-bottom: 2rem;
-    }
-  }
-  &__free-pricing-content {
-    width: 70%;
-    margin-left: auto;
-    color: var(--gray-5);
-
-    @media (--lg-n-below) {
-      text-align: center;
-      width: 80%;
-      margin-inline: auto;
-      color: black;
-    }
-  }
+  flex: 1 1;
+  margin-bottom: 50px;
 }
 
-.pricing-business-modal {
-  display: flex;
-  margin-left: var(--size-10);
-  @media (--lg-n-below) {
-    flex-direction: column-reverse;
-    text-align: center;
-    margin-left: 0;
-  }
-  &__container {
-    flex: 1;
-  }
-  &__wrapper {
-    display: flex;
-    flex-direction: column;
-    gap: var(--size-5);
-    @media (--md-n-below) {
-      width: 100%;
-    }
-  }
-  &__header {
-    @include pricing-header;
+.pricing-feature {
+  position: relative;
+  &__icon {
+    position: absolute;
+    top: 0;
+    left: -3rem;
+    width: 25px;
   }
   &__content {
-    font-size: var(--font-size-3);
-    line-height: var(--font-lineheight-3);
-    margin: 0;
+    font-size: 24px;
     @media (--md-n-below) {
-      font-size: var(--font-size-1);
+      font-size: 22px;
     }
   }
-  &__image {
-    flex: 1;
-    @media (--lg-n-below) {
-      margin-bottom: var(--size-10);
+}
+
+.pricing-price-content {
+  position: relative;
+  margin-bottom: 5rem;
+  &__header {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  &__price {
+    margin-block: 1rem;
+    font-size: 71px;
+    font-weight: bolder;
+    display: flex;
+    gap: 0.5rem;
+    @media (--md-n-below) {
+      font-size: 60px;
     }
-    img {
-      display: block;
-      margin-inline: auto;
-      width: 80%;
-      height: auto;
-      @media (--lg-n-below) {
-        margin-top: var(--size-7);
-        width: 100%;
+    &.highlights {
+      position: relative;
+      &::after {
+        position: absolute;
+        right: 24px;
+        width: 45%;
+        height: 2px;
+        bottom: 8px;
+        content: "";
+        background-color: $primary-color;
       }
     }
   }
-  &__decoration-text {
-    @include decoration-text(150px, -110%, left, 0);
-  }
-}
-
-.pricing-book-a-call {
-  width: 50%;
-  margin-block: var(--size-12);
-  margin-inline: var(--section-inline-spacing);
-  @media (--lg-n-below) {
-    width: 100%;
-    margin-left: 0;
-    padding: 1rem;
-    margin-block: var(--size-7);
-  }
-  .book-a-call {
-    margin-left: var(--size-10);
-    padding: 0;
-    @media (--lg-n-below) {
-      margin-left: 0;
-    }
-    &__container {
+  &__dollar-sign {
+    width: 44px;
+    display: flex;
+    align-items: center;
+    img {
       width: 100%;
     }
   }
-  &__slogan {
-    box-sizing: border-box;
-    text-align: right;
-    font-weight: bold;
-    div {
-      display: inline-block;
-      color: white;
-      background: $primary-color;
-      padding: var(--size-3) var(--size-7);
-      font-size: var(--font-size-3);
+  &__description {
+    font-size: 24px;
+    font-weight: lighter;
+    color: #78899f;
+    @media (--md-n-below) {
+      font-size: 20px;
+    }
+  }
+  &::after {
+    position: absolute;
+    left: -35px;
+    height: 1px;
+    width: 330px;
+    max-width: 100%;
+    bottom: -2.5rem;
+    content: "";
+    border-bottom: 2px solid #eeeff1;
+  }
+}
+.pricing-item {
+  width: 406px;
+  max-width: 100%;
+  height: 850px;
+  &__title {
+    position: relative;
+    font-size: 44px;
+    font-weight: var(--font-extra-bold);
+    margin-left: 75px;
+    margin-bottom: 1.5rem;
+    @media (--md-n-below) {
+      font-size: 38px;
+      margin-left: 35px;
+    }
+    &::before {
+      position: absolute;
+      left: -1rem;
+      height: 40px;
+      top: 5px;
+      content: "";
+      border-left: 2px solid $primary-color;
+    }
+  }
+  &__content {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid $primary-color;
+    border-radius: 10px;
+    padding: 50px 70px;
+    height: 720px;
+    @media (--md-n-below) {
+      padding: 40px 70px;
+    }
+    &.disabled {
+      border-color: #b3b3b3;
     }
   }
 }

@@ -60,7 +60,6 @@
 
 .be-a-broker-content {
   &__container {
-    width: var(--size-md);
     max-width: 100%;
     padding-left: var(--section-inline-spacing);
     @media (--xxl-n-below) {
@@ -72,7 +71,8 @@
     }
   }
   &__header {
-    @include section-header(120px);
+    @include section-header(82px);
+    width: 730px;
     @media (--xl-n-below) {
       @include section-header(90px);
     }
@@ -83,20 +83,25 @@
         font-size: 70px;
       }
     }
-    span {
+    .dot-char {
       color: $primary-color;
     }
-    &:after {
-      background-color: $primary-color;
-      bottom: -27px;
-      content: "";
-      height: 4px;
-      left: 4px;
-      margin-right: auto;
-      position: absolute;
-      right: 0;
-      transition: all 0.2s ease;
-      width: 190px;
+
+    .highlight-content {
+      position: relative;
+      color: black;
+      &:after {
+        background-color: $primary-color;
+        bottom: 6px;
+        content: "";
+        height: 4px;
+        left: 4px;
+        margin-right: auto;
+        position: absolute;
+        right: 0;
+        transition: all 0.2s ease;
+        width: 190px;
+      }
     }
     @media (--md-n-below) {
       display: flex;
@@ -114,7 +119,7 @@
     }
   }
   &__decoration-text {
-    @include decoration-text(300px, 60px, right, -60px);
+    @include decoration-text(300px, 10px, right, -80px);
     @media (--md-n-below) {
       @include decoration-text(70px, -16px, right, 0);
     }
@@ -123,6 +128,7 @@
     margin-top: var(--size-8);
     font-size: var(--font-size-5-5);
     line-height: 51px;
+    width: 720px;
     @media (--xxl-n-below) {
       font-size: 1.75rem;
       line-height: var(--font-lineheight-3);
@@ -179,6 +185,32 @@
       width: 100%;
     }
   }
+  &__how-it-work {
+    display: flex;
+    align-items: center;
+    width: 350px;
+    font-size: 34px;
+    gap: 2rem;
+    font-weight: var(--font-weight-3);
+    padding-block: var(--size-2);
+    margin-block: 5rem;
+    @media (--xl-n-below) {
+      font-size: var(--font-size-3);
+    }
+    @media (--md-n-below) {
+    }
+    img {
+      width: 25px;
+      margin-right: var(--size-4);
+      color: $primary-color;
+      @media (--xl-n-below) {
+        width: 18px;
+      }
+      @media (--md-n-below) {
+        width: 20px;
+      }
+    }
+  }
 }
 
 .be-a-broker-content-footer {
@@ -198,34 +230,9 @@
   div {
     box-shadow: var(--shadow-4);
   }
-  &__how-it-work {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 350px;
-    font-size: var(--font-size-4);
-    background-color: $primary-color;
-    color: white;
-    padding: var(--size-2) var(--size-5);
-    @media (--xl-n-below) {
-      font-size: var(--font-size-3);
-    }
-    @media (--md-n-below) {
-    }
-    img {
-      width: 25px;
-      margin-right: var(--size-4);
-      @media (--xl-n-below) {
-        width: 18px;
-      }
-      @media (--md-n-below) {
-        width: 20px;
-      }
-    }
-  }
   &__the-best-business {
     display: flex;
-    width: 700px;
+    width: 1000px;
     max-width: 100%;
     padding: var(--size-2) var(--size-8);
     background-color: var(--gray-11);

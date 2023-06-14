@@ -67,9 +67,6 @@ const Features = () => {
           <div className="feature-content__content-container">
             <div className="feature-content__header">
               {selectedFeature.title}
-              {!isMobile && (
-                <div className="feature-content__decoration-text">Gunn</div>
-              )}
             </div>
             <div className="feature-content__content">
               {selectedFeature.featureContent}

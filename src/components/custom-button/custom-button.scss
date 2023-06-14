@@ -22,6 +22,7 @@
     font-size: var(--font-size-0);
     padding-block: var(--size-3);
   }
+
   &:active:not(:focus-visible) {
     position: relative;
     /*     inset-block-start: 2px; */
@@ -78,6 +79,25 @@
       circle {
         stroke: $primary-color;
         fill: $primary-color;
+      }
+    }
+  }
+  &:disabled {
+    border-color: gray;
+    color: gray;
+    &:is(:hover, :focus) {
+      cursor: default;
+      color: gray;
+      background-color: white;
+      svg {
+        path {
+          stroke: white;
+          fill: white;
+        }
+        circle {
+          stroke: $primary-color;
+          fill: $primary-color;
+        }
       }
     }
   }

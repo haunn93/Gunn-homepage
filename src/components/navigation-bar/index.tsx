@@ -1,12 +1,8 @@
 import classNames from "classnames";
 import { navigate } from "gatsby";
 import React, { useEffect, useRef, useState } from "react";
-import { IconDark, LogoDark } from "../../assets/images";
-import {
-  useBackofficeURL,
-  useIsMobile,
-  useIsTablet,
-} from "../../hooks/common.hooks";
+import { LogoDark } from "../../assets/images";
+import { useBackofficeURL, useIsTablet } from "../../hooks/common.hooks";
 import "./navigation-bar.scss";
 
 type navigationLogoProps = { src: string };
@@ -17,9 +13,7 @@ const navigationItem = [
   { title: "Contact", href: "/contact" },
   {
     title: "Login",
-    href: `${
-      process.env.GATSBY_BACKOFFICE_PAGE || "https://backoffice.gunn.com.au"
-    }/login`,
+    href: `${process.env.GATSBY_BACKOFFICE_PAGE}/login`,
   },
 ];
 
@@ -35,7 +29,6 @@ const NavigationBar = () => {
   const backOfficeURL = useBackofficeURL();
   const signupPage = `${backOfficeURL}/signup`;
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const isMobile = useIsMobile();
   const isTablet = useIsTablet();
   const wrapperRef = useRef<HTMLInputElement>(null);
   useEffect(() => {
@@ -75,7 +68,7 @@ const NavigationBar = () => {
             handleClickMenuItem("/");
           }}
         >
-          <NavigationLogo src={isMobile ? IconDark : LogoDark} />
+          <NavigationLogo src={LogoDark} />
         </div>
         {!isTablet ? (
           <div className="navigation-bar__items">

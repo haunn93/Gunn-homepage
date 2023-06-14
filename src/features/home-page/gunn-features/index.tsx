@@ -17,7 +17,6 @@ const GunnFeatures = () => {
         <div className="gunn-features-content__wrapper">
           <div className="gunn-features-content__header">
             Jamm Packed With Features<span>.</span>
-            <div className="gunn-features-content__decoration-text">Gunn</div>
           </div>
           <div className="funn-features-content__features-container">
             <div className="gunn-features-content__features">
