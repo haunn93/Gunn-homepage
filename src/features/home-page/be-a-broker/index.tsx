@@ -41,19 +41,24 @@ const BeABroker = () => {
               Be The Pro
               <span className="dot-char">.</span>
             </div>
-            <div className="be-a-broker-content__header-top">
-              Your Clients <span className="highlight-content">Need</span>
-            </div>
+            {!isMobile && (
+              <div className="be-a-broker-content__header-top">
+                Your Clients <span className="highlight-content">Need</span>
+              </div>
+            )}
+
             <div className="be-a-broker-content__decoration-text">#1</div>
           </div>
           <div className="be-a-broker-content__context">
             Gain a 360 view of your clients wealth and give them the best
             experience in the market.
           </div>
-          <div className="be-a-broker-content__how-it-work">
-            <span>How it work</span>
-            <img src={PlayIcon} alt="" />
-          </div>
+          {!isMobile && (
+            <div className="be-a-broker-content__how-it-work">
+              <span>How it work</span>
+              <img src={PlayIcon} alt="" />
+            </div>
+          )}
         </div>
         {isMobile && (
           <div className="be-a-broker-content__signup-button">

@@ -73,8 +73,10 @@
   &__header {
     @include section-header(82px);
     width: 730px;
+    max-width: 100%;
     @media (--xl-n-below) {
       @include section-header(90px);
+      width: 100%;
     }
     #unn {
       font-size: 100px;
@@ -106,6 +108,7 @@
     @media (--md-n-below) {
       display: flex;
       font-size: 36px;
+      justify-content: center;
       #unn {
         font-size: 28px;
         color: black;
@@ -129,7 +132,9 @@
     font-size: var(--font-size-5-5);
     line-height: 51px;
     width: 720px;
+    max-width: 100%;
     @media (--xxl-n-below) {
+      width: auto;
       font-size: 1.75rem;
       line-height: var(--font-lineheight-3);
     }
