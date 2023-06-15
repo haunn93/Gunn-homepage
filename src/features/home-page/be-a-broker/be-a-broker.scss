@@ -237,7 +237,7 @@
   }
   &__the-best-business {
     display: flex;
-    width: 1000px;
+    width: 70%;
     max-width: 100%;
     padding: var(--size-2) var(--size-8);
     background-color: var(--gray-11);
@@ -253,9 +253,6 @@
       @media (--xl-only) {
         display: none;
       }
-    }
-    @media (--xxl-n-below) {
-      width: 50%;
     }
     @media (--lg-n-below) {
       width: 100%;
