@@ -47,11 +47,10 @@ const Contact = () => {
           </div>
         </div>
       </div>
-      {!isMobile && (
-        <div className="contact-image">
-          <img src={ClintOnAppDesktop} alt="" />
-        </div>
-      )}
+
+      <div className="contact-image">
+        <img src={ClintOnAppDesktop} alt="" />
+      </div>
     </div>
   );
 };

@@ -86,6 +86,9 @@
     text-align: right;
     color: $primary-color;
     margin-inline: var(--section-inline-spacing);
+    @media (--md-n-below) {
+      display: none;
+    }
   }
 }
 
@@ -100,6 +103,7 @@
   &__icon {
     width: 80px;
     @media (--md-n-below) {
+      display: none;
       width: 60px;
     }
     img {
@@ -162,7 +166,14 @@
       }
     }
     @media (--md-n-below) {
+      display: none;
       margin-top: var(--size-7);
     }
+  }
+}
+
+.pricing-book-a-call {
+  @media (--md-n-below) {
+    margin-bottom: 3rem;
   }
 }

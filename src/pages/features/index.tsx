@@ -52,18 +52,13 @@ const Features = () => {
         Features that will blow your mind<span>.</span>
       </div>
       <div className="features__feature-list">{renderGunnFeatureItem()}</div>
-      {!isMobile && (
-        <div className="features__small-content">
-          Many more features coming.
-        </div>
-      )}
+      <div className="features__small-content">Many more features coming.</div>
       <div className="features__feature-content">
         <div className="feature-content">
-          {!isMobile && (
-            <div className="feature-content__icon">
-              <img src={selectedFeature.icon} alt="" />
-            </div>
-          )}
+          <div className="feature-content__icon">
+            <img src={selectedFeature.icon} alt="" />
+          </div>
+
           <div className="feature-content__content-container">
             <div className="feature-content__header">
               {selectedFeature.title}

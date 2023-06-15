@@ -41,11 +41,10 @@ const BeABroker = () => {
               Be The Pro
               <span className="dot-char">.</span>
             </div>
-            {!isMobile && (
-              <div className="be-a-broker-content__header-top">
-                Your Clients <span className="highlight-content">Need</span>
-              </div>
-            )}
+
+            <div className="be-a-broker-content__header-bottom">
+              Your Clients <span className="highlight-content">Need</span>
+            </div>
 
             <div className="be-a-broker-content__decoration-text">#1</div>
           </div>
@@ -53,19 +52,15 @@ const BeABroker = () => {
             Gain a 360 view of your clients wealth and give them the best
             experience in the market.
           </div>
-          {!isMobile && (
-            <div className="be-a-broker-content__how-it-work">
-              <span>How it work</span>
-              <img src={PlayIcon} alt="" />
-            </div>
-          )}
-        </div>
-        {isMobile && (
-          <div className="be-a-broker-content__signup-button">
-            <SignupButton />
-          </div>
-        )}
 
+          <div className="be-a-broker-content__how-it-work">
+            <span>How it work</span>
+            <img src={PlayIcon} alt="" />
+          </div>
+        </div>
+        <div className="be-a-broker-content__signup-button">
+          <SignupButton />
+        </div>
         <div className="be-a-broker-content-footer">
           <div className="be-a-broker-content-footer__the-best-business">
             <img src={TheBestBusinessCanGet} alt="" />
@@ -76,26 +71,25 @@ const BeABroker = () => {
         </div>
       </div>
       <div className="be-a-broker__gradient-line" />
-      {!isMobile && (
-        <div className="be-a-broker-key-benefit">
-          <div className="be-a-broker-key-benefit__container">
-            <div className="be-a-broker-key-benefit__wrapper">
-              <div className="be-a-broker-key-benefit__title">Key Benefits</div>
-              {keyBenefits.map((item) => (
-                <KeyBenefitItem
-                  key={item.text}
-                  icon={item.icon}
-                  text={item.text}
-                />
-              ))}
-            </div>
-            <div className="be-a-broker-key-benefit__button-container">
-              <LaunchDemoButtonOutline />
-              <SignupButton />
-            </div>
+
+      <div className="be-a-broker-key-benefit">
+        <div className="be-a-broker-key-benefit__container">
+          <div className="be-a-broker-key-benefit__wrapper">
+            <div className="be-a-broker-key-benefit__title">Key Benefits</div>
+            {keyBenefits.map((item) => (
+              <KeyBenefitItem
+                key={item.text}
+                icon={item.icon}
+                text={item.text}
+              />
+            ))}
+          </div>
+          <div className="be-a-broker-key-benefit__button-container">
+            <LaunchDemoButtonOutline />
+            <SignupButton />
           </div>
         </div>
-      )}
+      </div>
     </div>
   );
 };
