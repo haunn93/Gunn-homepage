@@ -67,6 +67,7 @@
     padding-inline: var(--section-inline-spacing);
   }
   @media (--md-n-below) {
+    justify-content: center;
     padding-inline: 0;
     padding-top: var(--size-10);
     padding-bottom: var(--size-7);

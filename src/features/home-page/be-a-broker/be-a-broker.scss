@@ -62,9 +62,9 @@
   &__container {
     max-width: 100%;
     padding-left: var(--section-inline-spacing);
-    @media (--xxl-n-below) {
-      width: min(59%, var(--size-md));
-    }
+    // @media (--xxl-n-below) {
+    //   width: min(70%, var(--size-md));
+    // }
     @media (--md-n-below) {
       width: 100%;
       padding-inline: var(--section-inline-spacing);
@@ -76,6 +76,9 @@
     max-width: 100%;
     @media (--xl-n-below) {
       @include section-header(90px);
+      // width: 100%;
+    }
+    @media (--lg-n-below) {
       width: 100%;
     }
     #unn {
@@ -139,15 +142,17 @@
     width: 720px;
     max-width: 100%;
     @media (--xxl-n-below) {
-      width: auto;
+      width: 50%;
       font-size: 1.75rem;
       line-height: var(--font-lineheight-3);
     }
     @media (--xl-n-below) {
+      width: 50%;
       font-size: var(--font-size-4);
       line-height: var(--font-lineheight-3);
     }
     @media (--md-n-below) {
+      width: auto;
       font-size: var(--font-size-1);
       line-height: var(--font-size-4);
       font-weight: var(--font-weight-3);
@@ -187,12 +192,14 @@
     }
   }
   &__signup-button {
-    margin-bottom: var(--size-8);
-    text-align: center;
-    width: 40%;
-    margin-inline: auto;
+    display: none;
+
     @media (--md-n-below) {
-      display: none;
+      margin-block: var(--size-8);
+      text-align: center;
+      width: 40%;
+      margin-inline: auto;
+      display: block;
     }
     .custom-button {
       width: 100%;
