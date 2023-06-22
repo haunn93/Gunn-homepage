@@ -16,7 +16,7 @@ type ContactInfoProps = {
 const CONTACT_INFO = [
   { icon: HandPhoneIcon, title: "0416 338 438" },
   { icon: CalendarIcon, title: "Book call back" },
-  { icon: MailIcon, title: "clint@gunn.com.au" },
+  { icon: MailIcon, title: "clint@wealthx.au" },
 ];
 const ContactInfoItem = ({ title, icon }: ContactInfoProps) => (
   <div className="contact-info__item">

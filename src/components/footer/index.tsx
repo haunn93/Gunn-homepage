@@ -23,7 +23,7 @@ const CompanyContact = () => {
     { type: "Call", data: "0416 338 438" },
     {
       type: "Email",
-      data: "clint@gunn.com.au",
+      data: "clint@wealthx.au",
     },
   ];
   return (

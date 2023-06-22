@@ -723,7 +723,7 @@ const Privacy = () => (
     </p>
     <p dir="ltr">You can contact us by using the details below</p>
     <p dir="ltr">Clint Howen</p>
-    <p dir="ltr">Contact Number: 0416 338 438 Email: clint@gunn.com.au</p>
+    <p dir="ltr">Contact Number: 0416 338 438 Email: clint@wealthx.au</p>
     <p dir="ltr">
       We are committed to resolving your complaint and doing the right thing by
       our customers. Most complaints are resolved quickly, and you should hear
@@ -856,7 +856,7 @@ const Privacy = () => (
     </p>
     <p dir="ltr">You can contact us by using the details below:</p>
     <p dir="ltr">Clint Howen</p>
-    <p dir="ltr">Contact number: 0416 338 438 Email: clint@gunn.com.au</p>
+    <p dir="ltr">Contact number: 0416 338 438 Email: clint@wealthx.au</p>
     <p dir="ltr">
       What if you want to interact with us anonymously or use a pseudonym?
     </p>
