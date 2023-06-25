@@ -21,10 +21,6 @@ const LaunchDemoButtonOutline = () => {
 
 const LaunchDemoButton = () => {
   const demoPageURL = useDemoPageURL();
-  console.log(
-    "🚀 ~ file: launch-demo-button.tsx:24 ~ LaunchDemoButton ~ demoPageURL:",
-    demoPageURL
-  );
   return (
     <CustomButton
       title="Launch Demo"
