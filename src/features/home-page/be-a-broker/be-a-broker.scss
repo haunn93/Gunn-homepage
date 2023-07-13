@@ -214,6 +214,7 @@
     font-weight: var(--font-weight-3);
     padding-block: var(--size-2);
     margin-block: 5rem;
+    cursor: pointer;
     @media (--xl-n-below) {
       font-size: var(--font-size-3);
     }
@@ -345,5 +346,23 @@
     @media (--md-n-below) {
       margin-block: var(--size-9);
     }
+  }
+}
+
+.video-player {
+  &__overlay {
+    position: fixed;
+    width: 100vw;
+    top: 0;
+    left: 0;
+    z-index: var(--layer-important);
+    height: 100vh;
+    background-color: #161616c4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  &__wrapper {
+    width: 55%;
   }
 }

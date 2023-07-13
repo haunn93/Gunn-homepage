@@ -548,7 +548,7 @@ const Privacy = () => (
     <p>
       14 Moui Ave,&nbsp;
       <br />
-      Chittaway Bay, NSW 2261
+      Chittaway Bay, NSW 2261, Australia
     </p>
     <p>or</p>
     <p>You contact us directly by emailing us at clint@wealthx.au</p>

@@ -1,4 +1,5 @@
-import React from "react";
+import React, { useEffect } from "react";
+import ReactPlayer from "react-player";
 import {
   ClockIcon,
   HeartIcon,
@@ -32,6 +33,17 @@ const keyBenefits = [
 
 const BeABroker = () => {
   const isMobile = useIsMobile();
+  const [isVideoOpen, setIsVideoOpen] = React.useState(false);
+  const handleOpenVideo = (state) => {
+    setIsVideoOpen(state);
+  };
+  useEffect(() => {
+    if (isVideoOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "unset";
+    }
+  }, [isVideoOpen]);
   return (
     <div className="be-a-broker">
       <div className="be-a-broker__content">
@@ -53,9 +65,39 @@ const BeABroker = () => {
             experience in the market.
           </div>
 
-          <div className="be-a-broker-content__how-it-work">
+          <div
+            className="be-a-broker-content__how-it-work"
+            onClick={() => handleOpenVideo(true)}
+          >
             <span>How it work</span>
             <img src={PlayIcon} alt="" />
+            {isVideoOpen && (
+              <div
+                className="video-player__overlay"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  handleOpenVideo(false);
+                }}
+              >
+                <div
+                  className="video-player__wrapper"
+                  onClick={(e) => e.stopPropagation()}
+                  onKeyDown={(e) => {
+                    if (e.key === "Escape") {
+                      handleOpenVideo(false);
+                    }
+                  }}
+                >
+                  <ReactPlayer
+                    width="100%"
+                    height="100%"
+                    controls
+                    // playing
+                    url="https://d1rndq5v7rs3ry.cloudfront.net/Wealth+X+P2C+Export.mp4"
+                  />
+                </div>
+              </div>
+            )}
           </div>
         </div>
         <div className="be-a-broker-content__signup-button">
