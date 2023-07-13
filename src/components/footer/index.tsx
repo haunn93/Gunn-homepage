@@ -1,4 +1,4 @@
-import { navigate } from "gatsby";
+import { Link, navigate } from "gatsby";
 import React from "react";
 import { LogoLight } from "../../assets/images";
 import "./footer.scss";
@@ -95,9 +95,12 @@ const PrimaryFooter = () => (
 );
 const SecondaryFooter = () => (
   <div className="footer__secondary-footer">
-    <div>GUNN FINTECH | ACN 640 789 813</div>
-    <div className="privacy-button" onClick={() => navigate("/privacy")}>
-      PRIVACY & POLICY
+    <div>GUNN FINTECH PTY LTD| ACN 640 789 813</div>
+    <div className="privacy-and-term">
+      <div className="privacy-button">
+        <Link to="/privacy">PRIVACY & POLICY</Link> |{" "}
+        <Link to="/terms-conditions">terms and conditions</Link>
+      </div>
     </div>
   </div>
 );

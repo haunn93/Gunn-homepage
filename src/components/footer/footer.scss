@@ -34,9 +34,9 @@
       padding-inline: var(--size-8);
     }
     .privacy-button {
-      cursor: pointer;
-      &:hover {
-        text-decoration: underline;
+      a {
+        color: white;
+        text-transform: uppercase;
       }
     }
   }
@@ -150,4 +150,8 @@
       font-weight: 200;
     }
   }
+}
+
+.privacy-and-term {
+  display: flex;
 }
