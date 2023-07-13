@@ -5,7 +5,6 @@ import {
   HandPhoneIcon,
   MailIcon,
 } from "../../assets/images";
-import { useIsMobile } from "../../hooks/common.hooks";
 import "./contact.scss";
 
 type ContactInfoProps = {
@@ -30,29 +29,26 @@ const generateContactInfo = () =>
     <ContactInfoItem title={title} icon={icon} key={icon} />
   ));
 
-const Contact = () => {
-  const isMobile = useIsMobile();
-  return (
-    <div className="contact">
-      <div className="contact-info">
-        <div className="contact-info__container">
-          <div className="contact-info__header">
-            Find out how we can modernise your business <span>now,</span> and
-            into the <span>future.</span>
-          </div>
-          <div className="contact-info__item-container">
-            <div className="contact-info__item-wrapper">
-              {generateContactInfo()}
-            </div>
+const Contact = () => (
+  <div className="contact">
+    <div className="contact-info">
+      <div className="contact-info__container">
+        <div className="contact-info__header">
+          Find out how we can modernise your business <span>now,</span> and into
+          the <span>future.</span>
+        </div>
+        <div className="contact-info__item-container">
+          <div className="contact-info__item-wrapper">
+            {generateContactInfo()}
           </div>
         </div>
       </div>
-
-      <div className="contact-image">
-        <img src={ClintOnAppDesktop} alt="" />
-      </div>
     </div>
-  );
-};
+
+    <div className="contact-image">
+      <img src={ClintOnAppDesktop} alt="" />
+    </div>
+  </div>
+);
 
 export default Contact;

@@ -10,7 +10,6 @@ import {
 } from "../../../assets/images";
 import { LaunchDemoButtonOutline } from "../../../components/launch-demo-button";
 import SignupButton from "../../../components/signup-button";
-import { useIsMobile } from "../../../hooks/common.hooks";
 import "./be-a-broker.scss";
 
 type KeyBenefitItemProps = {
@@ -32,7 +31,6 @@ const keyBenefits = [
 ];
 
 const BeABroker = () => {
-  const isMobile = useIsMobile();
   const [isVideoOpen, setIsVideoOpen] = React.useState(false);
   const handleOpenVideo = (state) => {
     setIsVideoOpen(state);
@@ -92,7 +90,7 @@ const BeABroker = () => {
                     width="100%"
                     height="100%"
                     controls
-                    // playing
+                    playing
                     url="https://d1rndq5v7rs3ry.cloudfront.net/Wealth+X+P2C+Export.mp4"
                   />
                 </div>
