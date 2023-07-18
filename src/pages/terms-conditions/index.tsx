@@ -29,8 +29,9 @@ const Privacy = () => (
       Accounts are sometimes referred to in the Terms as &ldquo;you&rdquo; or
       &ldquo;your&rdquo;. The applicable operator of the Online Platform is Gunn
       Fintech Pty Ltd (ABN 44 640 789 813), trading as wealthx.au, with
-      registered offices at 14 Moui Ave, Chittaway Bay, NSW 2261 and is referred
-      to as &ldquo;Wealthx&rdquo;. Gunn Fintech Pty Ltd (trading as wealthx.au)
+      registered offices at 14 Moui Ave, Chittaway Bay, NSW 2261, Australia and
+      is referred to as &ldquo;Wealthx&rdquo;. Gunn Fintech Pty Ltd (trading as
+      wealthx.au)
       <br />
       <br />
       1.2 Modification to the Terms of Service
@@ -456,7 +457,18 @@ const Privacy = () => (
       any other provisions designed to survive, will survive any termination or
       expiration of the Terms for any reason.
     </p>
-    <h2>1.17 Wealthx&rsquo;s Remedies</h2>
+    <p>
+      <br />
+    </p>
+    <h2>1.17 Refund Policy</h2>
+    <p>
+      WealthX does not offer any refunds for accounts paid unless there was an
+      incorrect charged amount in services by Wealthx.&nbsp;
+    </p>
+    <p>
+      <br />
+    </p>
+    <h2>1.18 Wealthx&rsquo;s Remedies</h2>
     <p>
       Without prejudice to Wealthx&rsquo;s other rights under the Terms, if you
       breach the Terms in any way, Wealthx may take such action as Wealthx deems
@@ -471,7 +483,7 @@ const Privacy = () => (
       equitable relief in addition to (and not to the exclusion of or in
       substitution for) any other remedies at law or in equity.
     </p>
-    <h2>1.18 Indemnification</h2>
+    <h2>1.19 Indemnification</h2>
     <p>
       You agree to indemnify and hold Wealthx and its affiliates, agents,
       officers, and employees from and against any suit, action, claim, demand,
@@ -487,7 +499,7 @@ const Privacy = () => (
       provider while using your Wealthx Account, regardless of whether the
       specific use was expressly authorised by you.
     </p>
-    <h2>1.19 Limitation of Liability</h2>
+    <h2>1.20 Limitation of Liability</h2>
     <p>
       All express or implied guarantees, warranties, representations,
       statements, terms and conditions which are not expressly set out in these
@@ -516,7 +528,7 @@ const Privacy = () => (
       we are not liable for any indirect or consequential loss, or loss of
       business, goodwill, reputation or for business interruption.
     </p>
-    <h2>1.20 General</h2>
+    <h2>1.21 General</h2>
     <p>
       All rights in the Online Platform not otherwise expressly granted to you
       by the Terms are reserved to Wealthx. The Terms, together with the Privacy
@@ -548,11 +560,22 @@ const Privacy = () => (
     <p>
       14 Moui Ave,&nbsp;
       <br />
-      Chittaway Bay, NSW 2261, Australia
+      Chittaway Bay, NSW 2261
+      <br />
+      Australia
+    </p>
+    <p>
+      <br />
     </p>
     <p>or</p>
     <p>You contact us directly by emailing us at clint@wealthx.au</p>
     <p>Terms Last Modified: 05 july 2023</p>
+    <p>
+      <br />
+    </p>
+    <p>
+      <br />
+    </p>
   </div>
 );
 
