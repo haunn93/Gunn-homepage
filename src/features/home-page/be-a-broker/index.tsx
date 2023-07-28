@@ -67,7 +67,7 @@ const BeABroker = () => {
             className="be-a-broker-content__how-it-work"
             onClick={() => handleOpenVideo(true)}
           >
-            <span>How it work</span>
+            <span>How it works</span>
             <img src={PlayIcon} alt="" />
             {isVideoOpen && (
               <div
