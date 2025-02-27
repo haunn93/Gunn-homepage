@@ -1,9 +1,9 @@
 import React, { useEffect } from "react";
 import ReactPlayer from "react-player";
 import {
-  ClockIcon,
-  HeartIcon,
-  PhoneIcon,
+  TimerIcon,
+  DoubleHeartIcon,
+  MobileIcon,
   PlayIcon,
   RealEstateAgent,
   TheBestBusinessCanGet,
@@ -25,9 +25,9 @@ const KeyBenefitItem = ({ icon, text }: KeyBenefitItemProps) => (
 );
 
 const keyBenefits = [
-  { icon: PhoneIcon, text: "Personalised app experience" },
-  { icon: HeartIcon, text: "Increase brand retention & referrals" },
-  { icon: ClockIcon, text: "Increase efficiencies and increase revenue" },
+  { icon: MobileIcon, text: "Personalised app experience" },
+  { icon: DoubleHeartIcon, text: "Increase brand retention & referrals" },
+  { icon: TimerIcon, text: "Increase efficiencies and increase revenue" },
 ];
 
 const BeABroker = () => {
@@ -91,7 +91,7 @@ const BeABroker = () => {
                     height="100%"
                     controls
                     playing
-                    url="https://d1rndq5v7rs3ry.cloudfront.net/Wealth+X+P2C+Export.mp4"
+                    url="https://d1rndq5v7rs3ry.cloudfront.net/videos/hero_desktop_view.mov"
                   />
                 </div>
               </div>

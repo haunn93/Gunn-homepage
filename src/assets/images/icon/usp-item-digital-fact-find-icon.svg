@@ -1,0 +1,67 @@
+<svg
+  width="24"
+  height="29"
+  viewBox="0 0 24 29"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <rect x="2.36719" width="21.3061" height="26.6327" fill="#33FE9B" />
+  <rect
+    x="0.5"
+    y="2.86731"
+    width="20.3061"
+    height="25.6327"
+    fill="white"
+    stroke="#040D13"
+  />
+  <rect
+    x="9.61667"
+    y="8.13773"
+    width="0.887755"
+    height="8.58163"
+    transform="rotate(90 9.61667 8.13773)"
+    fill="#33FF99"
+    stroke="#33FE9B"
+    stroke-width="0.887755"
+  />
+  <rect
+    x="3.6987"
+    y="11.097"
+    width="0.887755"
+    height="2.66327"
+    transform="rotate(90 3.6987 11.097)"
+    fill="#33FF99"
+    stroke="#33FE9B"
+    stroke-width="0.887755"
+  />
+  <rect
+    x="3.84666"
+    y="15.6836"
+    width="0.591837"
+    height="2.95918"
+    transform="rotate(90 3.84666 15.6836)"
+    fill="#040D13"
+    stroke="#040D13"
+    stroke-width="0.591837"
+  />
+  <rect
+    x="6.65768"
+    y="18.7908"
+    width="0.887755"
+    height="5.62245"
+    transform="rotate(90 6.65768 18.7908)"
+    fill="#33FF99"
+    stroke="#33FE9B"
+    stroke-width="0.887755"
+  />
+  <rect
+    x="9.17283"
+    y="23.3776"
+    width="0.591837"
+    height="8.28571"
+    transform="rotate(90 9.17283 23.3776)"
+    fill="#33FF99"
+    stroke="#040D13"
+    stroke-width="0.591837"
+  />
+</svg>

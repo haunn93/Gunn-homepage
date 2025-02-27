@@ -1,7 +1,17 @@
+// This is Adobe Handwriting font imported from Typekit
+@import "https://use.typekit.net/hgv5oqe.css";
+// Example how to use:
+// font-family: "adobe-handwriting-ernie", sans-serif;
+// font-family: "adobe-handwriting-tiffany", sans-serif;
+
 * {
   -webkit-box-sizing: border-box;
   -moz-box-sizing: border-box;
   box-sizing: border-box;
+}
+
+body {
+  background-color: #f9f9fa;
 }
 
 a[x-apple-data-detectors] {

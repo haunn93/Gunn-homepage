@@ -1,34 +1,31 @@
-
 @import "open-props/media";
 
 @custom-media --md-n-below (width <=767px);
 @custom-media --xl-n-below (width <=1440px);
 
-html{
-    --font-size-1-5: 0.625rem;
-    --font-size-2-5: 0.875rem; /*14px */
-    --font-size-3-5: 1.375rem;
-    --font-size-5-5: 2.125rem;
-    --size-2-5: 0.875rem; /*14px */
-    --font-size-3-5: 1.375rem;
-    --navigation-height: 76px;
-    --section-inline-spacing: 95px;
-    --font-extra-bold: var(--font-weight-8);
-    --font-medium: var(--font-weight-5);
-    --font-semi-bold: var(--font-weight-6);
-    --section-height: calc(100vh - var(--navigation-height))
+html {
+  --font-size-1-5: 0.625rem;
+  --font-size-2-5: 0.875rem; /*14px */
+  --font-size-3-5: 1.375rem;
+  --font-size-5-5: 2.125rem;
+  --size-2-5: 0.875rem; /*14px */
+  --font-size-3-5: 1.375rem;
+  --navigation-height: 96px;
+  --section-inline-spacing: 128px;
+  --font-extra-bold: var(--font-weight-8);
+  --font-medium: var(--font-weight-5);
+  --font-semi-bold: var(--font-weight-6);
+  --section-height: calc(100vh - var(--navigation-height));
 }
 
-
-
 @media (--xl-n-below) {
-    html{
-        --section-inline-spacing: 70px;
-        }
+  html {
+    --section-inline-spacing: 70px;
+  }
 }
 
 @media (--md-n-below) {
-    html{
-        --section-inline-spacing: var(--size-5);
-        }
+  html {
+    --section-inline-spacing: var(--size-5);
+  }
 }

@@ -1,6 +1,7 @@
-export { default as LogoDark } from "./logo-dark.svg";
 export { default as LogoLight } from "./logo-light.svg";
-export { default as TheBestBusinessCanGet } from "./the-best-business-can-get.svg";
+export { default as WealthXLogoBlack } from "./wealthx-logo-black.svg";
+export { default as WealthXLogoWhite } from "./wealthx-logo-white.svg";
+export { default as TheBestBusinessCanGet } from "./the-best-a-business-can-get.svg";
 export { default as MaintainClientForLife } from "./maintain-client-for-life.svg";
 export { default as RealEstateAgent } from "./Real-Estate-Agent.png";
 export { default as NumberOne } from "./no-1.svg";
@@ -19,9 +20,9 @@ export { default as NewBackground } from "./new-background.svg";
 
 export { default as PlayIcon } from "./icon/play.svg";
 export { default as RocketIcon } from "./icon/rocket.svg";
-export { default as PhoneIcon } from "./icon/phone.svg";
-export { default as HeartIcon } from "./icon/heart.svg";
-export { default as ClockIcon } from "./icon/clock.svg";
+export { default as MobileIcon } from "./icon/mobile-icon.svg";
+export { default as DoubleHeartIcon } from "./icon/double-heart-icon.svg";
+export { default as TimerIcon } from "./icon/timer-icon.svg";
 export { default as CheckIcon } from "./icon/check.svg";
 export { default as BankIcon } from "./icon/bank.svg";
 export { default as IncomeIcon } from "./icon/income.svg";
@@ -36,3 +37,11 @@ export { default as HandPhoneIcon } from "./icon/hand-phone.svg";
 export { default as CalendarIcon } from "./icon/calendar.svg";
 export { default as MailIcon } from "./icon/mail.svg";
 export { default as LiveChatIcon } from "./icon/live-chat.svg";
+
+export { default as UspMarketingMaterialIcon } from "./icon/usp-item-marketing-material-icon.svg";
+export { default as UspWebsiteIcon } from "./icon/usp-item-website-icon.svg";
+export { default as UspDigitalFactFindIcon } from "./icon/usp-item-digital-fact-find-icon.svg";
+export { default as UspWealthAppIcon } from "./icon/usp-item-wealth-app-icon.svg";
+export { default as UspRetentionIcon } from "./icon/usp-item-retention-icon.svg";
+
+export { default as WalkthroughE2eThumbnailImage } from "./walkthrough-e2e-thumbnail.png";

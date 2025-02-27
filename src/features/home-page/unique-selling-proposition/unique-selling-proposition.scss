@@ -1,0 +1,202 @@
+.usp-section {
+  --usp-reinforcement-padding: 24px;
+  padding-inline: calc(
+    var(--section-inline-spacing) - var(--usp-reinforcement-padding)
+  );
+  padding-block: 96px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.usp-reinforcement-container {
+  --usp-reinforcement-padding: 24px;
+  background-color: white;
+  padding-left: var(--usp-reinforcement-padding);
+  padding-right: 112px;
+  padding-block: 80px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.usp-reinforcement-content-container {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  max-width: 600px;
+  width: 100%;
+}
+
+.usp-reinforcement-main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  &__headline {
+    font-size: 64px;
+    font-weight: 700;
+    &--primary-color {
+      color: $primary-color;
+    }
+  }
+  &__subHeadline {
+    font-family: "adobe-handwriting-tiffany", sans-serif;
+    font-size: 36px;
+    font-weight: 400;
+    &--underlined-primary-text {
+      text-decoration: underline;
+      text-decoration-color: $primary-color;
+    }
+  }
+}
+
+.usp-cta-buttons-container {
+  &--desktop {
+    display: flex;
+    gap: 80px;
+    font-size: 21px;
+    font-weight: 400;
+  }
+  &--mobile {
+    display: none;
+  }
+}
+
+.usp-cta-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  white-space: nowrap;
+  color: white;
+  padding-inline: 32px;
+  padding-block: 8px;
+  border: var(--border-size-1) solid $primary-color;
+  background-color: $primary-color;
+  border-radius: var(--radius-2);
+  min-height: 48px;
+  min-width: 200px;
+  transition: all 0.2s var(--ease-in-out-1);
+  &:active:not(:focus-visible) {
+    position: relative;
+  }
+  &:is(:hover, :focus) {
+    cursor: pointer;
+    background-color: #2bdb83;
+  }
+  &__book-call-back {
+    background: white;
+    color: $primary-color;
+    &:is(:hover, :focus) {
+      cursor: pointer;
+      color: var(--blue-0);
+      background-color: $primary-color;
+    }
+    &:active:not(:focus-visible) {
+      position: relative;
+    }
+  }
+}
+
+.usp-proof-video-container {
+  position: relative;
+  z-index: 1;
+  width: 40%;
+}
+
+.usp-proof-video {
+  max-width: 760px;
+  width: 100%;
+}
+
+.usp-proof-video-container-shadow-box__inner {
+  background-color: $primary-color;
+  position: absolute;
+  top: -11px;
+  right: -11px;
+  width: calc(70% + 10px);
+  height: calc(70% - 10px);
+  border-top-right-radius: 8px;
+  z-index: -1;
+}
+
+.usp-proof-video-container-shadow-box__outer {
+  background-color: $primary-color;
+  opacity: 0.4;
+  position: absolute;
+  top: -21px;
+  right: -21px;
+  width: calc(70% + 10px);
+  height: calc(70% - 10px);
+  border-top-right-radius: 16px;
+  z-index: -1;
+}
+
+.usp-container {
+  --usp-reinforcement-padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding-inline: var(--usp-reinforcement-padding);
+
+  &__headline {
+    margin-left: 8px;
+    font-size: 40px;
+    font-weight: 700;
+  }
+
+  &__items-container {
+    width: 100%;
+    // overflow: hidden;
+    overflow-x: auto; /* Enable horizontal scrolling */
+    -webkit-overflow-scrolling: touch; /* Enable smooth scrolling on touch devices */
+    scroll-snap-type: x mandatory;
+  }
+
+  &__items {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px;
+    width: max-content;
+  }
+}
+
+.usp-item {
+  &__container {
+    border: 1px solid $primary-color;
+    border-radius: 3px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 300px;
+    background-color: white;
+    scroll-snap-align: start;
+  }
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  &__title {
+    font-size: 18px;
+    font-weight: 700;
+  }
+  &__description {
+    font-size: 14px;
+    font-weight: 500;
+    color: #78899f;
+  }
+  &__proof-video-wrapper {
+    width: 100%;
+  }
+  &__proof-video {
+    width: 100%;
+    border-radius: 10px;
+  }
+}
+
+.usp-price {
+  text-align: right;
+  font-size: 24px;
+  font-weight: 700;
+}

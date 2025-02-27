@@ -1,14 +1,12 @@
 import classNames from "classnames";
 import { navigate } from "gatsby";
 import React, { useEffect, useRef, useState } from "react";
-import { LogoDark } from "../../assets/images";
+import { WealthXLogoBlack, WealthXLogoWhite } from "../../assets/images";
 import { useBackofficeURL, useIsTablet } from "../../hooks/common.hooks";
 import "./navigation-bar.scss";
 
-type navigationLogoProps = { src: string };
-
 const navigationItem = [
-  { title: "Features", href: "/features" },
+  // { title: "Features", href: "/features" },
   { title: "Pricing", href: "/pricing" },
   { title: "Contact", href: "/contact" },
   {
@@ -21,16 +19,24 @@ const handleNavigateSignupPage = (url: string) => {
   window.location.href = url;
 };
 
-const NavigationLogo = ({ src }: navigationLogoProps) => (
-  <img src={src} alt="" />
-);
-
 const NavigationBar = () => {
   const backOfficeURL = useBackofficeURL();
   const signupPage = `${backOfficeURL}/signup`;
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isMenuOpaque, setMenuOpaque] = useState(false);
+
   const isTablet = useIsTablet();
   const wrapperRef = useRef<HTMLInputElement>(null);
+
+  let logoSrc;
+  if (isTablet) {
+    logoSrc = WealthXLogoBlack;
+  } else if (isMenuOpaque) {
+    logoSrc = WealthXLogoBlack;
+  } else {
+    logoSrc = WealthXLogoWhite;
+  }
+
   useEffect(() => {
     /**
      * Alert if clicked on outside of element
@@ -51,6 +57,29 @@ const NavigationBar = () => {
     };
   }, [wrapperRef]);
 
+  useEffect(() => {
+    /**
+     * Handle scroll event to change menu opacity when scrolling past the hero section
+     */
+    const handleScroll = () => {
+      if (
+        typeof window !== "undefined" &&
+        window.scrollY > window.innerHeight - 100
+      ) {
+        setMenuOpaque(true);
+      } else {
+        setMenuOpaque(false);
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll);
+    handleScroll();
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
   const handleOpenMenu = () => {
     setIsMenuOpen(!isMenuOpen);
   };
@@ -61,14 +90,18 @@ const NavigationBar = () => {
   };
   return (
     <div className="navigation-bar" ref={wrapperRef}>
-      <div className="navigation-bar__container">
+      <div
+        className={classNames("navigation-bar__container", {
+          opaque: isMenuOpaque,
+        })}
+      >
         <div
           className="navigation-bar__icon"
           onClick={() => {
             handleClickMenuItem("/");
           }}
         >
-          <NavigationLogo src={LogoDark} />
+          <img src={logoSrc} alt="wealthx-logo" />
         </div>
         {!isTablet ? (
           <div className="navigation-bar__items">
@@ -85,7 +118,9 @@ const NavigationBar = () => {
             ))}
             <button
               type="button"
-              className="navigation-bar__button"
+              className={classNames("navigation-bar__button", {
+                opaque: isMenuOpaque,
+              })}
               onClick={() => handleNavigateSignupPage(signupPage)}
             >
               Sign-up

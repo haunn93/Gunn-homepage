@@ -1,22 +1,33 @@
 .navigation-bar {
   height: var(--navigation-height);
-  position: sticky;
+  position: fixed;
   top: 0;
   z-index: var(--layer-important);
   width: 100%;
   @media (--lg-n-below) {
+    position: sticky;
     box-shadow: var(--shadow-1);
   }
   &__container {
     justify-content: space-between;
     display: flex;
     align-items: center;
-    background-color: white;
-    padding-inline: var(--section-inline-spacing);
+    background-color: transparent;
+    backdrop-filter: blur(3px);
+    padding-left: var(--section-inline-spacing);
+    padding-right: 88px;
     height: 100%;
+    color: white;
+    @media (--lg-n-below) {
+      background-color: white;
+    }
+    &.opaque {
+      background-color: white;
+      color: black;
+    }
   }
   &__items {
-    font: var(--font-semi-bold) var(--font-size-3) proxima-nova;
+    font: var(--font-semi-bold) var(--font-size-4) proxima-nova;
     display: flex;
     align-items: center;
     gap: var(--size-9);
@@ -27,7 +38,7 @@
   }
   &__icon {
     cursor: pointer;
-    width: 100px;
+    width: 156px;
     img {
       width: 100%;
       height: auto;
@@ -41,14 +52,13 @@
   &__button {
     display: inline-flex;
     white-space: nowrap;
-    font-weight: var(--font-medium);
-    font-size: var(--font-size-3);
+    font: var(--font-semi-bold) var(--font-size-4) proxima-nova;
     padding-inline: var(--size-8);
     padding-block: var(--size-2);
     border: var(--border-size-2) solid $primary-color;
     background-color: transparent;
     border-radius: var(--radius-2);
-    color: black;
+    color: white;
     &:is(:hover, :focus) {
       cursor: pointer;
       color: var(--blue-0);
@@ -58,6 +68,9 @@
     &:active:not(:focus-visible) {
       position: relative;
       /*     inset-block-start: 2px; */
+    }
+    &.opaque {
+      color: black;
     }
   }
   &__menu {
