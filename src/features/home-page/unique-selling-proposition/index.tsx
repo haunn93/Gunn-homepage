@@ -68,7 +68,7 @@ const UspItem = ({ title, icon, description, url }: UspItemProps) => (
     </div>
     <div className="usp-item__description">{description}</div>
     <div className="usp-item__proof-video-wrapper">
-      <video autoPlay loop muted className="usp-item__proof-video">
+      <video autoPlay playsInline loop muted className="usp-item__proof-video">
         <source src={url} type="video/mp4" />
       </video>
     </div>
@@ -137,6 +137,7 @@ const UspSection = ({
               />
             }
             className="usp-proof-video"
+            playsinline
           />
           <div className="usp-proof-video-container-shadow-box__inner" />
           <div className="usp-proof-video-container-shadow-box__outer" />

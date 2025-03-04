@@ -31,7 +31,7 @@ const HeroSection = () => {
   const backOfficeURL = useBackofficeURL();
   return (
     <div className="hero-section">
-      <video autoPlay muted loop className="hero-video">
+      <video autoPlay playsInline muted loop className="hero-video">
         <source
           src="https://d1rndq5v7rs3ry.cloudfront.net/videos/hero_desktop_view.mov"
           type="video/mp4"

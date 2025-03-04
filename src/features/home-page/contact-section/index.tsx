@@ -63,6 +63,7 @@ const ReinforcementAndContactSection = ({
               />
             }
             className="contact-section-proof-video"
+            playsinline
           />
           <div className="contact-section-proof-video-container-shadow-box__inner" />
           <div className="contact-section-proof-video-container-shadow-box__outer" />
