@@ -1,0 +1,211 @@
+.product-profits-section {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  @media (--md-n-below) {
+    flex-direction: column;
+  }
+}
+
+.product-profits-hero-image-container {
+  flex: 1 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 45%;
+  @media (--md-n-below) {
+    flex-direction: column-reverse;
+    max-width: 100%;
+  }
+  // height: 100%;
+}
+
+.product-profits-content-container {
+  flex: 1 1;
+  padding-left: 128px;
+  padding-right: 196px;
+  padding-top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  align-items: center;
+  @media (--md-n-below) {
+    padding-left: var(--section-inline-spacing);
+    padding-right: var(--section-inline-spacing);
+  }
+}
+
+.product-profits-headline-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.product-profits-hero-image {
+  flex: 1 1;
+  position: relative;
+  @media (--md-n-below) {
+    height: 700px;
+    flex: auto;
+  }
+  @media (--md-n-below) {
+    height: 466px;
+  }
+  &::after {
+    content: "";
+    border: var(--border-size-4) solid #33fe99;
+    position: absolute;
+    top: 74px;
+    left: 3%;
+    border-radius: var(--radius-2);
+    width: 93%;
+    height: 98%;
+    box-shadow: var(--shadow-3);
+    @media (--lg-n-below) {
+      top: 32px;
+      left: 4%;
+      width: 90%;
+    }
+    @media (--md-n-below) {
+      top: 20px;
+      border: var(--border-size-3) solid #33fe99;
+    }
+  }
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 40%;
+  }
+  &__headline {
+    background: #131c24;
+    width: 100%;
+    font-family: "adobe-handwriting-ernie", sans-serif;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 74px;
+    color: white;
+    text-align: center;
+    @media (--md-n-below) {
+      font-size: 16px;
+      line-height: 34px;
+    }
+  }
+}
+
+.product-profits {
+  color: #051315;
+  &__headline {
+    position: relative;
+    font-weight: 500;
+    font-size: 36px;
+    text-align: center;
+    z-index: 1;
+    @media (--md-n-below) {
+      font-size: 20px;
+    }
+    &--highlighted {
+      font-weight: 700;
+      font-size: 64px;
+      @media (--md-n-below) {
+        font-size: 32px;
+      }
+    }
+    &--decorative {
+      position: absolute;
+      color: #f6f6f6;
+      font-size: 128px;
+      font-weight: 700;
+      right: 0;
+      bottom: 0;
+      z-index: -1;
+      @media (--md-n-below) {
+        font-size: 96px;
+      }
+    }
+  }
+  &__subHeadline {
+    font-size: 24px;
+    font-weight: 400;
+    text-align: center;
+    padding-inline: 128px;
+    @media (--md-n-below) {
+      padding-inline: 0px;
+      font-size: 16px;
+    }
+  }
+}
+
+.product-profits-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+}
+
+.product-profits-container {
+  display: grid;
+  grid-template: auto / repeat(2, 1fr);
+  gap: 64px;
+  width: fit-content;
+  @media (--md-n-below) {
+    grid-template: unset;
+    grid-template-columns: repeat(10, 1fr);
+    width: max-content;
+  }
+}
+
+.product-profits-item {
+  &__container {
+    max-width: 300px;
+    display: flex;
+    width: fit-content;
+    padding: 16px 20px;
+    border: 1.5px solid #33ff99;
+    gap: 32px;
+  }
+  &__text-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  &__title {
+    font-size: 15px;
+  }
+  &__description {
+    font-size: 12px;
+    color: #78899f;
+  }
+}
+
+.product-profits-cta-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 21px;
+  font-weight: 800;
+  width: 300px;
+  height: 86px;
+  border: var(--border-size-1) solid $primary-color;
+  background-color: $primary-color;
+  border-radius: var(--radius-2);
+  transition: all 0.2s var(--ease-in-out-1);
+  @media (--md-n-below) {
+    display: none;
+  }
+  &:active:not(:focus-visible) {
+    position: relative;
+  }
+
+  img {
+    width: 30px;
+    height: 30px;
+    margin-left: var(--size-3);
+  }
+
+  &:is(:hover, :focus) {
+    cursor: pointer;
+    background-color: #2bdb83;
+  }
+}

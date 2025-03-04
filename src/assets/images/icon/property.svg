@@ -1,19 +1,9 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 25.4.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 100 100" style="enable-background:new 0 0 100 100;" xml:space="preserve">
-<style type="text/css">
-	.st0{fill:none;stroke:#040D13;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;}
-	.st1{fill-rule:evenodd;clip-rule:evenodd;fill:#040D13;}
-	.st2{fill-rule:evenodd;clip-rule:evenodd;fill:#33FF99;}
-</style>
-<g id="Group_16819">
-	<path id="Path_1216" class="st0" d="M6.9,95.5h79.2V43H6.9V95.5z"/>
-	<path id="Path_1217" class="st0" d="M53.7,77.1h22.1V53.5H53.7V77.1z"/>
-	<path id="Path_1218" class="st1" d="M53.7,66.4h22.1v-3.3H53.7V66.4z"/>
-	<path id="Path_1219" class="st1" d="M62.5,53.7v23.1h3.2V53.7H62.5z"/>
-	<path id="Path_1220" class="st2" d="M59.2,5.2L100,33.6H18.3L59.2,5.2z"/>
-	<path id="Path_1221" class="st0" d="M46,5.2l44,29.4H2L46,5.2z"/>
-	<path id="Path_1222" class="st0" d="M21.2,11.8L5.9,11.9l0,19.5l15.6-11.6L21.2,11.8z"/>
-</g>
+<svg width="27" height="26" viewBox="0 0 27 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.10352 24.9936H23.1135V11.0596H2.10352V24.9936Z" stroke="#040D13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.5078 20.1277H20.3668V13.8477H14.5078V20.1277Z" stroke="#040D13" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M14.5078 17.2846H20.3668V16.4036H14.5078V17.2846Z" fill="#040D13"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M16.8691 13.9087V20.0277H17.7131V13.9087H16.8691Z" fill="#040D13"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M15.9669 1.02563L26.8029 8.58064H5.13086L15.9669 1.02563Z" fill="#33FF99"/>
+<path d="M12.469 1.02563L24.143 8.83764H0.792969L12.469 1.02563Z" stroke="#040D13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5.90731 2.7937L1.82731 2.8217L1.82031 8.0157L5.96831 4.9317L5.90731 2.7937Z" stroke="#040D13" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

@@ -7,6 +7,8 @@ import GunnContact from "../features/home-page/gunn-contact";
 import GunnFeatures from "../features/home-page/gunn-features";
 import HeroSection from "../features/home-page/hero-section";
 import UspSection from "../features/home-page/unique-selling-proposition";
+import ProductProfitSection from "../features/home-page/product-profit";
+import ReinforcementAndContactSection from "../features/home-page/contact-section";
 
 // Hero section
 // -> Headline
@@ -48,11 +50,13 @@ const IndexPage: React.FC<PageProps> = () => (
   <>
     <HeroSection />
     <UspSection />
-    {/* <BeABroker />
-    <GunnAdvantage />
-    <GunnFeatures />
-    <Devices />
-    <GunnContact /> */}
+    <ProductProfitSection />
+    <ReinforcementAndContactSection />
+    {/* <BeABroker /> */}
+    {/* <GunnFeatures /> */}
+    {/* <GunnAdvantage /> */}
+    {/* <Devices /> */}
+    {/* <GunnContact /> */}
   </>
 );
 

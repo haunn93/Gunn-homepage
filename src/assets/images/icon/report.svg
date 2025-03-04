@@ -1,40 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 25.4.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 100 100" style="enable-background:new 0 0 100 100;" xml:space="preserve">
-<style type="text/css">
-	.st0{fill:none;stroke:#040D12;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;}
-	.st1{fill-rule:evenodd;clip-rule:evenodd;fill:#33FF99;}
-	.st2{fill:#33FF99;}
-	.st3{fill:#FFFFFF;}
-	.st4{fill:none;stroke:#040D12;stroke-width:3;}
-	.st5{fill:none;}
-</style>
-<g id="Group_16730">
-	<g id="Group_16726">
-		<g id="Group_16724">
-			<g id="Group_16722">
-				<path id="Path_11851" class="st0" d="M32.4,23.5c-6.7-2.7-14.2,0.5-16.9,7.2s0.5,14.2,7.2,16.9c6.7,2.7,14.2-0.5,16.9-7.2
-					c1.5-3.8,1.2-8.1-0.9-11.6l-11.1,6.7L32.4,23.5z"/>
-			</g>
-			<g id="Group_16723">
-				<path id="Path_11852" class="st1" d="M44.4,22.3c-1.5-2.5-3.8-4.5-6.6-5.6l-5.1,12.6L44.4,22.3z"/>
-			</g>
-			<rect id="Rectangle_2527" x="62.8" y="14.2" class="st2" width="9.3" height="74.2"/>
-			<g id="Rectangle_2528">
-				<rect x="73.2" y="46.7" class="st3" width="10.4" height="41.7"/>
-				<rect x="75.2" y="48.7" class="st4" width="6.4" height="37.7"/>
-			</g>
-			<line id="Line_709" class="st4" x1="9.6" y1="58" x2="44.4" y2="58"/>
-			<line id="Line_710" class="st4" x1="9.6" y1="67.5" x2="44.4" y2="67.5"/>
-			<line id="Line_711" class="st4" x1="9.6" y1="77" x2="44.4" y2="77"/>
-			<line id="Line_712" class="st4" x1="9.6" y1="86.5" x2="44.4" y2="86.5"/>
-			<g id="Rectangle_2529">
-				<rect x="2.5" y="0.3" class="st5" width="95.1" height="99.7"/>
-				<rect x="4.5" y="2.3" class="st4" width="91" height="95.7"/>
-			</g>
-			<line id="Line_713" class="st4" x1="55.4" y1="88.1" x2="88.6" y2="88.1"/>
-		</g>
-	</g>
-</g>
+<svg width="27" height="28" viewBox="0 0 27 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.84636 6.77253C8.43325 6.60566 7.9919 6.51977 7.54636 6.51953C7.08945 6.51953 6.63703 6.60956 6.21492 6.78447C5.79282 6.95938 5.40932 7.21575 5.08634 7.53892C4.76335 7.8621 4.5072 8.24574 4.33253 8.66794C4.15786 9.09015 4.0681 9.54263 4.06836 9.99953C4.06889 10.9213 4.43528 11.8051 5.08704 12.4569C5.7388 13.1086 6.62263 13.475 7.54436 13.4755C8.46574 13.4745 9.34906 13.1078 10.0004 12.4561C10.6517 11.8044 11.0178 10.9209 11.0184 9.99953C11.0172 9.36854 10.8444 8.74976 10.5184 8.20953L7.54436 9.99953L8.84636 6.77253Z" stroke="#040D12" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M12.0539 6.45352C11.647 5.7737 11.0299 5.24475 10.2959 4.94653L8.91992 8.32755L12.0539 6.45352Z" fill="#33FF99"/>
+<path d="M19.4665 4.27246H16.9805V24.1635H19.4665V4.27246Z" fill="#33FF99"/>
+<path d="M22.5743 12.9744H19.7773V24.1634H22.5743V12.9744Z" fill="white"/>
+<path d="M22.0743 13.4744H20.2773V23.6634H22.0743V13.4744Z" stroke="#040D12"/>
+<path d="M2.72656 16.0134H12.0516" stroke="#040D12"/>
+<path d="M2.72656 18.5574H12.0516" stroke="#040D12"/>
+<path d="M2.72656 21.1006H12.0516" stroke="#040D12"/>
+<path d="M2.72656 23.6436H12.0516" stroke="#040D12"/>
+<path d="M25.8053 1.04248H1.32031V26.7705H25.8053V1.04248Z" stroke="#040D12"/>
+<path d="M15.0195 24.0674H23.9205" stroke="#040D12"/>
 </svg>

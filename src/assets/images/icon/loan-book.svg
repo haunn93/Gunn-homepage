@@ -1,30 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 25.4.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 100 100" style="enable-background:new 0 0 100 100;" xml:space="preserve">
-<style type="text/css">
-	.st0{fill:#33FF99;}
-	.st1{fill:none;stroke:#78899F;stroke-width:3;}
-	.st2{fill:#FFFFFF;}
-	.st3{fill:none;stroke:#040D13;stroke-width:3;}
-	.st4{fill:#FF3343;}
-	.st5{fill:#FFDF58;}
-</style>
-<rect id="Rectangle_2595" x="6.6" y="12.7" class="st0" width="93.4" height="67.9"/>
-<g id="Group_16835">
-	<path id="Path_1247" class="st1" d="M8.6,30h55.4"/>
-	<g id="Rectangle_2508">
-		<rect x="0.3" y="20.1" class="st2" width="93.4" height="67.9"/>
-		<rect x="1.9" y="21.7" class="st3" width="90.2" height="64.7"/>
-	</g>
-	<path id="Path_11839" class="st1" d="M8.6,41.9h47"/>
-	<path id="Path_11840" class="st1" d="M8.6,53.8h53.9"/>
-	<path id="Path_11841" class="st1" d="M8.6,65.7h47"/>
-	<rect id="Rectangle_2509" x="79.8" y="27.5" class="st0" width="6.4" height="4.2"/>
-	<rect id="Rectangle_2510" x="79.8" y="51.9" class="st0" width="6.4" height="4.2"/>
-	<rect id="Rectangle_2511" x="79.8" y="75.3" class="st4" width="6.4" height="4.2"/>
-	<rect id="Rectangle_2512" x="79.8" y="40.2" class="st4" width="6.4" height="3.2"/>
-	<path id="Path_11842" class="st1" d="M8.6,77.6h47"/>
-	<rect id="Rectangle_2513" x="79.8" y="63.6" class="st5" width="6.4" height="4.2"/>
-</g>
+<svg width="34" height="26" viewBox="0 0 34 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M33.8111 0.332031H2.16211V23.35H33.8111V0.332031Z" fill="#33FF99"/>
+<path d="M2.84375 6.20898H21.6289" stroke="#78899F"/>
+<path d="M31.6549 2.8501H0.00585938V25.8681H31.6549V2.8501Z" fill="white"/>
+<path d="M31.1549 3.3501H0.505859V25.3681H31.1549V3.3501Z" stroke="#040D13"/>
+<path d="M2.84375 10.238H18.7949" stroke="#78899F"/>
+<path d="M2.84375 14.269H21.1055" stroke="#78899F"/>
+<path d="M2.84375 18.2991H18.7949" stroke="#78899F"/>
+<path d="M29.1385 5.36816H26.9805V6.80716H29.1385V5.36816Z" fill="#33FF99"/>
+<path d="M29.1385 13.6392H26.9805V15.0782H29.1385V13.6392Z" fill="#33FF99"/>
+<path d="M29.1385 21.552H26.9805V22.991H29.1385V21.552Z" fill="#FF3343"/>
+<path d="M29.1385 9.68311H26.9805V10.7621H29.1385V9.68311Z" fill="#FF3343"/>
+<path d="M2.84375 22.3301H18.7949" stroke="#78899F"/>
+<path d="M29.1385 17.5962H26.9805V19.0352H29.1385V17.5962Z" fill="#FFDF58"/>
 </svg>

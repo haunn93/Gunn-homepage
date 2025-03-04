@@ -31,18 +31,30 @@
   @media (--xxl-n-above) {
     width: 50%;
   }
+  @media (--md-n-below) {
+    width: 100%;
+  }
 }
 
 .headline-container {
   font-size: 64px;
   color: white;
   font-weight: 700;
+  @media (--md-n-below) {
+    font-size: 32px;
+    text-align: center;
+  }
 }
 
 .subHeadline-container {
   font-size: 34px;
   color: white;
   font-weight: 500;
+  @media (--md-n-below) {
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+  }
 }
 
 .hero-cta-button {
@@ -64,6 +76,9 @@
   }
   &:active:not(:focus-visible) {
     position: relative;
+  }
+  @media (--md-n-below) {
+    align-self: center;
   }
 }
 
@@ -90,6 +105,9 @@
   justify-content: center;
   align-items: center;
   gap: 32px;
+  @media (--md-n-below) {
+    display: none;
+  }
 }
 
 .key-benefits {

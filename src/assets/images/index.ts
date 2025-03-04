@@ -38,10 +38,11 @@ export { default as CalendarIcon } from "./icon/calendar.svg";
 export { default as MailIcon } from "./icon/mail.svg";
 export { default as LiveChatIcon } from "./icon/live-chat.svg";
 
-export { default as UspMarketingMaterialIcon } from "./icon/usp-item-marketing-material-icon.svg";
-export { default as UspWebsiteIcon } from "./icon/usp-item-website-icon.svg";
-export { default as UspDigitalFactFindIcon } from "./icon/usp-item-digital-fact-find-icon.svg";
-export { default as UspWealthAppIcon } from "./icon/usp-item-wealth-app-icon.svg";
-export { default as UspRetentionIcon } from "./icon/usp-item-retention-icon.svg";
+export { default as MarketingMaterialIcon } from "./icon/marketing-material-icon.svg";
+export { default as WebsiteIcon } from "./icon/website-icon.svg";
+export { default as DigitalFactFindIcon } from "./icon/digital-fact-find-icon.svg";
+export { default as WealthAppIcon } from "./icon/wealth-app-icon.svg";
+export { default as RetentionIcon } from "./icon/retention-icon.svg";
 
 export { default as WalkthroughE2eThumbnailImage } from "./walkthrough-e2e-thumbnail.png";
+export { default as BrandingConsistencyThumbnailImage } from "./branding-consistency-thumbnail.png";

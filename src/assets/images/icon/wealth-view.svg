@@ -1,17 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 25.4.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 100 100" style="enable-background:new 0 0 100 100;" xml:space="preserve">
-<style type="text/css">
-	.st0{fill:#33FF99;}
-	.st1{fill:none;stroke:#040D13;stroke-width:3;}
-</style>
-<g id="Group_16824">
-	<ellipse id="Ellipse_87" class="st0" cx="78.3" cy="32.2" rx="21.1" ry="22.1"/>
-	<g id="Group_3742">
-		<path id="Path_1245" class="st1" d="M44.2,35.5H1.6v54.4H75V67.7"/>
-		<path id="Path_1246" class="st1" d="M12.2,75l19.6-20.9l14.1,15l36-39.5v29"/>
-		<path id="Path_1247" class="st1" d="M55,28h27.4"/>
-	</g>
-</g>
+<svg width="33" height="27" viewBox="0 0 33 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M26.056 14.2437C29.7684 14.2437 32.778 11.1003 32.778 7.22266C32.778 3.34507 29.7684 0.20166 26.056 0.20166C22.3435 0.20166 19.334 3.34507 19.334 7.22266C19.334 11.1003 22.3435 14.2437 26.056 14.2437Z" fill="#33FF99"/>
+<path d="M15.207 8.26929H1.67188V25.5603H25.0176V18.5212" stroke="#040D13" stroke-width="1.5"/>
+<path d="M5.05664 20.825L11.2988 14.1931L15.7734 18.9597L27.2207 6.39722V15.6062" stroke="#040D13" stroke-width="1.5"/>
+<path d="M18.6582 5.8855H27.377" stroke="#040D13" stroke-width="1.5"/>
 </svg>

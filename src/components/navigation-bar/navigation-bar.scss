@@ -16,6 +16,9 @@
     backdrop-filter: blur(3px);
     padding-left: var(--section-inline-spacing);
     padding-right: 88px;
+    @media (--md-n-below) {
+      padding-right: var(--section-inline-spacing);
+    }
     height: 100%;
     color: white;
     @media (--lg-n-below) {
@@ -70,6 +73,9 @@
       /*     inset-block-start: 2px; */
     }
     &.opaque {
+      color: black;
+    }
+    @media (--md-n-below) {
       color: black;
     }
   }

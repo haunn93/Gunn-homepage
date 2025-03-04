@@ -1,17 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 25.4.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 100 100" style="enable-background:new 0 0 100 100;" xml:space="preserve">
-<style type="text/css">
-	.st0{fill-rule:evenodd;clip-rule:evenodd;fill:#33FF99;}
-	.st1{fill:none;stroke:#040D13;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;}
-</style>
-<g id="Group_16816">
-	<path id="Path_1198" class="st0" d="M37.6,20.3H0.8v59.5h13.3L37.6,20.3z"/>
-	<path id="Path_1199" class="st1" d="M7.8,79.7h90.6V20.3H7.8V79.7z"/>
-	<path id="Path_1200" class="st1" d="M64.6,46.3c6.6-0.3,12.2,4.8,12.5,11.4c0.3,6.6-4.8,12.2-11.4,12.5
-		c-6.6,0.3-12.2-4.8-12.5-11.4c0-0.2,0-0.4,0-0.5C53,51.9,58.1,46.5,64.6,46.3z"/>
-	<path id="Path_1201" class="st1" d="M76,46.3c6.6-0.3,12.2,4.8,12.6,11.4c0.3,6.6-4.8,12.2-11.4,12.6c-6.6,0.3-12.2-4.8-12.6-11.4
-		c0-0.2,0-0.4,0-0.6C64.5,51.8,69.6,46.5,76,46.3z"/>
-</g>
+<svg width="36" height="24" viewBox="0 0 36 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M13.5101 1.46118H0.203125V22.9262H5.02012L13.5101 1.46118Z" fill="#33FF99"/>
+<path d="M2.75 22.9262H35.45V1.46118H2.75V22.9262Z" stroke="#040D13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23.2334 10.8652C24.3524 10.8907 25.4155 11.359 26.1896 12.1674C26.9637 12.9758 27.3855 14.0582 27.3624 15.1772C27.3855 16.2962 26.9637 17.3787 26.1896 18.1871C25.4155 18.9955 24.3524 19.4638 23.2334 19.4892C22.1145 19.4638 21.0513 18.9955 20.2772 18.1871C19.5031 17.3787 19.0813 16.2962 19.1044 15.1772C19.0813 14.0582 19.5031 12.9758 20.2772 12.1674C21.0513 11.359 22.1145 10.8907 23.2334 10.8652Z" stroke="#040D13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27.3623 10.8652C28.4813 10.8907 29.5444 11.359 30.3185 12.1674C31.0926 12.9758 31.5144 14.0582 31.4913 15.1772C31.5144 16.2962 31.0926 17.3787 30.3185 18.1871C29.5444 18.9955 28.4813 19.4638 27.3623 19.4892C26.2434 19.4638 25.1802 18.9955 24.4061 18.1871C23.632 17.3787 23.2103 16.2962 23.2333 15.1772C23.2103 14.0582 23.632 12.9758 24.4061 12.1674C25.1802 11.359 26.2434 10.8907 27.3623 10.8652Z" stroke="#040D13" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

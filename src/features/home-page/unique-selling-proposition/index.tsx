@@ -2,56 +2,49 @@ import React from "react";
 import ReactPlayer from "react-player";
 
 import {
-  UspDigitalFactFindIcon,
-  UspMarketingMaterialIcon,
-  UspRetentionIcon,
-  UspWealthAppIcon,
-  UspWebsiteIcon,
+  DigitalFactFindIcon,
+  MarketingMaterialIcon,
+  RetentionIcon,
+  WealthAppIcon,
+  WebsiteIcon,
   WalkthroughE2eThumbnailImage,
 } from "../../../assets/images";
 
 import "./unique-selling-proposition.scss";
-// Reinforcement section
-// Headline
-// SubHeadline
-// CTA buttons
-// Proof video
+import { useBackofficeURL } from "../../../hooks/common.hooks";
 
-// Unique selling proposition section (USP section)
-// Title
-// Offering features container
 const uspItems = [
   {
     title: "Marketing Material",
-    icon: UspMarketingMaterialIcon,
+    icon: MarketingMaterialIcon,
     description:
       "A bunch of royalty free marketing material to get you started.",
     url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/marketing_material.mov",
   },
   {
     title: "Website",
-    icon: UspWebsiteIcon,
+    icon: WebsiteIcon,
     description:
       "Website templates and hosting done by us. Just forward a domain.",
     url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/website.mov",
   },
   {
     title: "Digital Fact Find",
-    icon: UspDigitalFactFindIcon,
+    icon: DigitalFactFindIcon,
     description:
       "Clean, high converting fact find that can be embedded or hosted by us.",
     url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/digital_fact_find.mov",
   },
   {
     title: "Wealth App",
-    icon: UspWealthAppIcon,
+    icon: WealthAppIcon,
     description:
       "A white labeled client facing app to keep clients engaged with your brand.",
     url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/wealth_app.mov",
   },
   {
     title: "Retention",
-    icon: UspRetentionIcon,
+    icon: RetentionIcon,
     description:
       "Identify at risk of churn clients,  smart triggers about key clients movements.",
     url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/retention.mov",
@@ -83,7 +76,10 @@ const UspItem = ({ title, icon, description, url }: UspItemProps) => (
 );
 
 const UspSection = () => {
-  const a = "";
+  const handleNavigateSignupPage = (url: string) => {
+    window.location.href = `${url}/signup`;
+  };
+  const backOfficeURL = useBackofficeURL();
   return (
     <div className="usp-section">
       <div className="usp-reinforcement-container">
@@ -103,10 +99,16 @@ const UspSection = () => {
             </div>
           </div>
           <div className="usp-cta-buttons-container--desktop">
-            <div className="usp-cta-button usp-cta-button__book-call-back">
+            <div
+              className="usp-cta-button usp-cta-button__book-call-back"
+              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+            >
               Book call back
             </div>
-            <div className="usp-cta-button usp-cta-button__sign-up">
+            <div
+              className="usp-cta-button usp-cta-button__sign-up"
+              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+            >
               Sign-up
             </div>
           </div>
@@ -128,7 +130,12 @@ const UspSection = () => {
           <div className="usp-proof-video-container-shadow-box__inner" />
           <div className="usp-proof-video-container-shadow-box__outer" />
         </div>
-        <div className="usp-cta-buttons-container--mobile">Upgrade</div>
+        <div
+          className="usp-cta-buttons-container--mobile"
+          onClick={() => handleNavigateSignupPage(backOfficeURL)}
+        >
+          Upgrade
+        </div>
       </div>
       <div className="usp-container">
         <div className="usp-container__headline">

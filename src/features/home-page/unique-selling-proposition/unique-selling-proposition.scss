@@ -7,6 +7,9 @@
   display: flex;
   flex-direction: column;
   gap: 64px;
+  @media (--md-n-below) {
+    padding-inline: var(--section-inline-spacing);
+  }
 }
 
 .usp-reinforcement-container {
@@ -17,6 +20,10 @@
   padding-block: 80px;
   display: flex;
   justify-content: space-between;
+  @media (--md-n-below) {
+    padding-right: var(--usp-reinforcement-padding);
+    flex-direction: column;
+  }
 }
 
 .usp-reinforcement-content-container {
@@ -31,11 +38,18 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
+  @media (--md-n-below) {
+    gap: 40px;
+  }
   &__headline {
     font-size: 64px;
     font-weight: 700;
     &--primary-color {
       color: $primary-color;
+    }
+    @media (--md-n-below) {
+      font-size: 32px;
+      text-align: center;
     }
   }
   &__subHeadline {
@@ -46,6 +60,10 @@
       text-decoration: underline;
       text-decoration-color: $primary-color;
     }
+    @media (--md-n-below) {
+      font-size: 16px;
+      text-align: center;
+    }
   }
 }
 
@@ -55,9 +73,50 @@
     gap: 80px;
     font-size: 21px;
     font-weight: 400;
+    @media (--md-n-below) {
+      display: none;
+    }
   }
   &--mobile {
     display: none;
+    @media (--md-n-below) {
+      display: initial;
+      max-width: 200px;
+      align-self: center;
+      box-sizing: border-box;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      white-space: nowrap;
+      color: white;
+      padding-inline: 32px;
+      padding-block: 8px;
+      border: var(--border-size-1) solid $primary-color;
+      background-color: $primary-color;
+      border-radius: var(--radius-2);
+      min-height: 48px;
+      min-width: 200px;
+      transition: all 0.2s var(--ease-in-out-1);
+      &:active:not(:focus-visible) {
+        position: relative;
+      }
+      &:is(:hover, :focus) {
+        cursor: pointer;
+        background-color: #2bdb83;
+      }
+      &__book-call-back {
+        background: white;
+        color: $primary-color;
+        &:is(:hover, :focus) {
+          cursor: pointer;
+          color: var(--blue-0);
+          background-color: $primary-color;
+        }
+        &:active:not(:focus-visible) {
+          position: relative;
+        }
+      }
+    }
   }
 }
 
@@ -101,35 +160,60 @@
   position: relative;
   z-index: 1;
   width: 40%;
+  @media (--md-n-below) {
+    width: 100%;
+  }
 }
 
 .usp-proof-video {
   max-width: 760px;
   width: 100%;
+  @media (--md-n-below) {
+    max-width: 300px;
+  }
+  // &::before {
+  //   content: "";
+  //   position: absolute;
+  //   top: -11px;
+  //   right: -11px;
+  //   width: calc(70% + 10px);
+  //   height: calc(70% - 10px);
+  //   background-color: $primary-color;
+  //   border-top-right-radius: 8px;
+  //   z-index: -1;
+  //   @media (--md-n-below) {
+  //     width: calc(100% + 10px);
+  //     height: calc(100% - 10px);
+  //   }
+  // }
 }
 
-.usp-proof-video-container-shadow-box__inner {
-  background-color: $primary-color;
-  position: absolute;
-  top: -11px;
-  right: -11px;
-  width: calc(70% + 10px);
-  height: calc(70% - 10px);
-  border-top-right-radius: 8px;
-  z-index: -1;
-}
+// .usp-proof-video-container-shadow-box__inner {
+//   background-color: $primary-color;
+//   position: absolute;
+//   top: -11px;
+//   right: -11px;
+//   width: calc(70% + 10px);
+//   height: calc(70% - 10px);
+//   border-top-right-radius: 8px;
+//   z-index: -1;
+//   @media (--md-n-below) {
+//     width: calc(100% + 10px);
+//     height: calc(100% - 10px);
+//   }
+// }
 
-.usp-proof-video-container-shadow-box__outer {
-  background-color: $primary-color;
-  opacity: 0.4;
-  position: absolute;
-  top: -21px;
-  right: -21px;
-  width: calc(70% + 10px);
-  height: calc(70% - 10px);
-  border-top-right-radius: 16px;
-  z-index: -1;
-}
+// .usp-proof-video-container-shadow-box__outer {
+//   background-color: $primary-color;
+//   opacity: 0.4;
+//   position: absolute;
+//   top: -21px;
+//   right: -21px;
+//   width: calc(70% + 10px);
+//   height: calc(70% - 10px);
+//   border-top-right-radius: 16px;
+//   z-index: -1;
+// }
 
 .usp-container {
   --usp-reinforcement-padding: 24px;
@@ -137,11 +221,18 @@
   flex-direction: column;
   gap: 48px;
   padding-inline: var(--usp-reinforcement-padding);
+  @media (--md-n-below) {
+    padding-inline: 0;
+  }
 
   &__headline {
     margin-left: 8px;
     font-size: 40px;
     font-weight: 700;
+    @media (--md-n-below) {
+      font-size: 32px;
+      text-align: center;
+    }
   }
 
   &__items-container {
@@ -199,4 +290,7 @@
   text-align: right;
   font-size: 24px;
   font-weight: 700;
+  @media (--md-n-below) {
+    display: none;
+  }
 }
