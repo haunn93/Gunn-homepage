@@ -24,3 +24,7 @@ export const useBackofficeURL = () =>
 
 export const useDemoPageURL = () =>
   process.env.GATSBY_DEMO_PAGE || "https://demo.app.wealthx.au";
+
+export const useGtmId = () => process.env.GATSBY_GTM_ID || "";
+
+export const useMetaPixelId = () => process.env.GATSBY_PIXEL_ID || "";

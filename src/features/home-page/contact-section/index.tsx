@@ -4,7 +4,16 @@ import { BrandingConsistencyThumbnailImage } from "../../../assets/images";
 import "./contact-session.scss";
 import { useBackofficeURL } from "../../../hooks/common.hooks";
 
-const ReinforcementAndContactSection = () => {
+type ReinforcementAndContactSectionProps = {
+  dataCalLink: string;
+  dataCalConfig: string;
+  dataCalNamespace: string;
+};
+const ReinforcementAndContactSection = ({
+  dataCalLink,
+  dataCalConfig,
+  dataCalNamespace,
+}: ReinforcementAndContactSectionProps) => {
   const handleNavigateSignupPage = (url: string) => {
     window.location.href = `${url}/signup`;
   };
@@ -27,7 +36,9 @@ const ReinforcementAndContactSection = () => {
           <div className="contact-section-cta-buttons-container--desktop">
             <div
               className="contact-section-cta-button contact-section-cta-button__book-call-back"
-              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+              data-cal-link={dataCalLink}
+              data-cal-config={dataCalConfig}
+              data-cal-namespace={dataCalNamespace}
             >
               Book call back
             </div>

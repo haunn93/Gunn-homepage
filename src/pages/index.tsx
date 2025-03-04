@@ -1,5 +1,7 @@
 import type { PageProps } from "gatsby";
-import React from "react";
+import React, { useEffect } from "react";
+import { getCalApi } from "@calcom/embed-react";
+
 import BeABroker from "../features/home-page/be-a-broker";
 import Devices from "../features/home-page/devices";
 import GunnAdvantage from "../features/home-page/gunn-advangate";
@@ -46,18 +48,43 @@ import ReinforcementAndContactSection from "../features/home-page/contact-sectio
 // 330 => 336
 // 96
 // 128
-const IndexPage: React.FC<PageProps> = () => (
-  <>
-    <HeroSection />
-    <UspSection />
-    <ProductProfitSection />
-    <ReinforcementAndContactSection />
-    {/* <BeABroker /> */}
-    {/* <GunnFeatures /> */}
-    {/* <GunnAdvantage /> */}
-    {/* <Devices /> */}
-    {/* <GunnContact /> */}
-  </>
-);
+const dataCalLink = "clint-howen-a1nwdi/intro";
+const dataCalConfig = '{ layout: "month_view" }';
+const dataCalNamespace = "intro";
+
+const IndexPage: React.FC<PageProps> = () => {
+  useEffect(() => {
+    // Initialize CalCom
+    (async () => {
+      const cal = await getCalApi({ namespace: "intro" });
+      cal("ui", {
+        layout: "month_view",
+        hideEventTypeDetails: false,
+      });
+    })();
+  }, []);
+
+  return (
+    <>
+      <HeroSection />
+      <UspSection
+        dataCalLink={dataCalLink}
+        dataCalConfig={dataCalConfig}
+        dataCalNamespace={dataCalNamespace}
+      />
+      <ProductProfitSection />
+      <ReinforcementAndContactSection
+        dataCalLink={dataCalLink}
+        dataCalConfig={dataCalConfig}
+        dataCalNamespace={dataCalNamespace}
+      />
+      {/* <BeABroker /> */}
+      {/* <GunnFeatures /> */}
+      {/* <GunnAdvantage /> */}
+      {/* <Devices /> */}
+      {/* <GunnContact /> */}
+    </>
+  );
+};
 
 export default IndexPage;

@@ -75,7 +75,16 @@ const UspItem = ({ title, icon, description, url }: UspItemProps) => (
   </div>
 );
 
-const UspSection = () => {
+type UspSectionProps = {
+  dataCalLink: string;
+  dataCalConfig: string;
+  dataCalNamespace: string;
+};
+const UspSection = ({
+  dataCalLink,
+  dataCalConfig,
+  dataCalNamespace,
+}: UspSectionProps) => {
   const handleNavigateSignupPage = (url: string) => {
     window.location.href = `${url}/signup`;
   };
@@ -101,7 +110,9 @@ const UspSection = () => {
           <div className="usp-cta-buttons-container--desktop">
             <div
               className="usp-cta-button usp-cta-button__book-call-back"
-              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+              data-cal-link={dataCalLink}
+              data-cal-config={dataCalConfig}
+              data-cal-namespace={dataCalNamespace}
             >
               Book call back
             </div>
