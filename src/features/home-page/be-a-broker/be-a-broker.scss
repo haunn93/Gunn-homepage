@@ -62,9 +62,7 @@
   &__container {
     max-width: 100%;
     padding-left: var(--section-inline-spacing);
-    // @media (--xxl-n-below) {
-    //   width: min(70%, var(--size-md));
-    // }
+
     @media (--md-n-below) {
       width: 100%;
       padding-inline: var(--section-inline-spacing);
@@ -76,7 +74,6 @@
     max-width: 100%;
     @media (--xl-n-below) {
       @include section-header(90px);
-      // width: 100%;
     }
     @media (--lg-n-below) {
       width: 100%;

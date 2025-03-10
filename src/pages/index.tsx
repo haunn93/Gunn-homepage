@@ -36,12 +36,12 @@ const IndexPage: React.FC<PageProps> = () => {
         dataCalConfig={dataCalConfig}
         dataCalNamespace={dataCalNamespace}
       />
-      {/* <ProductProfitSection /> */}
-      {/* <ReinforcementAndContactSection
+      <ProductProfitSection />
+      <ReinforcementAndContactSection
         dataCalLink={dataCalLink}
         dataCalConfig={dataCalConfig}
         dataCalNamespace={dataCalNamespace}
-      /> */}
+      />
       {/* <BeABroker /> */}
       {/* <GunnFeatures /> */}
       {/* <GunnAdvantage /> */}

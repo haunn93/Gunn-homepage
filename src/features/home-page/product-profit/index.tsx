@@ -12,19 +12,10 @@ import {
   ReportIcon,
   TagIcon,
   WealthView,
-  RocketIcon,
   RocketWhiteIcon,
 } from "../../../assets/images";
 import { useBackofficeURL } from "../../../hooks/common.hooks";
-// Product profits section
-// Hero image
-// Profit container
-// -> Profit container headline
-// -> Profit container subheadline
-// -> Profit container items
-// -> Profit container CTA button
 
-// Reinforcement section
 const productProfitItems = [
   {
     title: "Website Templates",

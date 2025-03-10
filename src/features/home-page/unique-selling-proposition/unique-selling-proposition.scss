@@ -10,7 +10,6 @@
   @media (--md-n-below) {
     padding-inline: var(--section-inline-spacing);
     padding-top: 40px;
-    // padding-bottom: 48px;
   }
 }
 
@@ -22,23 +21,15 @@
   padding-block: 80px;
   display: flex;
   justify-content: space-between;
-  // @media (--xxl-n-above) {
-  //   width: 50%;
-  // }
-
-  // @media (--xxl-only) {
-  // }
 
   @media (--xl-n-below) {
     padding-right: var(--usp-reinforcement-padding);
     gap: 48px;
-    // background-color: red;
   }
 
   @media (--lg-n-below) {
     flex-direction: column;
     gap: 72px;
-    // background-color: blue;
   }
 
   @media (--md-n-below) {
@@ -76,12 +67,6 @@
     &--primary-color {
       color: $primary-color;
     }
-    // @media (--xxl-n-above) {
-    //   width: 50%;
-    // }
-
-    // @media (--xxl-only) {
-    // }
 
     @media (--xl-n-below) {
       font-size: 48px;
@@ -150,7 +135,6 @@
       padding-inline: 32px;
       padding-block: 8px;
       border: var(--border-size-1) solid $primary-color;
-      // background-color: $primary-color;
       border-radius: var(--radius-2);
       min-height: 48px;
       min-width: 200px;
@@ -214,7 +198,6 @@
   }
   @media (--xl-n-below) {
     padding-inline: 16px;
-    // min-/
   }
 }
 
@@ -299,7 +282,7 @@
   }
 }
 
-.hidden-lg-only {
+.usp-hidden-lg-only {
   @media (--lg-only) {
     display: none;
   }
@@ -311,7 +294,7 @@
   gap: 60px;
 }
 
-.show-lg-only {
+.usp-show-lg-only {
   display: none;
   @media (--lg-only) {
     display: flex;

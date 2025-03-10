@@ -2,7 +2,7 @@
   display: flex;
   justify-content: space-between;
   background: white;
-  @media (--md-n-below) {
+  @media (--xl-n-below) {
     flex-direction: column;
   }
 }
@@ -27,9 +27,16 @@
   flex-direction: column;
   gap: 72px;
   align-items: center;
+  @media (--xxl-n-below) {
+    padding-right: 96px;
+    padding-left: 48px;
+  }
+  @media (--xl-n-below) {
+    padding-right: 48px;
+  }
   @media (--md-n-below) {
-    padding-left: var(--section-inline-spacing);
-    padding-right: var(--section-inline-spacing);
+    padding-inline: var(--section-inline-spacing);
+    padding-top: 128px;
   }
 }
 
@@ -41,8 +48,12 @@
 
 .product-profits-hero-image {
   position: relative;
+  height: 100%;
   aspect-ratio: 3/4;
   width: 870px;
+  @media (--xxl-n-below) {
+    width: 100%;
+  }
   @media (--md-n-below) {
     height: 700px;
     flex: auto;
@@ -60,6 +71,9 @@
     width: 87%;
     height: 100%;
     box-shadow: var(--shadow-3);
+    @media (--xxl-n-below) {
+      width: 83%;
+    }
     @media (--lg-n-below) {
       top: 32px;
       left: 4%;
@@ -85,6 +99,9 @@
     line-height: 74px;
     color: white;
     text-align: center;
+    @media (--xxl-only) {
+      font-size: 24px;
+    }
     @media (--md-n-below) {
       font-size: 16px;
       line-height: 34px;
@@ -98,8 +115,10 @@
     position: relative;
     font-weight: 500;
     font-size: 36px;
-    // text-align: center;
     z-index: 1;
+    @media (--xl-n-below) {
+      text-align: center;
+    }
     @media (--md-n-below) {
       font-size: 20px;
     }
@@ -128,6 +147,9 @@
     font-weight: 400;
     text-align: center;
     padding-inline: 128px;
+    @media (--xl-n-below) {
+      padding-inline: 196px;
+    }
     @media (--md-n-below) {
       padding-inline: 0px;
       font-size: 16px;
@@ -152,6 +174,12 @@
   grid-template: auto / repeat(2, 1fr);
   gap: 64px;
   width: fit-content;
+  @media (--xxl-n-below) {
+    gap: 24px;
+  }
+  @media (--xl-n-below) {
+    gap: 64px;
+  }
   @media (--md-n-below) {
     grid-template: unset;
     grid-template-columns: repeat(10, 1fr);

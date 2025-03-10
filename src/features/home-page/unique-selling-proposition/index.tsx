@@ -74,27 +74,7 @@ const UspItem = ({ title, icon, description, url }: UspItemProps) => (
     </div>
   </div>
 );
-// // @media (--xxl-n-above) {
-// //   width: 50%;
-// // }
 
-// // @media (--xxl-only) {
-// // }
-
-// @media (--xl-only) {
-//   flex-direction: column;
-//   background-color: red;
-// }
-
-// @media (--lg-only) {
-//   background-color: blue;
-// }
-
-// @media (--md-n-below) {
-//   padding-right: var(--usp-reinforcement-padding);
-//   flex-direction: column;
-//   gap: 96px;
-// }
 type UspSectionProps = {
   dataCalLink: string;
   dataCalConfig: string;
@@ -120,14 +100,14 @@ const UspSection = ({
                 !
               </span>
             </div>
-            <div className="usp-reinforcement-main-content__subHeadline hidden-lg-only">
+            <div className="usp-reinforcement-main-content__subHeadline usp-hidden-lg-only">
               Take your brokerage to
               <span className="usp-reinforcement-main-content__subHeadline--underlined-primary-text">
                 &nbsp;the next level&nbsp;
               </span>
             </div>
           </div>
-          <div className="usp-cta-buttons-container--desktop hidden-lg-only">
+          <div className="usp-cta-buttons-container--desktop usp-hidden-lg-only">
             <div
               className="usp-cta-button usp-cta-button__book-call-back"
               data-cal-link={dataCalLink}
@@ -150,7 +130,7 @@ const UspSection = ({
             poster={WalkthroughE2eThumbnailImage}
           />
         </div>
-        <div className="usp-reinforcement-sub-content show-lg-only">
+        <div className="usp-reinforcement-sub-content usp-show-lg-only">
           <div className="usp-reinforcement-main-content__subHeadline">
             Take your brokerage to
             <span className="usp-reinforcement-main-content__subHeadline--underlined-primary-text">
@@ -181,7 +161,7 @@ const UspSection = ({
           Upgrade
         </div>
       </div>
-      <div className="usp-container">
+      {/* <div className="usp-container">
         <div className="usp-container__headline">
           Plug and play or use the elements you need.
         </div>
@@ -199,7 +179,7 @@ const UspSection = ({
           </div>
         </div>
         <div className="usp-price">All this from $79 Per Month.</div>
-      </div>
+      </div> */}
     </div>
   );
 };

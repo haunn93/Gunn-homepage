@@ -25,13 +25,46 @@ const ReinforcementAndContactSection = ({
           <div className="contact-section-reinforcement-main-content">
             <div className="contact-section-reinforcement-main-content__headline">
               Consistency matters most for your brand
+              <span className="contact-section-reinforcement-main-content__headline--primary-color">
+                !
+              </span>
             </div>
-            <div className="contact-section-reinforcement-main-content__subHeadline">
+            <div className="contact-section-reinforcement-main-content__subHeadline contact-section-hidden-lg-only">
               The power of an
               <span className="contact-section-reinforcement-main-content__subHeadline--underlined-primary-text">
                 &nbsp;all in one
               </span>
             </div>
+          </div>
+          <div className="contact-section-cta-buttons-container--desktop contact-section-hidden-lg-only">
+            <div
+              className="contact-section-cta-button contact-section-cta-button__book-call-back"
+              data-cal-link={dataCalLink}
+              data-cal-config={dataCalConfig}
+              data-cal-namespace={dataCalNamespace}
+            >
+              Book call back
+            </div>
+            <div
+              className="contact-section-cta-button contact-section-cta-button__sign-up"
+              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+            >
+              Sign-up
+            </div>
+          </div>
+        </div>
+        <div className="contact-section-proof-video-wrapper">
+          <VideoPlayer
+            url="https://d1rndq5v7rs3ry.cloudfront.net/videos/branding_consistency_desktop_720.mp4"
+            poster={BrandingConsistencyThumbnailImage}
+          />
+        </div>
+        <div className="contact-section-reinforcement-sub-content contact-section-show-lg-only">
+          <div className="contact-section-reinforcement-main-content__subHeadline">
+            The power of an
+            <span className="contact-section-reinforcement-main-content__subHeadline--underlined-primary-text">
+              &nbsp;all in one
+            </span>
           </div>
           <div className="contact-section-cta-buttons-container--desktop">
             <div
@@ -50,10 +83,6 @@ const ReinforcementAndContactSection = ({
             </div>
           </div>
         </div>
-        <VideoPlayer
-          url="https://d1rndq5v7rs3ry.cloudfront.net/videos/branding_consistency_desktop_720.mp4"
-          poster={BrandingConsistencyThumbnailImage}
-        />
       </div>
       <div className="contact-section-container">
         <div className="contact-section-wrapper">
@@ -62,7 +91,9 @@ const ReinforcementAndContactSection = ({
               Upgrade your offering!
             </div>
             <div className="contact-section-content__subHeadline">
-              Call me direct if you like. Clint 0416 338 438
+              Call me direct if you like.{" "}
+              <br className="contact-section-show-lg-n-xxl-only" /> Clint 0416
+              338 438
             </div>
           </div>
           <div className="contact-section-cta-buttons-container__direct-call">
