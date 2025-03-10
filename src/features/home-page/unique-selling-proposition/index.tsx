@@ -1,5 +1,4 @@
 import React from "react";
-import ReactPlayer from "react-player";
 
 import {
   DigitalFactFindIcon,
@@ -12,6 +11,7 @@ import {
 
 import "./unique-selling-proposition.scss";
 import { useBackofficeURL } from "../../../hooks/common.hooks";
+import VideoPlayer from "../../../components/VideoPlayer";
 
 const uspItems = [
   {
@@ -19,35 +19,35 @@ const uspItems = [
     icon: MarketingMaterialIcon,
     description:
       "A bunch of royalty free marketing material to get you started.",
-    url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/marketing_material.mov",
+    url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/marketing_material_720.mp4",
   },
   {
     title: "Website",
     icon: WebsiteIcon,
     description:
       "Website templates and hosting done by us. Just forward a domain.",
-    url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/website.mov",
+    url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/website_720.mov",
   },
   {
     title: "Digital Fact Find",
     icon: DigitalFactFindIcon,
     description:
       "Clean, high converting fact find that can be embedded or hosted by us.",
-    url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/digital_fact_find.mov",
+    url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/digital_fact_find_720.mp4",
   },
   {
     title: "Wealth App",
     icon: WealthAppIcon,
     description:
       "A white labeled client facing app to keep clients engaged with your brand.",
-    url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/wealth_app.mov",
+    url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/wealth_app_720.mp4",
   },
   {
     title: "Retention",
     icon: RetentionIcon,
     description:
       "Identify at risk of churn clients,  smart triggers about key clients movements.",
-    url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/retention.mov",
+    url: "https://d1rndq5v7rs3ry.cloudfront.net/videos/retention_720.mp4",
   },
 ];
 
@@ -74,7 +74,27 @@ const UspItem = ({ title, icon, description, url }: UspItemProps) => (
     </div>
   </div>
 );
+// // @media (--xxl-n-above) {
+// //   width: 50%;
+// // }
 
+// // @media (--xxl-only) {
+// // }
+
+// @media (--xl-only) {
+//   flex-direction: column;
+//   background-color: red;
+// }
+
+// @media (--lg-only) {
+//   background-color: blue;
+// }
+
+// @media (--md-n-below) {
+//   padding-right: var(--usp-reinforcement-padding);
+//   flex-direction: column;
+//   gap: 96px;
+// }
 type UspSectionProps = {
   dataCalLink: string;
   dataCalConfig: string;
@@ -100,12 +120,42 @@ const UspSection = ({
                 !
               </span>
             </div>
-            <div className="usp-reinforcement-main-content__subHeadline">
+            <div className="usp-reinforcement-main-content__subHeadline hidden-lg-only">
               Take your brokerage to
               <span className="usp-reinforcement-main-content__subHeadline--underlined-primary-text">
                 &nbsp;the next level&nbsp;
               </span>
             </div>
+          </div>
+          <div className="usp-cta-buttons-container--desktop hidden-lg-only">
+            <div
+              className="usp-cta-button usp-cta-button__book-call-back"
+              data-cal-link={dataCalLink}
+              data-cal-config={dataCalConfig}
+              data-cal-namespace={dataCalNamespace}
+            >
+              Book call back
+            </div>
+            <div
+              className="usp-cta-button usp-cta-button__sign-up"
+              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+            >
+              Sign-up
+            </div>
+          </div>
+        </div>
+        <div className="usp-proof-video-wrapper">
+          <VideoPlayer
+            url="https://d1rndq5v7rs3ry.cloudfront.net/videos/walkthrough_end_to_end_digital_720.mp4"
+            poster={WalkthroughE2eThumbnailImage}
+          />
+        </div>
+        <div className="usp-reinforcement-sub-content show-lg-only">
+          <div className="usp-reinforcement-main-content__subHeadline">
+            Take your brokerage to
+            <span className="usp-reinforcement-main-content__subHeadline--underlined-primary-text">
+              &nbsp;the next level&nbsp;
+            </span>
           </div>
           <div className="usp-cta-buttons-container--desktop">
             <div
@@ -123,24 +173,6 @@ const UspSection = ({
               Sign-up
             </div>
           </div>
-        </div>
-        <div className="usp-proof-video-container">
-          <ReactPlayer
-            url="https://d1rndq5v7rs3ry.cloudfront.net/videos/walkthrough_end_to_end_digital_experience.mp4"
-            playing
-            controls
-            light={
-              <img
-                src={WalkthroughE2eThumbnailImage}
-                alt="thumbnail"
-                style={{ width: "100%" }}
-              />
-            }
-            className="usp-proof-video"
-            playsinline
-          />
-          <div className="usp-proof-video-container-shadow-box__inner" />
-          <div className="usp-proof-video-container-shadow-box__outer" />
         </div>
         <div
           className="usp-cta-buttons-container--mobile"

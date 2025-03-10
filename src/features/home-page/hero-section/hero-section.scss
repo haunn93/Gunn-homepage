@@ -25,13 +25,18 @@
   width: 60%;
   gap: 64px;
 
-  @media (--xxl-only) {
-    width: 55%;
-  }
   @media (--xxl-n-above) {
     width: 50%;
   }
-  @media (--md-n-below) {
+
+  @media (--xxl-only) {
+  }
+
+  @media (--xl-only) {
+    width: 70%;
+  }
+
+  @media (--lg-n-below) {
     width: 100%;
   }
 }
@@ -40,6 +45,15 @@
   font-size: 64px;
   color: white;
   font-weight: 700;
+
+  @media (--xl-only) {
+    font-size: 56px;
+  }
+
+  @media (--lg-only) {
+    font-size: 48px;
+    padding-right: 16px;
+  }
   @media (--md-n-below) {
     font-size: 32px;
     text-align: center;
@@ -50,6 +64,16 @@
   font-size: 34px;
   color: white;
   font-weight: 500;
+  padding-inline: 8px;
+
+  @media (--xl-only) {
+    font-size: 26px;
+  }
+
+  @media (--lg-only) {
+    font-size: 26px;
+  }
+
   @media (--md-n-below) {
     font-size: 16px;
     line-height: 24px;
@@ -105,7 +129,7 @@
   justify-content: center;
   align-items: center;
   gap: 32px;
-  @media (--md-n-below) {
+  @media (--lg-n-below) {
     display: none;
   }
 }

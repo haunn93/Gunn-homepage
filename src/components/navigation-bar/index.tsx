@@ -24,6 +24,7 @@ const NavigationBar = () => {
   const signupPage = `${backOfficeURL}/signup`;
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isMenuOpaque, setMenuOpaque] = useState(false);
+  const isInHomePage = window?.location?.pathname === "/";
 
   const isTablet = useIsTablet();
   const wrapperRef = useRef<HTMLInputElement>(null);
@@ -31,7 +32,7 @@ const NavigationBar = () => {
   let logoSrc;
   if (isTablet) {
     logoSrc = WealthXLogoBlack;
-  } else if (isMenuOpaque) {
+  } else if (isMenuOpaque || !isInHomePage) {
     logoSrc = WealthXLogoBlack;
   } else {
     logoSrc = WealthXLogoWhite;
@@ -92,7 +93,7 @@ const NavigationBar = () => {
     <div className="navigation-bar" ref={wrapperRef}>
       <div
         className={classNames("navigation-bar__container", {
-          opaque: isMenuOpaque,
+          opaque: isMenuOpaque || !isInHomePage,
         })}
       >
         <div
@@ -119,7 +120,7 @@ const NavigationBar = () => {
             <button
               type="button"
               className={classNames("navigation-bar__button", {
-                opaque: isMenuOpaque,
+                opaque: isMenuOpaque || !isInHomePage,
               })}
               onClick={() => handleNavigateSignupPage(signupPage)}
             >

@@ -46,3 +46,5 @@ export { default as RetentionIcon } from "./icon/retention-icon.svg";
 
 export { default as WalkthroughE2eThumbnailImage } from "./walkthrough-e2e-thumbnail.png";
 export { default as BrandingConsistencyThumbnailImage } from "./branding-consistency-thumbnail.png";
+export { default as HeroDesktopViewThumbnailImage } from "./hero-desktop-view-thumbnail.png";
+export { default as HeroMobileViewThumbnailImage } from "./hero-mobile-view-thumbnail.png";

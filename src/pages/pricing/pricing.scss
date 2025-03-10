@@ -1,5 +1,6 @@
 .pricing-container {
-  margin-block: var(--size-10);
+  margin-top: calc(var(--size-10) + var(--navigation-height));
+  margin-bottom: var(--size-10);
   margin-inline: var(--section-inline-spacing);
   display: flex;
   justify-content: center;

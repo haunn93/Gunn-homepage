@@ -1,8 +1,8 @@
 import React from "react";
-import ReactPlayer from "react-player";
 import { BrandingConsistencyThumbnailImage } from "../../../assets/images";
 import "./contact-session.scss";
 import { useBackofficeURL } from "../../../hooks/common.hooks";
+import VideoPlayer from "../../../components/VideoPlayer";
 
 type ReinforcementAndContactSectionProps = {
   dataCalLink: string;
@@ -50,24 +50,10 @@ const ReinforcementAndContactSection = ({
             </div>
           </div>
         </div>
-        <div className="contact-section-proof-video-container">
-          <ReactPlayer
-            url="https://d1rndq5v7rs3ry.cloudfront.net/videos/branding_consistency_desktop.mp4"
-            playing
-            controls
-            light={
-              <img
-                src={BrandingConsistencyThumbnailImage}
-                alt="thumbnail"
-                style={{ width: "100%" }}
-              />
-            }
-            className="contact-section-proof-video"
-            playsinline
-          />
-          <div className="contact-section-proof-video-container-shadow-box__inner" />
-          <div className="contact-section-proof-video-container-shadow-box__outer" />
-        </div>
+        <VideoPlayer
+          url="https://d1rndq5v7rs3ry.cloudfront.net/videos/branding_consistency_desktop_720.mp4"
+          poster={BrandingConsistencyThumbnailImage}
+        />
       </div>
       <div className="contact-section-container">
         <div className="contact-section-wrapper">

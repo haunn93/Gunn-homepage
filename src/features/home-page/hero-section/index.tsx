@@ -1,8 +1,15 @@
 import React from "react";
-import { DoubleHeartIcon, MobileIcon, TimerIcon } from "../../../assets/images";
+
+import {
+  DoubleHeartIcon,
+  HeroDesktopViewThumbnailImage,
+  HeroMobileViewThumbnailImage,
+  MobileIcon,
+  TimerIcon,
+} from "../../../assets/images";
 
 import "./hero-section.scss";
-import { useBackofficeURL } from "../../../hooks/common.hooks";
+import { useBackofficeURL, useIsMobile } from "../../../hooks/common.hooks";
 
 const keyBenefits = [
   { icon: MobileIcon, text: "Personalised app experience" },
@@ -25,17 +32,31 @@ const KeyBenefitItem = ({ icon, text }: KeyBenefitItemProps) => (
 );
 
 const HeroSection = () => {
+  const isMobile = useIsMobile();
+  const heroVideoSrc = isMobile
+    ? "https://d1rndq5v7rs3ry.cloudfront.net/videos/hero_mobile_view_720.mp4"
+    : "https://d1rndq5v7rs3ry.cloudfront.net/videos/hero_desktop_view_720.mp4";
+  const heroVideoPoster = isMobile
+    ? HeroMobileViewThumbnailImage
+    : HeroDesktopViewThumbnailImage;
+
   const handleNavigateSignupPage = (url: string) => {
     window.location.href = `${url}/signup`;
   };
+
   const backOfficeURL = useBackofficeURL();
+
   return (
     <div className="hero-section">
-      <video autoPlay playsInline muted loop className="hero-video">
-        <source
-          src="https://d1rndq5v7rs3ry.cloudfront.net/videos/hero_desktop_view.mov"
-          type="video/mp4"
-        />
+      <video
+        autoPlay
+        playsInline
+        muted
+        loop
+        className="hero-video"
+        poster={heroVideoPoster}
+      >
+        <source src={heroVideoSrc} type="video/mp4" />
       </video>
       <div className="main-content-container">
         <div className="headline-container">

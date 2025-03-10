@@ -27,5 +27,6 @@ html {
 @media (--md-n-below) {
   html {
     --section-inline-spacing: var(--size-5);
+    --navigation-height: 76px;
   }
 }

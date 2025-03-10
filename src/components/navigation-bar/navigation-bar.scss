@@ -33,7 +33,7 @@
     font: var(--font-semi-bold) var(--font-size-4) proxima-nova;
     display: flex;
     align-items: center;
-    gap: var(--size-9);
+    gap: 60px;
 
     @media (--lg-n-below) {
       display: none;

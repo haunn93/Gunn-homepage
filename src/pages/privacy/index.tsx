@@ -5,8 +5,8 @@ const Privacy = () => (
   <div className="privacy-container">
     <h1 dir="ltr">How we keep data secure</h1>
     <p dir="ltr">
-      Gunn PTY LTD undertakes banking industry standards to ensure your data is
-      safe and secure.
+      WealthX PTY LTD undertakes banking industry standards to ensure your data
+      is safe and secure.
     </p>
     <p dir="ltr">
       Some of the ways we do this are: confidentiality requirements of our
@@ -19,16 +19,16 @@ const Privacy = () => (
     <p dir="ltr">
       We take protecting the security of your personal information seriously. We
       have a response plan that is designed to The data collected within the app
-      is used by Gunn and our white label partners for the purpose of advising
-      on financial products and services. This is no different than your typical
-      interaction with a finance broker, home loan lender or financial advisor
-      and this is our only focus and we do not and never will sell or transfer
-      your data to a third party without your permission.You have full control
-      of your data and what advisors you share it with.
+      is used by WealthX and our white label partners for the purpose of
+      advising on financial products and services. This is no different than
+      your typical interaction with a finance broker, home loan lender or
+      financial advisor and this is our only focus and we do not and never will
+      sell or transfer your data to a third party without your permission.You
+      have full control of your data and what advisors you share it with.
     </p>
     <h1 dir="ltr">How we use your data</h1>
     <p dir="ltr">
-      The data collected within the app is used by Gunn and your financial
+      The data collected within the app is used by WealthX and your financial
       advisor for the purpose of advising on financial products and services
       from your selected advisor. This is no different than your typical
       interaction with a finance broker, home loan lender or financial advisor.
@@ -41,7 +41,8 @@ const Privacy = () => (
     </p>
     <p dir="ltr">
       We respect your personal information, and this Privacy Policy explains how
-      we handle it. The policy covers Gunn PTY LTD and its white label partners.
+      we handle it. The policy covers WealthX PTY LTD and its white label
+      partners.
     </p>
     <p dir="ltr">
       This Policy also includes our credit reporting policy, that is, it covers

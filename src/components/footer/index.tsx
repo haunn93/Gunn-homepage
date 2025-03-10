@@ -10,7 +10,7 @@ type NavigationItemProps = {
 
 const NAVIGATION_LIST = [
   { title: "Home", href: "/" },
-  { title: "Features", href: "/features" },
+  // { title: "Features", href: "/features" },
   { title: "Pricing", href: "/pricing" },
   {
     title: "Signup",
@@ -95,7 +95,7 @@ const PrimaryFooter = () => (
 );
 const SecondaryFooter = () => (
   <div className="footer__secondary-footer">
-    <div>GUNN FINTECH PTY LTD| ACN 640 789 813</div>
+    <div>WealthX PTY LTD | ACN 640 789 813</div>
     <div className="privacy-and-term">
       <div className="privacy-button">
         <Link to="/privacy">PRIVACY & POLICY</Link> |{" "}

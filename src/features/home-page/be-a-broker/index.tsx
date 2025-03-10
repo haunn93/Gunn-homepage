@@ -91,7 +91,7 @@ const BeABroker = () => {
                     height="100%"
                     controls
                     playing
-                    url="https://d1rndq5v7rs3ry.cloudfront.net/videos/hero_desktop_view.mov"
+                    url="https://d1rndq5v7rs3ry.cloudfront.net/videos/hero_desktop_view_720.mp4"
                   />
                 </div>
               </div>

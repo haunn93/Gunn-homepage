@@ -16,7 +16,7 @@ export const useMediaQuery = (query: string) => {
   return matches;
 };
 
-export const useIsMobile = () => useMediaQuery("(max-width: 767px)");
+export const useIsMobile = () => useMediaQuery("(max-width: 600px)");
 export const useIsTablet = () => useMediaQuery("(max-width: 1023px)");
 
 export const useBackofficeURL = () =>

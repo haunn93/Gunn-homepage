@@ -27,10 +27,10 @@ const Privacy = () => (
     <p>
       In the Terms, users of this Online Platform and holders of WealthX
       Accounts are sometimes referred to in the Terms as &ldquo;you&rdquo; or
-      &ldquo;your&rdquo;. The applicable operator of the Online Platform is Gunn
-      Fintech Pty Ltd (ABN 44 640 789 813), trading as wealthx.au, with
+      &ldquo;your&rdquo;. The applicable operator of the Online Platform is
+      WealthX PTY LTD (ABN 44 640 789 813), trading as wealthx.au, with
       registered offices at 14 Moui Ave, Chittaway Bay, NSW 2261, Australia and
-      is referred to as &ldquo;Wealthx&rdquo;. Gunn Fintech Pty Ltd (trading as
+      is referred to as &ldquo;Wealthx&rdquo;. WealthX PTY LTD (trading as
       wealthx.au)
       <br />
       <br />
@@ -324,7 +324,7 @@ const Privacy = () => (
     <p>
       Wealthx provides factual information, general advice and services on
       financial products as a Corporate Authorised Representative (432664) of
-      Gunn Fintech Pty Ltd&nbsp;
+      WealthX PTY LTD&nbsp;
     </p>
     <p>
       We also provide general advice on credit products under our own Credit Rep
@@ -384,7 +384,7 @@ const Privacy = () => (
     </p>
     <p>
       Wealthx and Wealthx.au trademark and logos are registered trademarks of
-      Gunn Fintech Pty Ltd.
+      WealthX PTY LTD.
     </p>
     <h2>1.14 Third-Party Websites and Content</h2>
     <p>
@@ -413,8 +413,8 @@ const Privacy = () => (
       your responsibility to assess the appropriateness of any product or
       service in light of your and your users personal objectives, financial
       situations or needs. The provision of product information is not and
-      should not be seen as the provision of personal financial advice from Gunn
-      Fintech PTY LTD to your clients and users.
+      should not be seen as the provision of personal financial advice from
+      WealthX PTY LTD to your clients and users.
     </p>
     <h2>1.16 Termination</h2>
     <p>
