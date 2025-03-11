@@ -5,7 +5,7 @@ import NavigationBar from "../navigation-bar";
 import "./layout.scss";
 import "../../assets/scss/variables.css";
 import FavIcon from "../../favicon.svg";
-import { useGtmId, useMetaPixelId } from "../../hooks/common.hooks";
+import { useGa4Id, useGtmId, useMetaPixelId } from "../../hooks/common.hooks";
 
 type Props = {
   children?: React.ReactNode;
@@ -103,11 +103,28 @@ const MetaPixel: React.FC<MetaPixelProps> = ({ pixelId }) => (
   </Helmet>
 );
 
+const GA4: React.FC<{ ga4Id: string }> = ({ ga4Id }) => (
+  <Helmet>
+    <script
+      async
+      src={`https://www.googletagmanager.com/gtag/js?id=${ga4Id}`}
+    />
+    <script>
+      {`window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', '${ga4Id}');`}
+    </script>
+  </Helmet>
+);
+
 const Layout = ({ children }: Props) => {
   const gtmId = useGtmId();
   const metaPixelId = useMetaPixelId();
+  const ga4Id = useGa4Id();
   return (
     <>
+      <GA4 ga4Id={ga4Id} />
       <GTM gtmId={gtmId} />
       <MetaPixel pixelId={metaPixelId} />
       <Helmet
