@@ -99,7 +99,9 @@ const ReinforcementAndContactSection = ({
           <div className="contact-section-cta-buttons-container__direct-call">
             <div
               className="contact-section-cta-button__outlined"
-              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+              data-cal-link={dataCalLink}
+              data-cal-config={dataCalConfig}
+              data-cal-namespace={dataCalNamespace}
             >
               Book Call Back
             </div>

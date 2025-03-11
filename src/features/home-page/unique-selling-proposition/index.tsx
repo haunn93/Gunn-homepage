@@ -161,7 +161,7 @@ const UspSection = ({
           Upgrade
         </div>
       </div>
-      {/* <div className="usp-container">
+      <div className="usp-container">
         <div className="usp-container__headline">
           Plug and play or use the elements you need.
         </div>
@@ -179,7 +179,7 @@ const UspSection = ({
           </div>
         </div>
         <div className="usp-price">All this from $79 Per Month.</div>
-      </div> */}
+      </div>
     </div>
   );
 };

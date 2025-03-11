@@ -1,6 +1,6 @@
 import classNames from "classnames";
 import { navigate } from "gatsby";
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { WealthXLogoBlack, WealthXLogoWhite } from "../../assets/images";
 import { useBackofficeURL, useIsTablet } from "../../hooks/common.hooks";
 import "./navigation-bar.scss";
@@ -23,20 +23,15 @@ const NavigationBar = () => {
   const backOfficeURL = useBackofficeURL();
   const signupPage = `${backOfficeURL}/signup`;
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [isMenuOpaque, setMenuOpaque] = useState(false);
+  const [isViewPortWithinFirstViewHeight, setIsViewPortWithinFirstViewHeight] =
+    useState(true);
+  const [shouldNavBarBeTransparent, setShouldNavBarBeTransparent] =
+    useState(false);
+  const [logoSrc, setLogoSrc] = useState(WealthXLogoWhite);
   const isInHomePage = window?.location?.pathname === "/";
 
   const isTablet = useIsTablet();
   const wrapperRef = useRef<HTMLInputElement>(null);
-
-  let logoSrc;
-  if (isTablet) {
-    logoSrc = WealthXLogoBlack;
-  } else if (isMenuOpaque || !isInHomePage) {
-    logoSrc = WealthXLogoBlack;
-  } else {
-    logoSrc = WealthXLogoWhite;
-  }
 
   useEffect(() => {
     /**
@@ -67,9 +62,9 @@ const NavigationBar = () => {
         typeof window !== "undefined" &&
         window.scrollY > window.innerHeight - 100
       ) {
-        setMenuOpaque(true);
+        setIsViewPortWithinFirstViewHeight(false);
       } else {
-        setMenuOpaque(false);
+        setIsViewPortWithinFirstViewHeight(true);
       }
     };
 
@@ -80,6 +75,21 @@ const NavigationBar = () => {
       window.removeEventListener("scroll", handleScroll);
     };
   }, []);
+
+  useLayoutEffect(() => {
+    setShouldNavBarBeTransparent(
+      isInHomePage && isViewPortWithinFirstViewHeight
+    );
+    if (isTablet) {
+      setLogoSrc(WealthXLogoBlack);
+    } else {
+      setLogoSrc(
+        isInHomePage && isViewPortWithinFirstViewHeight
+          ? WealthXLogoWhite
+          : WealthXLogoBlack
+      );
+    }
+  }, [isInHomePage, isViewPortWithinFirstViewHeight, isTablet]);
 
   const handleOpenMenu = () => {
     setIsMenuOpen(!isMenuOpen);
@@ -93,7 +103,7 @@ const NavigationBar = () => {
     <div className="navigation-bar" ref={wrapperRef}>
       <div
         className={classNames("navigation-bar__container", {
-          opaque: isMenuOpaque || !isInHomePage,
+          opaque: !shouldNavBarBeTransparent,
         })}
       >
         <div
@@ -120,7 +130,7 @@ const NavigationBar = () => {
             <button
               type="button"
               className={classNames("navigation-bar__button", {
-                opaque: isMenuOpaque || !isInHomePage,
+                opaque: !shouldNavBarBeTransparent,
               })}
               onClick={() => handleNavigateSignupPage(signupPage)}
             >
