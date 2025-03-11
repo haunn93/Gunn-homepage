@@ -19,20 +19,18 @@ const handleNavigateSignupPage = (url: string) => {
   window.location.href = url;
 };
 
-const NavigationBar = () => {
+const NavigationBar = ({ path }) => {
   const backOfficeURL = useBackofficeURL();
   const signupPage = `${backOfficeURL}/signup`;
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isViewPortWithinFirstViewHeight, setIsViewPortWithinFirstViewHeight] =
     useState(true);
   const [shouldNavBarBeTransparent, setShouldNavBarBeTransparent] =
-    useState(false);
+    useState(true);
   const [logoSrc, setLogoSrc] = useState(WealthXLogoWhite);
-  const isInHomePage = window?.location?.pathname === "/";
 
   const isTablet = useIsTablet();
   const wrapperRef = useRef<HTMLInputElement>(null);
-
   useEffect(() => {
     /**
      * Alert if clicked on outside of element
@@ -78,18 +76,18 @@ const NavigationBar = () => {
 
   useLayoutEffect(() => {
     setShouldNavBarBeTransparent(
-      isInHomePage && isViewPortWithinFirstViewHeight
+      path === "/" && isViewPortWithinFirstViewHeight
     );
     if (isTablet) {
       setLogoSrc(WealthXLogoBlack);
     } else {
       setLogoSrc(
-        isInHomePage && isViewPortWithinFirstViewHeight
+        path === "/" && isViewPortWithinFirstViewHeight
           ? WealthXLogoWhite
           : WealthXLogoBlack
       );
     }
-  }, [isInHomePage, isViewPortWithinFirstViewHeight, isTablet]);
+  }, [path, isViewPortWithinFirstViewHeight, isTablet]);
 
   const handleOpenMenu = () => {
     setIsMenuOpen(!isMenuOpen);

@@ -30,3 +30,7 @@ export const useGtmId = () => process.env.GATSBY_GTM_ID || "";
 export const useMetaPixelId = () => process.env.GATSBY_PIXEL_ID || "";
 
 export const useGa4Id = () => process.env.GATSBY_GA4_ID || "";
+
+export const useApolloId = () => process.env.GATSBY_APOLLO_ID || "";
+
+export const useLeadFeederId = () => process.env.GATSBY_LEADFEEDER_ID || "";

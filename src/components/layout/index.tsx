@@ -1,15 +1,19 @@
 import React, { useEffect } from "react";
 import { Helmet } from "react-helmet";
+import { PageProps } from "gatsby";
+
 import Footer from "../footer";
 import NavigationBar from "../navigation-bar";
 import "./layout.scss";
 import "../../assets/scss/variables.css";
 import FavIcon from "../../favicon.svg";
-import { useGa4Id, useGtmId, useMetaPixelId } from "../../hooks/common.hooks";
-
-type Props = {
-  children?: React.ReactNode;
-};
+import {
+  useApolloId,
+  useGa4Id,
+  useGtmId,
+  useLeadFeederId,
+  useMetaPixelId,
+} from "../../hooks/common.hooks";
 
 interface GTMProps {
   gtmId: string;
@@ -118,13 +122,37 @@ const GA4: React.FC<{ ga4Id: string }> = ({ ga4Id }) => (
   </Helmet>
 );
 
-const Layout = ({ children }: Props) => {
+const Apollo: React.FC<{ apolloId: string }> = ({ apolloId }) => (
+  <Helmet>
+    <script>
+      {`function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");
+        o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,
+        o.onload=function(){window.trackingFunctions.onLoad({appId:"${apolloId}"})},
+        document.head.appendChild(o)}initApollo();`}
+    </script>
+  </Helmet>
+);
+
+const LeadFeeder: React.FC<{ leadFeederId: string }> = ({ leadFeederId }) => (
+  <Helmet>
+    <script>
+      {`(function(ss,ex){ window.ldfdr=window.ldfdr||function(){(ldfdr._q=ldfdr._q||[]).push([].slice.call(arguments));}; (function(d,s){ fs=d.getElementsByTagName(s)[0]; function ce(src){ var cs=d.createElement(s); cs.src=src; cs.async=1; fs.parentNode.insertBefore(cs,fs); }; ce('https://sc.lfeeder.com/lftracker_v1_'+ss+(ex?'_'+ex:'')+'.js'); })(document,'script'); })('${leadFeederId}');`}
+    </script>
+  </Helmet>
+);
+
+const Layout = ({ children, ...rest }: PageProps) => {
+  const { path } = rest;
   const gtmId = useGtmId();
   const metaPixelId = useMetaPixelId();
   const ga4Id = useGa4Id();
+  const apolloId = useApolloId();
+  const leadFeederId = useLeadFeederId();
   return (
     <>
       <GA4 ga4Id={ga4Id} />
+      <Apollo apolloId={apolloId} />
+      <LeadFeeder leadFeederId={leadFeederId} />
       <GTM gtmId={gtmId} />
       <MetaPixel pixelId={metaPixelId} />
       <Helmet
@@ -132,7 +160,7 @@ const Layout = ({ children }: Props) => {
         link={[{ rel: "shortcut icon", type: "image/png", href: `${FavIcon}` }]}
         meta={[{ name: "format-detection", content: "telephone=no" }]}
       />
-      <NavigationBar />
+      <NavigationBar path={path} />
       {children}
       <Footer />
     </>
