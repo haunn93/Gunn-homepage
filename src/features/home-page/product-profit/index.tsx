@@ -100,6 +100,7 @@ const ProductProfitSection = () => {
   };
   const backOfficeURL = useBackofficeURL();
   return (
+    // product-profits-section classname is used for GTM event tracking, please do not change
     <div className="product-profits-section">
       <div className="product-profits-hero-image-container">
         <div className="product-profits-hero-image">

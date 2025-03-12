@@ -47,6 +47,7 @@ const HeroSection = () => {
   const backOfficeURL = useBackofficeURL();
 
   return (
+    // hero-section classname is used for GTM event tracking, please do not change
     <div className="hero-section">
       <video
         autoPlay

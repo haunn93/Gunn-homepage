@@ -20,6 +20,7 @@ const ReinforcementAndContactSection = ({
   };
   const backOfficeURL = useBackofficeURL();
   return (
+    // reinforcement-and-contact-section-container classname is used for GTM event tracking, please do not change
     <div className="reinforcement-and-contact-section-container">
       <div className="contact-section-reinforcement-container">
         <div className="contact-section-reinforcement-content-container">

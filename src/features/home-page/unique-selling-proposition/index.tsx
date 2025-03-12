@@ -91,6 +91,7 @@ const UspSection = ({
   };
   const backOfficeURL = useBackofficeURL();
   return (
+    // usp-section classname is used for GTM event tracking, please do not change
     <div className="usp-section">
       <div className="usp-reinforcement-container">
         <div className="usp-reinforcement-content-container">

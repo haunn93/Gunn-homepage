@@ -7,7 +7,7 @@ import { useBackofficeURL } from "../../hooks/common.hooks";
 import DollarIcon from "../../assets/svg-components/DollarIcon";
 import Checkbox from "../../assets/svg-components/Checkbox";
 
-const PlanCard = ({ plan, isSelected, onSubmit }) => (
+const PlanCard = ({ plan, isSelected, onSubmit, index }) => (
   <div className={`pricing-card ${isSelected ? "selected" : ""}`}>
     <div className="title">{plan.name}</div>
     <div className="price">
@@ -16,7 +16,7 @@ const PlanCard = ({ plan, isSelected, onSubmit }) => (
     </div>
     <div className="sub-price">${plan.sub_price} Per Additional Broker</div>
     <button
-      className="upgrade-button"
+      className={`upgrade-button plan-${index + 1}`} // plan-index is used for GTM event tracking, please do not change
       type="submit"
       disabled={isSelected}
       onClick={onSubmit}
@@ -121,12 +121,13 @@ const Signup = () => {
       </div>
       <div className="pricing-container">
         {data.length > 0 ? (
-          data.map((plan: any) => (
+          data.map((plan: any, index: number) => (
             <PlanCard
               key={plan.id}
               plan={plan}
               isSelected={plan.id === 1}
               onSubmit={() => handleNavigateSignupPage(plan.code, plan.name)}
+              index={index}
             />
           ))
         ) : (
