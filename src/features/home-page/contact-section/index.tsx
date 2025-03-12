@@ -1,4 +1,5 @@
 import React from "react";
+import { navigate } from "gatsby";
 import { BrandingConsistencyThumbnailImage } from "../../../assets/images";
 import "./contact-session.scss";
 import { useBackofficeURL } from "../../../hooks/common.hooks";
@@ -47,7 +48,9 @@ const ReinforcementAndContactSection = ({
             </div>
             <div
               className="contact-section-cta-button contact-section-cta-button__sign-up"
-              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+              onClick={() => {
+                window.location.href = `${window.location.origin}/signup`;
+              }}
             >
               Sign-up
             </div>
@@ -77,7 +80,9 @@ const ReinforcementAndContactSection = ({
             </div>
             <div
               className="contact-section-cta-button contact-section-cta-button__sign-up"
-              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+              onClick={() => {
+                window.location.href = `${window.location.origin}/signup`;
+              }}
             >
               Sign-up
             </div>
@@ -107,7 +112,9 @@ const ReinforcementAndContactSection = ({
             </div>
             <div
               className="contact-section-cta-button__outlined"
-              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+              onClick={() => {
+                window.location.href = `${window.location.origin}/signup`;
+              }}
             >
               Signup
             </div>

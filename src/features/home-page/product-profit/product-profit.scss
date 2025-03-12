@@ -18,11 +18,12 @@
   }
 }
 
-.product-profits-content-container {
+.header-title-content-container {
   flex: 1 1;
   padding-left: 128px;
   padding-right: 196px;
   padding-top: 80px;
+  margin-top: 80px;
   display: flex;
   flex-direction: column;
   gap: 72px;
@@ -40,7 +41,7 @@
   }
 }
 
-.product-profits-headline-container {
+.header-title-headline-container {
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -109,7 +110,7 @@
   }
 }
 
-.product-profits {
+.header-title {
   color: #051315;
   &__headline {
     position: relative;

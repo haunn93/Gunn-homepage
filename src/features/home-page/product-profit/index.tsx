@@ -1,4 +1,5 @@
 import React from "react";
+import { navigate } from "gatsby";
 import "./product-profit.scss";
 import {
   DigitalFactFindIcon,
@@ -136,7 +137,9 @@ const ProductProfitSection = () => {
         </div>
         <div
           className="product-profits-cta-button"
-          onClick={() => handleNavigateSignupPage(backOfficeURL)}
+          onClick={() => {
+            window.location.href = `${window.location.origin}/signup`;
+          }}
         >
           Push for takeoff
           <img src={RocketWhiteIcon} alt="push-for-takeoff" />

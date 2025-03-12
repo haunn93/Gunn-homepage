@@ -23,6 +23,14 @@ const NavigationBar = ({ path }) => {
   const backOfficeURL = useBackofficeURL();
   const signupPage = `${backOfficeURL}/signup`;
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isMenuOpaque, setMenuOpaque] = useState(false);
+  const [isInHomePage, setIsInHomePage] = useState(false);
+
+  useEffect(() => {
+    window.onload = () => {
+      if (window?.location?.pathname === "/") setIsInHomePage(true);
+    };
+  }, []);
   const [isViewPortWithinFirstViewHeight, setIsViewPortWithinFirstViewHeight] =
     useState(true);
   const [shouldNavBarBeTransparent, setShouldNavBarBeTransparent] =
@@ -31,6 +39,12 @@ const NavigationBar = ({ path }) => {
 
   const isTablet = useIsTablet();
   const wrapperRef = useRef<HTMLInputElement>(null);
+  useEffect(() => {
+    if (["/pricing/", "/contact/", "/signup/"].includes(path)) {
+      setIsInHomePage(false);
+    }
+  }, [path]);
+
   useEffect(() => {
     /**
      * Alert if clicked on outside of element
@@ -56,6 +70,8 @@ const NavigationBar = ({ path }) => {
      * Handle scroll event to change menu opacity when scrolling past the hero section
      */
     const handleScroll = () => {
+      const pathSegments = window.location.pathname.split("/").filter(Boolean);
+      if (["contact", "pricing", "signup"].includes(pathSegments[0])) return;
       if (
         typeof window !== "undefined" &&
         window.scrollY > window.innerHeight - 100
@@ -94,6 +110,8 @@ const NavigationBar = ({ path }) => {
   };
 
   const handleClickMenuItem = (href: string) => {
+    if (href === "/") setIsInHomePage(true);
+    else setIsInHomePage(false);
     setIsMenuOpen(false);
     navigate(href);
   };
@@ -130,7 +148,10 @@ const NavigationBar = ({ path }) => {
               className={classNames("navigation-bar__button", {
                 opaque: !shouldNavBarBeTransparent,
               })}
-              onClick={() => handleNavigateSignupPage(signupPage)}
+              onClick={() => {
+                setIsInHomePage(false);
+                navigate("/signup");
+              }}
             >
               Sign-up
             </button>
@@ -166,7 +187,10 @@ const NavigationBar = ({ path }) => {
         <button
           type="button"
           className="navigation-bar__button"
-          onClick={() => handleNavigateSignupPage(signupPage)}
+          onClick={() => {
+            setIsInHomePage(false);
+            navigate("/signup");
+          }}
         >
           Sign-up
         </button>

@@ -1,4 +1,5 @@
 import React from "react";
+import { navigate } from "gatsby";
 
 import {
   DigitalFactFindIcon,
@@ -118,7 +119,9 @@ const UspSection = ({
             </div>
             <div
               className="usp-cta-button usp-cta-button__sign-up"
-              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+              onClick={() => {
+                window.location.href = `${window.location.origin}/signup`;
+              }}
             >
               Sign-up
             </div>
@@ -148,7 +151,9 @@ const UspSection = ({
             </div>
             <div
               className="usp-cta-button usp-cta-button__sign-up"
-              onClick={() => handleNavigateSignupPage(backOfficeURL)}
+              onClick={() => {
+                window.location.href = `${window.location.origin}/signup`;
+              }}
             >
               Sign-up
             </div>
@@ -156,7 +161,9 @@ const UspSection = ({
         </div>
         <div
           className="usp-cta-buttons-container--mobile"
-          onClick={() => handleNavigateSignupPage(backOfficeURL)}
+          onClick={() => {
+            window.location.href = `${window.location.origin}/signup`;
+          }}
         >
           Upgrade
         </div>

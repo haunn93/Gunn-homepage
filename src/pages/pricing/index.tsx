@@ -1,113 +1,137 @@
 import classNames from "classnames";
-import React, { ReactNode } from "react";
+import React, { ReactNode, useEffect, useState } from "react";
 import { CheckIcon, DollarSign } from "../../assets/images";
-import "./pricing.scss";
+import "../signup/signup.scss";
 import CustomButton from "../../components/custom-button";
 import { useBackofficeURL } from "../../hooks/common.hooks";
+import DollarIcon from "../../assets/svg-components/DollarIcon";
+import Checkbox from "../../assets/svg-components/Checkbox";
 
-const PricingItemHeader = ({
-  header,
-  price,
-  description,
-  isFree = false,
-}: {
-  header: string;
-  price: string;
-  description: string;
-  isFree?: boolean;
-}) => (
-  <div className="pricing-price-content">
-    <div className="pricing-price-content__header">{header}</div>
-    <div
-      className={classNames("pricing-price-content__price", {
-        highlights: !isFree,
-      })}
+const PlanCard = ({ plan, isSelected, onSubmit }) => (
+  <div className={`pricing-card ${isSelected ? "selected" : ""}`}>
+    <div className="title">{plan.name}</div>
+    <div className="price">
+      <DollarIcon />
+      {plan.price} <span>Per Company Per {plan.interval}</span>
+    </div>
+    <div className="sub-price">${plan.sub_price} Per Additional Broker</div>
+    <button
+      className="upgrade-button"
+      type="submit"
+      disabled={isSelected}
+      onClick={onSubmit}
     >
-      {!isFree && (
-        <div className="pricing-price-content__dollar-sign">
-          <img src={DollarSign} alt="" />
-        </div>
-      )}
-      {price}
+      {isSelected ? "Selected" : "Upgrade"}
+    </button>
+    <div className="features">
+      <div className="feature-title">{plan.features[0].description}</div>
+      <ul>
+        {plan.features.slice(1).map(
+          (feature) =>
+            feature.description !== "" && (
+              <li key={feature}>
+                <Checkbox />
+                {feature.description}
+              </li>
+            )
+        )}
+      </ul>
     </div>
-    <div className="pricing-price-content__description">{description}</div>
-  </div>
-);
-
-const PricingItem = ({
-  title,
-  children,
-  disabled = false,
-}: {
-  title: ReactNode;
-  children: ReactNode;
-  disabled?: boolean;
-}) => (
-  <div className="pricing-item">
-    <div className="pricing-item__title">{title}</div>
-    <div className={classNames("pricing-item__content", { disabled })}>
-      {children}
-    </div>
-  </div>
-);
-const PricingFeature = ({ content }) => (
-  <div className="pricing-feature">
-    <img src={CheckIcon} alt="" className="pricing-feature__icon" />
-    <div className="pricing-feature__content">{content}</div>
   </div>
 );
 
 const Pricing = () => {
   const backOfficeURL = useBackofficeURL();
   const signupPage = `${backOfficeURL}/signup`;
-  const handleNavigateSignupPage = () => {
-    window.location.href = signupPage;
+  const handleNavigateSignupPage = (id, name) => {
+    window.location.href = `${signupPage}/${id}`;
   };
+
+  const [data, setData] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  const formatPrice = (cents) =>
+    new Intl.NumberFormat("en-US").format(cents / 100);
+
+  const getIntervalLabel = (interval) => {
+    const labels = {
+      weekly: "Week",
+      monthly: "Month",
+      yearly: "Year",
+    };
+    return labels[interval] || "";
+  };
+
+  useEffect(() => {
+    const fetchData = async () => {
+      try {
+        const response = await fetch(
+          `${process.env.GATSBY_API_URL}/api/billing/public_plans`
+        );
+        if (!response.ok) throw new Error("Failed to fetch data");
+
+        const result = await response.json();
+
+        const transformedPlans =
+          result.plans?.map((plan) => ({
+            id: plan.lago_id,
+            name: plan.name,
+            code: plan.code,
+            external_id: plan.lago_id,
+            price: formatPrice(plan.amount_cents),
+            interval: getIntervalLabel(plan.interval),
+            features: plan.description.split(",").map((description) => ({
+              description,
+            })),
+            taxes: plan.taxes,
+            sub_price: formatPrice(
+              // eslint-disable-next-line no-unsafe-optional-chaining
+              plan.charges[0]?.properties?.amount * 100 || 0
+            ),
+          })) || [];
+
+        setData(transformedPlans);
+      } catch (error) {
+        console.error("Error:", error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchData();
+  }, []);
+
   return (
-    <div className="pricing-container">
-      <PricingItem
-        title={
-          <>
-            Pay as <br /> you go
-          </>
-        }
-      >
-        <PricingItemHeader
-          header="Starting from"
-          price="0.50c"
-          description="Simple way to get started With no upfront cost!"
-        />
-        <div className="pricing-feature-container">
-          <PricingFeature content="$0 Signup Fee" />
-          <PricingFeature content="Pay for only active users" />
-          <PricingFeature content="Free Website (optional)" />
-          <PricingFeature content="Instant white labelling" />
-          <PricingFeature content="Starting from $0.50c per month " />
+    <div className="gunn-pricing-content">
+      <div className="header-title-content-container">
+        <div className="header-title-headline-container">
+          <div className="header-title__headline">
+            Small investment
+            <span className="header-title__headline--highlighted">
+              , Big Returns
+            </span>
+            <span className="header-title__headline--decorative">5X</span>
+          </div>
         </div>
-        <CustomButton title="Signup" onClick={handleNavigateSignupPage} />
-      </PricingItem>
-      <PricingItem
-        title={
-          <>
-            Partner with <br /> lenders
-          </>
-        }
-        disabled
-      >
-        <PricingItemHeader
-          header="Everything"
-          price="Free"
-          description="Everything with pay as you go Plus+"
-          isFree
-        />
-        <div className="pricing-feature-container">
-          <PricingFeature content="$0 cost for you and your client" />
-          <PricingFeature content="Refinance opportunities" />
-          <PricingFeature content="Free access to marketing material" />
-          <PricingFeature content="Scale without bill shock" />
-        </div>
-        <CustomButton title="Coming Soon" outline disabled />
-      </PricingItem>
+      </div>
+      <div className="product-profits__subHeadline">
+        Never have you been able to cut costs and grow your business with such
+        little investment.
+      </div>
+      <div className="pricing-container">
+        {data.length > 0 ? (
+          data.map((plan: any) => (
+            <PlanCard
+              key={plan.id}
+              plan={plan}
+              isSelected={plan.id === 1}
+              onSubmit={() => handleNavigateSignupPage(plan.code, plan.name)}
+            />
+          ))
+        ) : (
+          <div className="spinner" />
+        )}
+      </div>
     </div>
   );
 };

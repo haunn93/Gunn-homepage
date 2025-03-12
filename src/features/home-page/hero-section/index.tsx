@@ -1,5 +1,5 @@
 import React from "react";
-
+import { navigate } from "gatsby";
 import {
   DoubleHeartIcon,
   HeroDesktopViewThumbnailImage,
@@ -70,7 +70,9 @@ const HeroSection = () => {
         </div>
         <div
           className="hero-cta-button"
-          onClick={() => handleNavigateSignupPage(backOfficeURL)}
+          onClick={() => {
+            window.location.href = `${window.location.origin}/signup`;
+          }}
         >
           Signup
         </div>

@@ -11,6 +11,7 @@ import HeroSection from "../features/home-page/hero-section";
 import UspSection from "../features/home-page/unique-selling-proposition";
 import ProductProfitSection from "../features/home-page/product-profit";
 import ReinforcementAndContactSection from "../features/home-page/contact-section";
+import GunnPricing from "../features/home-page/gunn-pricing";
 
 const dataCalLink = "clint-howen-a1nwdi/intro";
 const dataCalConfig = '{ layout: "month_view" }';
@@ -37,6 +38,7 @@ const IndexPage: React.FC<PageProps> = () => {
         dataCalNamespace={dataCalNamespace}
       />
       <ProductProfitSection />
+      {/* <GunnPricing /> */}
       <ReinforcementAndContactSection
         dataCalLink={dataCalLink}
         dataCalConfig={dataCalConfig}
