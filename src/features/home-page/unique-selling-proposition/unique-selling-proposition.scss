@@ -235,6 +235,9 @@
     grid-template-columns: repeat(5, 1fr);
     gap: 40px;
     width: max-content;
+    @media screen and (min-width: 1921px) {
+      width: 100%;
+    }
   }
 }
 
@@ -249,6 +252,10 @@
     max-width: 300px;
     background-color: white;
     scroll-snap-align: start;
+    @media screen and (min-width: 1921px) {
+      width: 100%;
+      max-width: unset;
+    }
   }
   &__header {
     display: flex;
