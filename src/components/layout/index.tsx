@@ -12,7 +12,6 @@ import {
   useGa4Id,
   useGtmId,
   useLeadFeederId,
-  useMetaPixelId,
 } from "../../hooks/common.hooks";
 
 interface GTMProps {
@@ -41,7 +40,7 @@ const GTM: React.FC<GTMProps> = ({ gtmId }) => {
 
   return (
     <Helmet>
-      <noscript>
+      <noscript id="google-tag-manager-noscript">
         {`
         <iframe
           src="https://www.googletagmanager.com/ns.html?id=${gtmId}"
@@ -56,39 +55,14 @@ const GTM: React.FC<GTMProps> = ({ gtmId }) => {
   );
 };
 
-interface MetaPixelProps {
-  pixelId: string;
-}
-
-const MetaPixel: React.FC<MetaPixelProps> = ({ pixelId }) => (
-  <Helmet>
-    <script>
-      {`!function(f,b,e,v,n,t,s)
-      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-      n.queue=[];t=b.createElement(e);t.async=!0;
-      t.src=v;s=b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t,s)}(window, document,'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '${pixelId}');
-      fbq('track', 'PageView');`}
-    </script>
-    <noscript>
-      {`<img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=${pixelId}&ev=PageView&noscript=1"
-      />`}
-    </noscript>
-  </Helmet>
-);
-
 const GA4: React.FC<{ ga4Id: string }> = ({ ga4Id }) => (
   <Helmet>
     <script
       async
       src={`https://www.googletagmanager.com/gtag/js?id=${ga4Id}`}
+      id="google-analytics-4-script-1"
     />
-    <script>
+    <script id="google-analytics-4-script-2">
       {`window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
@@ -99,7 +73,7 @@ const GA4: React.FC<{ ga4Id: string }> = ({ ga4Id }) => (
 
 const Apollo: React.FC<{ apolloId: string }> = ({ apolloId }) => (
   <Helmet>
-    <script>
+    <script id="apollo-script">
       {`function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");
         o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,
         o.onload=function(){window.trackingFunctions.onLoad({appId:"${apolloId}"})},
@@ -110,7 +84,7 @@ const Apollo: React.FC<{ apolloId: string }> = ({ apolloId }) => (
 
 const LeadFeeder: React.FC<{ leadFeederId: string }> = ({ leadFeederId }) => (
   <Helmet>
-    <script>
+    <script id="lead-feeder-script">
       {`(function(ss,ex){ window.ldfdr=window.ldfdr||function(){(ldfdr._q=ldfdr._q||[]).push([].slice.call(arguments));}; (function(d,s){ fs=d.getElementsByTagName(s)[0]; function ce(src){ var cs=d.createElement(s); cs.src=src; cs.async=1; fs.parentNode.insertBefore(cs,fs); }; ce('https://sc.lfeeder.com/lftracker_v1_'+ss+(ex?'_'+ex:'')+'.js'); })(document,'script'); })('${leadFeederId}');`}
     </script>
   </Helmet>
@@ -119,7 +93,6 @@ const LeadFeeder: React.FC<{ leadFeederId: string }> = ({ leadFeederId }) => (
 const Layout = ({ children, ...rest }: PageProps) => {
   const { path } = rest;
   const gtmId = useGtmId();
-  const metaPixelId = useMetaPixelId();
   const ga4Id = useGa4Id();
   const apolloId = useApolloId();
   const leadFeederId = useLeadFeederId();
@@ -129,7 +102,6 @@ const Layout = ({ children, ...rest }: PageProps) => {
       {apolloId && <Apollo apolloId={apolloId} />}
       {leadFeederId && <LeadFeeder leadFeederId={leadFeederId} />}
       {gtmId && <GTM gtmId={gtmId} />}
-      {metaPixelId && <MetaPixel pixelId={metaPixelId} />}
       <Helmet
         defaultTitle="WealthX"
         link={[{ rel: "shortcut icon", type: "image/png", href: `${FavIcon}` }]}
