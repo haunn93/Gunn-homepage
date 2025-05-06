@@ -31,7 +31,11 @@ const IndexPage: React.FC<PageProps> = () => {
 
   return (
     <>
-      <HeroSection />
+      <HeroSection
+        dataCalLink={dataCalLink}
+        dataCalConfig={dataCalConfig}
+        dataCalNamespace={dataCalNamespace}
+      />
       <UspSection
         dataCalLink={dataCalLink}
         dataCalConfig={dataCalConfig}

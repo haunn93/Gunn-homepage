@@ -81,6 +81,14 @@
   }
 }
 
+.hero-cta-buttons-container {
+  display: flex;
+  gap: 48px;
+  @media (--md-n-below) {
+    flex-direction: column;
+  }
+}
+
 .hero-cta-button {
   display: inline-flex;
   width: 228px;

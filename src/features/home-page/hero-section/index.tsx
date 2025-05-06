@@ -31,7 +31,17 @@ const KeyBenefitItem = ({ icon, text }: KeyBenefitItemProps) => (
   </div>
 );
 
-const HeroSection = () => {
+type HeroSectionProps = {
+  dataCalLink: string;
+  dataCalConfig: string;
+  dataCalNamespace: string;
+};
+
+const HeroSection = ({
+  dataCalLink,
+  dataCalConfig,
+  dataCalNamespace,
+}: HeroSectionProps) => {
   const isMobile = useIsMobile();
   const heroVideoSrc = isMobile
     ? "https://d1rndq5v7rs3ry.cloudfront.net/videos/hero_mobile_view_720.mp4"
@@ -69,13 +79,23 @@ const HeroSection = () => {
           From first touch, loan application, retention and referrals, we got
           you covered.
         </div>
-        <div
-          className="hero-cta-button"
-          onClick={() => {
-            window.location.href = `${window.location.origin}/signup`;
-          }}
-        >
-          Signup
+        <div className="hero-cta-buttons-container">
+          <div
+            className="hero-cta-button"
+            onClick={() => {
+              window.location.href = `${window.location.origin}/signup`;
+            }}
+          >
+            Signup
+          </div>
+          <div
+            className="hero-cta-button"
+            data-cal-link={dataCalLink}
+            data-cal-config={dataCalConfig}
+            data-cal-namespace={dataCalNamespace}
+          >
+            Request call back
+          </div>
         </div>
       </div>
       <div className="key-benefits-container">
