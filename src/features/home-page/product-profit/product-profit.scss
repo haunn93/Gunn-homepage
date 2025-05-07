@@ -41,6 +41,30 @@
   }
 }
 
+.pricing-header-title-content-container {
+  flex: 1 1;
+  padding-left: 128px;
+  padding-right: 196px;
+  padding-top: 80px;
+  margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+  align-items: center;
+  @media (--xxl-n-below) {
+    padding-right: 96px;
+    padding-left: 48px;
+  }
+  @media (--xl-n-below) {
+    padding-right: 48px;
+  }
+  @media (--md-n-below) {
+    padding-inline: var(--section-inline-spacing);
+    padding-top: 64px;
+    margin-top: 0;
+  }
+}
+
 .header-title-headline-container {
   display: flex;
   flex-direction: column;
