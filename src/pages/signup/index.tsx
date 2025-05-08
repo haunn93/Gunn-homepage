@@ -104,7 +104,7 @@ const Signup = () => {
 
   return (
     <div>
-      <div className="header-title-content-container">
+      <div className="pricing-header-title-content-container">
         <div className="header-title-headline-container">
           <div className="header-title__headline">
             Small investment
