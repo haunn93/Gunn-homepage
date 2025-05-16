@@ -13,7 +13,9 @@
     "build": "cross-env NODE_ENV=production gatsby build",
     "build:staging": "cross-env ACTIVE_ENV=staging gatsby build",
     "build:dev": "cross-env ACTIVE_ENV=dev gatsby build",
-    "serve": "gatsby serve",
+    "serve": "cross-env NODE_ENV=production gatsby serve",
+    "serve:staging": "cross-env ACTIVE_ENV=staging gatsby serve",
+    "serve:dev": "cross-env ACTIVE_ENV=dev gatsby serve",
     "clean": "gatsby clean",
     "typecheck": "tsc --noEmit"
   },
