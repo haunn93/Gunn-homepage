@@ -28,7 +28,7 @@ const Privacy = () => (
       In the Terms, users of this Online Platform and holders of WealthX
       Accounts are sometimes referred to in the Terms as &ldquo;you&rdquo; or
       &ldquo;your&rdquo;. The applicable operator of the Online Platform is
-      WealthX PTY LTD (ABN 44 640 789 813), trading as wealthx.au, with
+      WealthX PTY LTD (ABN 72 681 110 832), trading as wealthx.au, with
       registered offices at 14 Moui Ave, Chittaway Bay, NSW 2261, Australia and
       is referred to as &ldquo;Wealthx&rdquo;. WealthX PTY LTD (trading as
       wealthx.au)

@@ -95,7 +95,7 @@ const PrimaryFooter = () => (
 );
 const SecondaryFooter = () => (
   <div className="footer__secondary-footer">
-    <div>WealthX PTY LTD | ACN 640 789 813</div>
+    <div>WealthX PTY LTD | ACN 681 110 832</div>
     <div className="privacy-and-term">
       <div className="privacy-button">
         <Link to="/privacy">PRIVACY & POLICY</Link> |{" "}
