@@ -73,22 +73,30 @@ const Signup = () => {
         const result = await response.json();
 
         const transformedPlans =
-          result.plans?.map((plan) => ({
-            id: plan.lago_id,
-            name: plan.name,
-            code: plan.code,
-            external_id: plan.lago_id,
-            price: formatPrice(plan.amount_cents),
-            interval: getIntervalLabel(plan.interval),
-            features: plan.description.split(",").map((description) => ({
-              description,
-            })),
-            taxes: plan.taxes,
-            sub_price: formatPrice(
-              // eslint-disable-next-line no-unsafe-optional-chaining
-              plan.charges[0]?.properties?.amount * 100 || 0
-            ),
-          })) || [];
+          result?.map((plan) => {
+            const properties = plan?.charges?.[0]?.properties;
+            let rawSubPrice = properties?.amount;
+            if (properties?.graduated_ranges?.length > 0) {
+              const graduatedRanges = properties?.graduated_ranges;
+              const lastRange = graduatedRanges[graduatedRanges.length - 1];
+              rawSubPrice = Number(lastRange?.per_unit_amount) || 0;
+            }
+            return {
+              id: plan.lago_id,
+              name: plan.name,
+              code: plan.code,
+              external_id: plan.lago_id,
+              price: formatPrice(plan.amount_cents),
+              interval: getIntervalLabel(plan.interval),
+              features: (plan.description || "")
+                .split(",")
+                .map((description) => ({
+                  description,
+                })),
+              taxes: plan.taxes,
+              sub_price: formatPrice(rawSubPrice * 100),
+            };
+          }) || [];
 
         setData(transformedPlans);
         console.log("transformedPlans :>> ", transformedPlans);
