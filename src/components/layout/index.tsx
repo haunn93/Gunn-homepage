@@ -108,8 +108,10 @@ const Layout = ({ children, ...rest }: PageProps) => {
         meta={[{ name: "format-detection", content: "telephone=no" }]}
       />
       <NavigationBar path={path} />
-      {children}
-      <Footer />
+      <div className="layout-container">
+        <div className="layout-content">{children}</div>
+        <Footer />
+      </div>
     </>
   );
 };

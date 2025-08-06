@@ -83,7 +83,7 @@ const HeroSection = ({
           <div
             className="hero-cta-button"
             onClick={() => {
-              window.location.href = `${window.location.origin}/signup`;
+              navigate("/signup");
             }}
           >
             Signup

@@ -121,7 +121,7 @@ const UspSection = ({
             <div
               className="usp-cta-button usp-cta-button__sign-up"
               onClick={() => {
-                window.location.href = `${window.location.origin}/signup`;
+                navigate("/signup");
               }}
             >
               Sign-up
@@ -153,7 +153,7 @@ const UspSection = ({
             <div
               className="usp-cta-button usp-cta-button__sign-up"
               onClick={() => {
-                window.location.href = `${window.location.origin}/signup`;
+                navigate("/signup");
               }}
             >
               Sign-up
@@ -163,7 +163,7 @@ const UspSection = ({
         <div
           className="usp-cta-buttons-container--mobile"
           onClick={() => {
-            window.location.href = `${window.location.origin}/signup`;
+            navigate("/signup");
           }}
         >
           Upgrade

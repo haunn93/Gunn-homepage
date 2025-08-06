@@ -139,7 +139,7 @@ const ProductProfitSection = () => {
         <div
           className="product-profits-cta-button"
           onClick={() => {
-            window.location.href = `${window.location.origin}/signup`;
+            navigate("/signup");
           }}
         >
           Push for takeoff

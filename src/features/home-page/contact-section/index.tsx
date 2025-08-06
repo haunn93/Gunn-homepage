@@ -50,7 +50,7 @@ const ReinforcementAndContactSection = ({
             <div
               className="contact-section-cta-button contact-section-cta-button__sign-up"
               onClick={() => {
-                window.location.href = `${window.location.origin}/signup`;
+                navigate("/signup");
               }}
             >
               Sign-up
@@ -82,7 +82,7 @@ const ReinforcementAndContactSection = ({
             <div
               className="contact-section-cta-button contact-section-cta-button__sign-up"
               onClick={() => {
-                window.location.href = `${window.location.origin}/signup`;
+                navigate("/signup");
               }}
             >
               Sign-up
@@ -114,7 +114,7 @@ const ReinforcementAndContactSection = ({
             <div
               className="contact-section-cta-button__outlined"
               onClick={() => {
-                window.location.href = `${window.location.origin}/signup`;
+                navigate("/signup");
               }}
             >
               Signup
