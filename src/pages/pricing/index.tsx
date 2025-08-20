@@ -7,42 +7,68 @@ import { useBackofficeURL } from "../../hooks/common.hooks";
 import DollarIcon from "../../assets/svg-components/DollarIcon";
 import Checkbox from "../../assets/svg-components/Checkbox";
 
-const PlanCard = ({ plan, isSelected, onSubmit, index }) => (
-  <div className={`pricing-card ${isSelected ? "selected" : ""}`}>
-    <div className="title">{plan.name}</div>
-    <div className="price">
-      <DollarIcon />
-      {plan.price} <span>Per Company Per {plan.interval}</span>
+const PlanCard = ({ plan, isSelected, onSubmit, index }) => {
+  const priceDescription =
+    plan.price === "0" ? (
+      <>
+        {plan.price}
+        <span>Free for the companies</span>
+      </>
+    ) : (
+      <>
+        {plan.price} <span>Per Company Per {plan.interval}</span>
+      </>
+    );
+
+  const subPriceDescription =
+    plan.sub_price === "0" ? (
+      <span>No credit required</span>
+    ) : (
+      <>
+        {plan.sub_price} <span>Per Additional Broker</span>
+      </>
+    );
+  const defaultActionButtonText =
+    plan.price === "0" ? "Get Started" : "Upgrade";
+  const actionButtonText = isSelected ? "Selected" : defaultActionButtonText;
+  return (
+    <div className={`pricing-card ${isSelected ? "selected" : ""}`}>
+      <div className="title">{plan.name}</div>
+      <div className="price">
+        <DollarIcon />
+        {priceDescription}
+      </div>
+      <div className="sub-price">{subPriceDescription}</div>
+      <button
+        className={`upgrade-button plan-${index + 1}`} // plan-index is used for GTM event tracking, please do not change
+        type="submit"
+        disabled={isSelected}
+        onClick={onSubmit}
+      >
+        {actionButtonText}
+      </button>
+      <div className="features">
+        <div className="feature-title">{plan.features[0].description}</div>
+        <ul>
+          {plan.features.slice(1).map(
+            (feature) =>
+              feature.description !== "" && (
+                <li key={feature}>
+                  <Checkbox />
+                  {feature.description}
+                </li>
+              )
+          )}
+        </ul>
+      </div>
     </div>
-    <div className="sub-price">${plan.sub_price} Per Additional Broker</div>
-    <button
-      className={`upgrade-button plan-${index + 1}`} // plan-index is used for GTM event tracking, please do not change
-      type="submit"
-      disabled={isSelected}
-      onClick={onSubmit}
-    >
-      {isSelected ? "Selected" : "Upgrade"}
-    </button>
-    <div className="features">
-      <div className="feature-title">{plan.features[0].description}</div>
-      <ul>
-        {plan.features.slice(1).map(
-          (feature) =>
-            feature.description !== "" && (
-              <li key={feature}>
-                <Checkbox />
-                {feature.description}
-              </li>
-            )
-        )}
-      </ul>
-    </div>
-  </div>
-);
+  );
+};
 
 const Pricing = () => {
   const backOfficeURL = useBackofficeURL();
   const signupPage = `${backOfficeURL}/signup`;
+  console.log("🚀 ~ Pricing ~ signupPage:", signupPage);
   const handleNavigateSignupPage = (id, name) => {
     window.location.href = `${signupPage}/${id}`;
   };

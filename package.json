@@ -8,7 +8,7 @@
     "gatsby"
   ],
   "scripts": {
-    "develop": "gatsby develop",
+    "develop": "cross-env NODE_ENV=development gatsby develop",
     "start": "gatsby develop",
     "build": "cross-env NODE_ENV=production gatsby build",
     "build:staging": "cross-env ACTIVE_ENV=staging gatsby build",
