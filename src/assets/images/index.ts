@@ -17,6 +17,7 @@ export { default as DollarSign } from "./dollar-icon.svg";
 export { default as DollarSignSmall } from "./small-dollar-sign.png";
 export { default as BusinessModelImage } from "./business-model.svg";
 export { default as NewBackground } from "./new-background.svg";
+export { default as DollarIcon } from "./DollarIcon.png";
 
 export { default as PlayIcon } from "./icon/play.svg";
 export { default as RocketIcon } from "./icon/rocket.svg";

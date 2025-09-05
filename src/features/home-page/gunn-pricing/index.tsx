@@ -1,12 +1,7 @@
-import { navigate } from "gatsby";
 import React, { useEffect, useState } from "react";
-import { GunnFeatureImage } from "../../../assets/images";
-import CustomButton from "../../../components/custom-button";
-import LaunchDemoButton from "../../../components/launch-demo-button";
-import { SignupButtonOutline } from "../../../components/signup-button";
-import { useIsMobile } from "../../../hooks/common.hooks";
-import DollarIcon from "../../../assets/svg-components/DollarIcon";
 import Checkbox from "../../../assets/svg-components/Checkbox";
+import DollarIcon from "../../../assets/svg-components/DollarIcon";
+import { useIsMobile } from "../../../hooks/common.hooks";
 import "./gunn-pricing.scss";
 
 const onSubmit = async (id, name) => {
